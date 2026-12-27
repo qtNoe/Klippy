@@ -1,0 +1,167 @@
+% Emoticons by mood. One per line: the text, what it is in German and in English, more words to find it by.
+% A heading: German, English, the same in short for the tab, words that find everything below it.
+% At most one Arabic or Hebrew character in each: between two of them, everything would be written backwards.
+# Fröhlich	Happy	Froh	Happy	glücklich|freude|freuen|lachen|lächeln|gut|smile|joy|glad|laugh
+(◕‿◕)	Strahlen	Beaming	augen|eyes
+(｡◕‿◕｡)	Rote Wangen	Rosy cheeks	süß|cute
+(＾▽＾)	Breites Lachen	Big laugh	haha
+(´▽`)	Zufrieden	Content	entspannt|relaxed
+(≧◡≦)	Zusammengekniffene Augen	Squeezed eyes	süß|cute
+(o^▽^o)	Heiter	Cheerful	
+(⌒‿⌒)	Sanftes Lächeln	Gentle smile	
+(✿◠‿◠)	Mit Blume	With a flower	süß|cute|flower
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧	Glitzer werfen	Throwing glitter	magie|glitzer|sterne|sparkle|magic|stars
+ヽ(•‿•)ノ	Arme hoch	Arms up	jubel|hurra|yay|cheer
+\(^o^)/	Hurra	Hooray	jubel|arme hoch|yay|cheer|arms up
+ヽ(>∀<☆)ノ	Jubel	Cheering	party|hurra|yay
+(ノ^_^)ノ	Tanzen	Dancing	party|dance
+♪┏(・o･)┛♪	Tanz mit Musik	Dancing to music	party|musik|dance|music
+ᕕ( ᐛ )ᕗ	Gut gelaunt unterwegs	Happy walk	gehen|laufen|walking|running
+(b ᵔ▽ᵔ)b	Daumen hoch	Thumbs up	super|toll|klasse|great|good job|nice
+(•̀ᴗ•́)و	Schaffen wir	We can do it	motiviert|stark|kampf|fight|strong|yes
+ᕙ(⇀‸↼‶)ᕗ	Muskeln zeigen	Flexing	stark|kraft|strong|muscles
+(⌐■_■)	Sonnenbrille	Sunglasses	cool|lässig|deal with it
+(•_•) ( •_•)>⌐■-■ (⌐■_■)	Sonnenbrille aufsetzen	Putting on sunglasses	cool|lässig|deal with it
+( ͡° ͜ʖ ͡°)	Verschmitzt	Smirking	lenny|frech|zwinkern|lenny face|cheeky
+(¬‿¬)	Verschmitzter Blick	Sly look	frech|zwinkern|cheeky|wink
+(^_−)☆	Zwinkern	Wink	frech|cheeky
+(๑˃ᴗ˂)ﻭ	Los geht's	Let's go	motiviert|ja|yes
+:-)	Lächeln	Smile	smiley|klassisch|classic
+:-D	Lachen	Laugh	smiley|klassisch|classic
+;-)	Augenzwinkern	Winking smile	smiley|zwinkern|klassisch|classic|wink
+:-P	Zunge raus	Tongue out	smiley|frech|klassisch|classic|cheeky
+^_^	Vergnügt	Pleased	klassisch|classic
+xD	Kaputtlachen	Laughing hard	haha|lol|klassisch|classic
+# Liebe	Love	Liebe	Love	lieb|herz|verliebt|kuss|mögen|heart|kiss|like|cute|süß
+(♥‿♥)	Verliebte Augen	Heart eyes	
+(♡˙︶˙♡)	Verliebt	In love	
+(｡♥‿♥｡)	Ganz verliebt	Smitten	
+♡＾▽＾♡	Herzen ringsum	Hearts all around	
+(´∀`)♡	Mit Herz	With a heart	
+(づ｡◕‿‿◕｡)づ	Umarmung	Hug	umarmen|drücken|hugs
+(っ◔◡◔)っ ♥	Umarmung mit Herz	Hug with a heart	umarmen|drücken|hugs
+(つ≧▽≦)つ	Komm her	Come here	umarmen|umarmung|hug
+⊂(◉‿◉)つ	Offene Arme	Open arms	umarmen|umarmung|hug
+༼ つ ◕_◕ ༽つ	Gib her	Give me	nehmen|bitte|take|please
+(づ￣ ³￣)づ	Kuss	Kiss	küssen|bussi
+(＾³＾)♡	Luftkuss	Blowing a kiss	küssen|bussi
+(*˘︶˘*).｡.:*♡	Schwärmen	Dreamy	träumen|dream
+♡(ŐωŐ人)	Bitte bitte	Pretty please	wünschen|hoffen|wish|hope
+(灬º‿º灬)♡	Verlegen	Flustered	rot|schüchtern|blush|shy
+(⁄ ⁄•⁄ω⁄•⁄ ⁄)	Errötet	Blushing	rot|schüchtern|peinlich|shy|embarrassed
+<3	Herz	Heart	klassisch|classic
+</3	Gebrochenes Herz	Broken heart	klassisch|traurig|classic|sad
+:-*	Küsschen	Little kiss	klassisch|classic
+# Begrüßung	Greetings	Hallo	Hello	hallo|hi|hey|grüßen|gruß|tschüss|winken|hello|bye|wave|greeting
+(^_^)/	Winken	Waving	moin
+(・∀・)ノ	Hallo	Hello	moin
+( ´ ▽ ` )ﾉ	Freundlich winken	Friendly wave	
+(⌒▽⌒)ノ	Fröhlich winken	Happy wave	
+ヾ(＾∇＾)	Eifrig winken	Eager wave	
+(・_・)ノ	Kurz winken	Short wave	
+ヾ(☆▽☆)	Da bist du ja	There you are	freude|glad
+(￣▽￣)ノ	Lässig grüßen	Casual hi	cool
+(*・ω・)ﾉ	Kleiner Gruß	Small hi	
+( ^_^)／~~	Auf Wiedersehen	Goodbye	abschied|farewell
+(T_T)/~~	Schwerer Abschied	Sad goodbye	abschied|traurig|farewell|sad
+m(_ _)m	Verbeugen	Bowing	danke|entschuldigung|thanks|sorry
+(シ_ _)シ	Tief verbeugen	Deep bow	danke|entschuldigung|thanks|sorry
+(￣^￣)ゞ	Salutieren	Salute	jawohl|yes sir
+( ^_^)o自自o(^_^ )	Prost	Cheers	bier|anstoßen|feiern|beer|toast
+(っ˘ڡ˘ς)	Lecker	Yummy	essen|hunger|food|tasty
+( ˘▽˘)っ♨	Etwas Warmes	Something warm	tee|kaffee|suppe|tea|coffee|soup
+(-_-) zzz	Schlafen	Sleeping	gute nacht|müde|good night|tired
+(∪｡∪)｡｡｡zzz	Tief schlafen	Fast asleep	gute nacht|müde|good night|tired
+# Traurig	Sad	Traurig	Sad	weinen|tränen|schade|unglücklich|cry|crying|tears|unhappy|sorry
+(╥﹏╥)	Weinen	Crying	
+(T_T)	Tränen	Tears	
+(;_;)	Leise weinen	Quiet crying	
+(ಥ﹏ಥ)	Bitterlich weinen	Bitter tears	
+(｡•́︿•̀｡)	Kleinlaut	Downhearted	enttäuscht|disappointed
+(◞‸◟)	Niedergeschlagen	Dejected	enttäuscht|disappointed
+(´；ω；`)	Schluchzen	Sobbing	
+(っ˘̩╭╮˘̩)っ	Trost gesucht	Needs a hug	umarmung|hug
+。゜゜(´Ｏ`) ゜゜。	Heulen	Wailing	
+(´･_･`)	Bekümmert	Worried	sorge|worry
+(ノ_<。)	Augen reiben	Wiping eyes	
+(ᵕ︵ᵕ)	Seufzen	Sighing	
+(︶︹︺)	Enttäuscht	Disappointed	
+(×_×)	Erledigt	Done for	kaputt|tot|dead|exhausted
+(x_x)⌒☆	Umgehauen	Knocked out	schwindel|kaputt|dizzy
+_(:3 」∠)_	Liegen bleiben	Lying down	müde|faul|aufgeben|tired|lazy
+:-(	Trauriges Gesicht	Frown	smiley|klassisch|classic
+:'-(	Eine Träne	One tear	smiley|klassisch|classic
+:-/	Skeptisch	Sceptical	smiley|klassisch|classic|hmm
+# Wütend	Angry	Wut	Angry	wut|sauer|ärger|böse|zorn|genervt|mad|annoyed|rage|furious
+(╬ಠ益ಠ)	Rasend	Raging	
+(ಠ_ಠ)	Missbilligung	Disapproval	streng|blick|stare|look
+ಠ_ಠ	Strenger Blick	Stern look	missbilligung|disapproval|stare
+(¬_¬)	Schräger Blick	Side eye	misstrauisch|suspicious
+(눈_눈)	Unbeeindruckt	Unimpressed	langweilig|bored
+(>_<)	Mist	Argh	aua|ouch
+(｀Д´)	Schreien	Shouting	
+(ノಠ益ಠ)ノ	Außer sich	Beside oneself	
+(҂◡_◡)	Kampfbereit	Ready to fight	kampf
+(ง'̀-'́)ง	Kämpfen	Fighting	kampf|boxen|fight|boxing
+ლ(ಠ益ಠლ)	Aber warum	But why	verzweifelt|desperate
+(；¬＿¬)	Verärgert	Irritated	
+(－‸ლ)	Hand vors Gesicht	Facepalm	peinlich|oh nein|oh no
+(>ლ)	Nicht zu fassen	Unbelievable	facepalm|peinlich
+凸(￣ヘ￣)	Mittelfinger	Middle finger	beleidigt|rude
+>:-(	Böses Gesicht	Angry frown	smiley|klassisch|classic
+# Tische werfen	Table flips	Tisch	Table	tisch|werfen|umwerfen|wut|table|flip|throw|rage
+(╯°□°)╯︵ ┻━┻	Tisch umwerfen	Table flip	
+(ノಠ益ಠ)ノ彡┻━┻	Wütend umwerfen	Angry table flip	
+(ノ°Д°)ノ︵ ┻━┻	Schreiend umwerfen	Shouting table flip	
+┻━┻ ︵ヽ(`Д´)ﾉ︵ ┻━┻	Zwei Tische	Two tables	
+(┛◉Д◉)┛彡┻━┻	Weit werfen	Long throw	
+┬─┬ノ( º _ ºノ)	Tisch zurückstellen	Putting the table back	aufräumen|ordnung|tidy
+┬──┬ ¯\_(ツ)	Steht wieder	Back in place	aufräumen|ordnung|tidy
+(ヘ･_･)ヘ┳━┳	Vorsichtig hinstellen	Putting it down gently	aufräumen|ordnung|tidy
+# Überrascht	Surprised	Huch	Wow	erstaunt|schock|erschrocken|wow|staunen|shock|amazed|scared
+(⊙_⊙)	Große Augen	Wide eyes	
+(°ロ°)	Sprachlos	Speechless	
+(ʘ_ʘ)	Starren	Staring	
+w(°ｏ°)w	Oh	Oh	
+Σ(°△°|||)	Schreck	Startled	
+(」°ロ°)」	Hilfe	Help	
+(⊙﹏⊙)	Unbehagen	Uneasy	nervös|nervous
+(O_O)	Schock	Shocked	
+(o_O)	Wie bitte	Say what	verwirrt|komisch|confused|weird
+(・_・;)	Schwitzen	Sweating	nervös|peinlich|nervous|awkward
+☆*:･ﾟ✧	Funkeln	Sparkles	glitzer|sterne|glitter|stars
+:-O	Offener Mund	Open mouth	smiley|klassisch|classic
+# Ratlos	Unsure	Egal	Shrug	egal|achseln|schultern|keine ahnung|weiß nicht|vielleicht|whatever|dunno|no idea|maybe|don't know
+¯\_(ツ)_/¯	Achselzucken	Shrug	
+¯\_(ಠ_ಠ)_/¯	Strenges Achselzucken	Stern shrug	
+┐(´～｀)┌	Was soll man machen	Nothing to be done	
+┐(￣ヮ￣)┌	Ist halt so	So it goes	
+╮(︶▽︶)╭	Na und	So what	
+ʅ(°ヮ°)ʃ	Weiß nicht	I don't know	
+(・・?)	Frage	Question	verwirrt|hä|confused|huh
+(＠_＠)	Verwirrt	Confused	schwindel|dizzy
+(￣ー￣)	Abwarten	Wait and see	
+(￢_￢)	Zweifel	Doubt	misstrauisch|suspicious
+(－_－)	Kein Kommentar	No comment	
+ヽ(ー_ー )ノ	Aufgeben	Giving up	
+# Tiere	Animals	Tiere	Animals	tier|animal|pet|haustier|süß|cute
+ʕ•ᴥ•ʔ	Bär	Bear	teddy
+ʕ￫ᴥ￩ʔ	Müder Bär	Tired bear	
+ʕっ•ᴥ•ʔっ	Bär will Umarmung	Bear wants a hug	umarmen|hug
+ʕ ᵔᴥᵔ ʔ	Fröhlicher Bär	Happy bear	
+ʕノ•ᴥ•ʔノ ︵ ┻━┻	Bär wirft Tisch	Bear flips a table	
+(=^･ω･^=)	Katze	Cat	kätzchen|kitty|miau|meow
+(=^･ｪ･^=)	Brave Katze	Good cat	kätzchen|kitty|miau|meow
+ฅ^•ﻌ•^ฅ	Katze mit Pfoten	Cat with paws	kätzchen|kitty|miau|meow
+(ↀДↀ)	Aufgeregte Katze	Excited cat	kätzchen|kitty
+~(=^‥^)ノ	Katze winkt	Cat waving	kätzchen|kitty|hallo|hello
+U・ᴥ・U	Hund	Dog	wau|woof
+▼・ᴥ・▼	Hund mit Schlappohren	Dog with floppy ears	wau|woof
+(･θ･)	Vogel	Bird	küken|chick
+(•ө•)♡	Küken	Chick	vogel|bird
+／(･×･)＼	Hase	Rabbit	kaninchen|ostern|bunny|easter
+(\__/)	Hasenohren	Bunny ears	kaninchen|hase|rabbit
+(・⊝・)	Pinguin	Penguin	vogel|bird
+<コ:彡	Tintenfisch	Squid	fisch|krake|octopus|fish
+<°)))><	Fisch	Fish	
+@( * O * )@	Affe	Monkey	

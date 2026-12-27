@@ -1,0 +1,1671 @@
+% Made by tools/emoji.py from Unicode data, version 18.0
+% © Unicode, Inc. See UNICODE-LICENSE.txt
+# Smileys und Gefühle	Smileys and Emotion			
+😀	grinsendes Gesicht	grinning face	froh|fröhlich|grinsen|haha|lachen|lol|lustig|smiley|cheerful|cheery|grin|happy|laugh|nice|smile|smiling|teeth
+😃	grinsendes Gesicht mit großen Augen	grinning face with big eyes	fröhlich|glücklich|grinsen|große|lächeln|lachen|lol|lustig|mund|offen|smiley|awesome|grin|happy|mouth|open|smile|smiling|teeth|yay
+😄	grinsendes Gesicht mit lachenden Augen	grinning face with smiling eyes	fröhlich|geschlossen|glücklich|grinsen|lächeln|lachen|lol|lustig|mund|offen|smiley|witzig|eye|grin|happy|laugh|mouth|open|smile
+😁	strahlendes Gesicht mit lachenden Augen	beaming face with smiling eyes	fröhlich|grinsen|happy|lächeln|lachen|lustig|smiley|strahlen|zähne|eye|grin|grinning|nice|smile|teeth
+😆	Grinsegesicht mit zugekniffenen Augen	grinning squinting face	geschlossen|gesicht|grinsen|haha|hehe|hihi|lachen|lol|lustig|mund|offen|smiley|witzig|zugekniffen|zusammengekniffen|closed|eyes|hahaha|happy|laugh|mouth|open|rofl|smile|smiling
+😅	grinsendes Gesicht mit Schweißtropfen	grinning face with sweat	grinsen|lächeln|lachen|lustig|mund|nervös|offen|schweiß|schwitzen|smiley|cold|dejected|excited|mouth|nervous|open|smile|smiling|stress|stressed
+🤣	sich vor Lachen auf dem Boden wälzen	rolling on the floor laughing	gesicht|haha|hehe|lol|lustig|muahaha|rofl|smiley|tränen|witzig|crying|face|funny|happy|hilarious|joy|laugh|lmao|roflmao|tear
+😂	Gesicht mit Freudentränen	face with tears of joy	freude|fröhlich|haha|happy|hehe|hihi|lachen|lol|lustig|muahaha|rofl|smiley|tränen|witzig|crying|feels|funny|hilarious|laugh|lmao|roflmao|tear
+🙂	leicht lächelndes Gesicht	slightly smiling face	lächeln|smiley|happy|smile
+🙃	umgekehrtes Gesicht	upside-down face	auf dem kopf|lächeln|smiley|stehen|umgekehrt|hehe|smile
+🫠	schmelzendes Gesicht	melting face	auflösen|beschämt|flüssig|hitze|sarkasmus|sarkastisch|schmelzen|schwitzen|smiley|verschwinden|disappear|dissolve|embarrassed|haha|heat|hot|liquid|lol|melt|sarcasm|sarcastic
+🫫	Zerbrechendes Gesicht	cracking face	spannung|verwandlung|widerstandsfähig|zerbrechend|zerfallend|breaking|crumbling|masking|resilience|reveal|tension|transformation
+😉	zwinkerndes Gesicht	winking face	auge|flirten|sexy|smiley|zudrücken|zugedrückt|zukneifen|zuzwinkern|zwinkern|flirt|heartbreaker|slide|tease|wink|winks
+😊	lächelndes Gesicht mit lachenden Augen	smiling face with smiling eyes	erröten|freude|freundlich|glücklich|lächeln|lachen|rot|wangen|blush|eye|glad|satisfied|smile
+😇	lächelndes Gesicht mit Heiligenschein	smiling face with halo	brav|engel|glücklich|lächeln|lieb|seelig|smiley|angel|angelic|angels|blessed|fairy|fairytale|fantasy|happy|innocent|peaceful|smile|spirit|tale
+🥰	lächelndes Gesicht mit Herzen	smiling face with hearts	3|anhimmeln|bewundern|hdgdl|hdl|herzchen|lächeln|lieb|liebe|smiley|verknallt|verliebt|verzückt|adore|crush|heart|ily|love|romance|smile|you
+😍	lächelndes Gesicht mit herzförmigen Augen	smiling face with heart-eyes	glücklich|herzen|herzförmig|lächeln|liebe|smiley|verliebt|143|bae|eye|feels|hearts|ily|kisses|love|romance|romantic|smile|xoxo
+🤩	überwältigt	star-struck	aufgeregt|augen|gesicht|grinsen|smiley|star|stern|wow|excited|eyes|face|grinning|smile|starry-eyed
+😘	Kuss zuwerfendes Gesicht	face blowing a kiss	flirten|küsschen|küssen|lieb|smiley|zuwerfen|adorbs|bae|flirt|heart|ily|love|lover|miss|muah|romantic|smooch|xoxo|you
+😗	küssendes Gesicht	kissing face	flirten|hdl|knutsch|kuss|küssen|smiley|xoxo|143|date|dating|flirt|ily|kiss|love|smooch|smooches|you
+☺️	lächelndes Gesicht	smiling face	fröhlich|lächeln|rot|smiley|wangen|happy|outlined|relaxed|smile
+😚	küssendes Gesicht mit geschlossenen Augen	kissing face with closed eyes	geschlossen|knutsch|kuss|küsschen|küssen|rot|smiley|ugen|wangen|143|bae|blush|date|dating|eye|flirt|ily|kisses|smooches|xoxo
+😙	küssendes Gesicht mit lächelnden Augen	kissing face with smiling eyes	flirten|knutsch|kuss|küssen|lächeln|smiley|143|closed|date|dating|eye|flirt|ily|kiss|kisses|love|night|smile
+🥲	lachendes Gesicht mit Träne	smiling face with tear	berührt|dankbar|erleichtert|freudenträne|gerührt|lächeln|smiley|stolz|glad|grateful|happy|joy|pain|proud|relieved|smile|touched
+😋	sich die Lippen leckendes Gesicht	face savoring food	lächeln|lecker|leckeres essen|sich die lippen leckender smiley|smiley|zunge|delicious|eat|full|hungry|savor|smile|smiling|tasty|um|yum|yummy
+😛	Gesicht mit herausgestreckter Zunge	face with tongue	ätsch|bäh|herausgestreckt|lachen|lustig|smiley|awesome|cool|nice|party|stuck-out|sweet
+😜	zwinkerndes Gesicht mit herausgestreckter Zunge	winking face with tongue	auge|herausgestreckt|herausstrecken|smiley|zudrücken|zugedrückt|zwinkern|crazy|epic|eye|funny|joke|loopy|nutty|party|stuck-out|wacky|weirdo|wink|yolo
+🤪	irres Gesicht	zany face	auge|augen|groß|irre|klein|smiley|verrückt|crazy|eye|eyes|goofy|large|small
+😝	Gesicht mit herausgestreckter Zunge und zusammengekniffenen Augen	squinting face with tongue	auge|bäh|ekel|herausgestreckt|herausstrecken|igitt|schmeck|schrecklich|smiley|zusammengekniffen|zusammenkneifen|closed|eye|eyes|gross|horrible|omg|stuck-out|taste|whatever|yolo
+🤑	Gesicht mit Dollarzeichen	money-mouth face	dollar|geld|mund|smiley|zunge|money|mouth|paid
+🤗	Gesicht mit umarmenden Händen	smiling face with open hands	drücken|hände|smiley|umarmen|umarmung|hug|hugging
+🤭	verlegen kicherndes Gesicht	face with hand over mouth	haha|hihi|huch|kichern|lachen|mund|rot|smiley|wangen|giggle|giggling|oops|realization|secret|shock|sudden|surprise|whoops
+🫢	Gesicht mit offenen Augen und Hand über dem Mund	face with open eyes and hand over mouth	erschrecken|erstaunen|furcht|geschockt|offen|omg|schock|smiley|überraschung|unglauben|verlegenheit|amazement|awe|disbelief|embarrass|gasp|quiet|scared|shock|surprise
+🫣	Gesicht mit durch die Finger linsendem Auge	face with peeking eye	gebannt|hervorlugen|linsen|schüchtern|smiley|spähen|starren|verlegen|captivated|embarrass|hide|hiding|peek|peep|scared|shy|stare
+🤫	ermahnendes Gesicht	shushing face	ermahnen|finger|leise|psst|pst|ruhe|ruhig|sch|smiley|quiet|shh|shush
+🤔	nachdenkendes Gesicht	thinking face	fragen|grübeln|hm|komisch|nachdenken|nachdenklich|smiley|wundern|chin|consider|hmm|ponder|pondering|wondering
+🫡	salutierendes Gesicht	saluting face	aye|jawohl|jawoll|militär|ok|respekt|salutieren|smiley|zu befehl|good|luck|ma’am|respect|salute|sir|troops|yes
+🤐	Gesicht mit Reißverschlussmund	zipper-mouth face	geheimnis|halten|mund|reißverschluss|schweigen|smiley|wahren|keep|mouth|quiet|secret|shut|zip|zipper
+🤨	Gesicht mit hochgezogenen Augenbrauen	face with raised eyebrow	argwöhnisch|hochgezogen|misstrauen|skeptisch|smiley|stutzig|zweifel|disapproval|disbelief|distrust|emoji|hmm|mild|skeptic|skeptical|skepticism|surprise|what
+😐	neutrales Gesicht	neutral face	ausdruckslos|kommentarlos|smiley|todernst|unbeeindruckt|awkward|blank|deadpan|expressionless|fine|jealous|meh|oh|shade|straight|unamused|unhappy|unimpressed|whatever
+😑	ausdrucksloses Gesicht	expressionless face	ausdruckslos|kommentarlos|selbstgefällig|smiley|unbeeindruckt|unglaublich|awkward|dead|fine|inexpressive|jealous|meh|not|oh|omg|straight|uh|unhappy|unimpressed|whatever
+😶	Gesicht ohne Mund	face without mouth	kein|smiley|sprachlos|awkward|blank|expressionless|mouthless|mute|quiet|secret|silence|silent|speechless
+🫥	gestricheltes Gesicht	dotted line face	depressiv|deprimiert|egal|gestrichelt|introvertiert|smiley|traurig|unsichtbar|verschwinden|verstecken|depressed|disappear|hidden|hide|introvert|invisible|meh|whatever|wtv
+😶‍🌫️	Gesicht in Wolken	face in clouds	geistesabwesend|gesicht im nebel|kopf in wolken|absentminded|fog|head
+😏	süffisant lächelndes Gesicht	smirking face	feixen|flirten|lächeln|mundwinkel|schief|smiley|boss|dapper|flirt|homie|kidding|leer|shade|slick|sly|smirk|smug|snicker|suave|suspicious|swag
+😒	verstimmtes Gesicht	unamused face	langweilig|smiley|traurig|unglücklich|unzufrieden|verstimmt|...|bored|fine|jealous|jel|jelly|pissed|smh|ugh|uhh|unhappy|weird|whatever
+🙄	Augen verdrehendes Gesicht	face with rolling eyes	genervt|meinetwegen|nerv|ohje|rollen|smiley|verdrehen|verrollen|eyeroll|shade|ugh|whatever
+😬	Grimassen schneidendes Gesicht	grimacing face	grimasse|peinlich|schneiden|smiley|verziehen|zähne|awk|awkward|dentist|grimace|grinning|smile|smiling
+😮‍💨	Gesicht, das ausatmet	face exhaling	ausatmen|erleichtert|erschöpft|husten|puh|pusten|schnaufen|seufz|seufzen|smiley|blow|blowing|exhale|exhausted|gasp|groan|relief|sigh|smoke|whisper|whistle
+🤥	lügendes Gesicht	lying face	lüge|nase|pinocchio|schwindel|liar|lie
+🫨	zitterndes Doppelgesicht	shaking face	erdbeben|gesicht|omg|panik|schock|smiley|überrascht|verrückt|vibrieren|wow|zittern|crazy|daze|earthquake|panic|shock|surprise|vibrate|whoa
+🙂‍↔️	Kopfschütteln	head shaking horizontally	nein|schütteln|no|shake
+🙂‍↕️	Kopfnicken	head shaking vertically	ja|nicken|nod|yes
+😌	erleichtertes Gesicht	relieved face	augen|entspannt|erleichtert|geschlossen|smiley|zen|zufrieden|calm|peace|relief
+😔	nachdenkliches Gesicht	pensive face	enttäuscht|nachdenklich|schrecklich|smiley|traurig|verlieren|verloren|awful|bored|dejected|died|disappointed|losing|lost|sad|sucks
+😪	schläfriges Gesicht	sleepy face	gute|müde|nacht|schläfrig|smiley|traurig|crying|good|night|sad|sleep|sleeping|tired
+🤤	sabberndes Gesicht	drooling face	sabbern|smiley
+😴	schlafendes Gesicht	sleeping face	dösen|einschlafen|gähnen|gute nacht|langweilig|mittagsschlaf|müde|nickerchen|schlaf|schlafen|smiley|zzz|bed|bedtime|good|goodnight|nap|night|sleep|tired|whatever|yawn
+🫩	Gesicht mit Augenringen	face with bags under eyes	augenringe|erschöpft|müde|schläfrig|smiley|übermüdet|bored|exhausted|fatigued|late|sleepy|tired|weary
+😷	Gesicht mit Atemschutzmaske	face with medical mask	arzt|bazillen|erkältet|krank|krankheit|mund|mundschutz|schutzmaske|smiley|viren|virus|cold|dentist|dermatologist|doctor|dr|germs|medicine|sick
+🤒	Gesicht mit Fieberthermometer	face with thermometer	fieber|krank|messen|smiley|ill|sick
+🤕	Gesicht mit Kopfverband	face with head-bandage	aua|autsch|kopf|schmerzen|smiley|verband|verletzung|bandage|hurt|injury|ouch
+🤢	würgendes Gesicht	nauseated face	ekel|eklig|erbrechen|grün|igitt|smiley|übelkeit|übergeben|widerlich|würgen|gross|nasty|sick|vomit
+🤮	kotzendes Gesicht	face vomiting	brechen|erbrechen|kotzen|krank|schlecht|smiley|speien|spucken|übel|übergeben|barf|ew|gross|puke|sick|spew|throw|up|vomit
+🤧	niesendes Gesicht	sneezing face	erkältet|erkältung|gesundheit|grippe|hatschi|krank|nase|niesen|putzen|smiley|taschentuch|fever|flu|sick|sneeze
+🥵	schwitzendes Gesicht	hot face	erhitzt|fieber|fiebrig|heiß|herausstrecken|hitze|hitzschlag|rot|schnaufen|schwitzen|smiley|zunge|dying|feverish|heat|panting|red-faced|stroke|sweating|tongue
+🥶	frierendes Gesicht	cold face	bibbern|blau|eisig|erfrieren|frieren|frösteln|frostig|kalt|smiley|unter null|zähne|zähneklappern|zittern|blue|blue-faced|freezing|frostbite|icicles|subzero|teeth
+🥴	schwindeliges Gesicht	woozy face	angeheitert|angeschwipst|angetrunken|benebelt|berauscht|beschwipst|betrunken|gewellt|mund|schwindelig|schwindlig|smiley|dizzy|drunk|eyes|intoxicated|mouth|tipsy|uneven|wavy
+😵	benommenes Gesicht	face with crossed-out eyes	augen|benommen|ko|krank|kreuze|schwindelig|schwindlig|smiley|dead|dizzy|feels|knocked|out|sick|tired
+😵‍💫	Gesicht mit Spiralen als Augen	face with spiral eyes	höhenangst|hypnose|hypnotisiert|omg|schwindelig|schwindlig|smiley|verwirrt|wirr|confused|dizzy|hypnotized|trouble|whoa|woah|woozy
+🤯	explodierender Kopf	exploding head	entsetzt|explodieren|geschockt|gesicht|schock|schockiert|smiley|überwältigt|unglaublich|blown|explode|mind|mindblown|no|shocked|way
+🤠	Gesicht mit Cowboyhut	cowboy hat face	cowgirl|hut|smiley
+🥳	Partygesicht	partying face	aufgeregt|feier|fest|fröhlich|geburtstag|gesicht|glückwunsch|hurra|hut|party|smiley|überraschung|bday|birthday|celebrate|celebration|excited|happy|hat|hooray|horn
+🥸	verkleidet	disguised face	brille|gesicht|incognito|inkognito|maske|nase|nasenbrille|person|smiley|spionieren|verdeckt|verkleidung|disguise|eyebrow|glasses|moustache|mustache|nose|spy|tache|tash
+😎	lächelndes Gesicht mit Sonnenbrille	smiling face with sunglasses	cool|lächeln|smiley|awesome|beach|bright|bro|chilling|rad|relaxed|shades|slay|smile|style|swag|win
+🤓	Strebergesicht	nerd face	brille|gesicht|intelligent|klug|schlau|schlaumeier|smart|smiley|streber|brainy|clever|expert|geek|gifted|glasses
+🧐	Gesicht mit Monokel	face with monocle	elegant|reich|smiley|classy|fancy|rich|stuffy|wealthy
+😕	verwundertes Gesicht	confused face	keine ahnung|smiley|traurig|verwirrt|verwundert|weiß nicht|befuddled|confusing|dunno|frown|hm|meh|not|sad|sorry|sure
+🫤	Gesicht mit schrägem Mund	face with diagonal mouth	enttäuscht|genervt|hmpf|keine ahnung|langweilig|skeptisch|smiley|unsicher|zweifelnd|confused|confusion|disappointed|doubt|doubtful|frustrated|frustration|meh|skeptical|unsure|whatever|wtv
+😟	besorgtes Gesicht	worried face	besorgt|smiley|sorgen|traurig|anxious|butterflies|nerves|nervous|sad|stress|stressed|surprised|worry
+🙁	betrübtes Gesicht	slightly frowning face	betrübt|schade|smiley|traurig|frown|sad
+☹️	düsteres Gesicht	frowning face	deprimiert|düster|smiley|stirnrunzelnd|traurig|frown|sad
+😮	Gesicht mit offenem Mund	face with open mouth	erstaunt|offen|omg|schockiert|unglaublich|vergessen|wow|believe|forgot|shocked|surprised|sympathy|unbelievable|unreal|whoa|you
+😯	verdutztes Gesicht	hushed face	erstaunt|omg|smiley|sprachlos|verdutzt|epic|stunned|surprised|whoa|woah
+😲	erstauntes Gesicht	astonished face	erstaunt|nee|omg|schockiert|smiley|verwundert|cost|no|shocked|totally|way
+😳	errötetes Gesicht mit großen Augen	flushed face	erröten|groß|peinlich|rot|scham|schämen|smiley|überrascht|verlegen|wangen|amazed|awkward|crazy|dazed|dead|disbelief|embarrassed|geez|heat|hot|impressed|jeez|what|wow
+🫪	verzerrtes Gesicht	distorted face	angst|ängstlich|aufgedunsen|besorgt|panik|panisch|schockiert|überrascht|anxiety|bloated|panic|shocked|surprised|vulnerable
+🥺	bettelndes Gesicht	pleading face	anflehen|augen|betteln|bettelnd|bitte|bitten|flehend|groß|kulleraugen|smiley|traurig|welpenaugen|begging|big|eyes|mercy|not|please|pretty|puppy|sad|why
+🥹	Gesicht, das Tränen zurückhält	face holding back tears	aufgebracht|dankbar|freude|freudentränen|gerührt|rührung|smiley|stolz|weinen|zurückhalten|admiration|aww|cry|embarrassed|feelings|grateful|gratitude|joy|please|proud|resist|sad
+😦	entsetztes Gesicht	frowning face with open mouth	entsetzt|mund|offen|schockiert|smiley|verwundert|caught|frown|guard|scared|scary|surprise|what|wow
+😧	qualvolles Gesicht	anguished face	arm|leidend|qualvoll|smiley|vergessen|wow|forgot|scared|scary|stressed|surprise|unhappy|what
+😨	ängstliches Gesicht	fearful face	angst|ängstlich|besorgt|afraid|anxious|blame|fear|scared|worried
+😰	besorgtes Gesicht mit Schweißtropfen	anxious face with sweat	angst|ängstlich|angstschweiß|besorgt|mund|nervös|offen|schweiß|blue|cold|eek|mouth|nervous|open|rushed|scared|yikes
+😥	trauriges aber erleichtertes Gesicht	sad but relieved face	ängstlich|enttäuscht|erleichtert|knapp|schweiß|traurig|anxious|call|close|complicated|disappointed|not|sweat|time|whew
+😢	weinendes Gesicht	crying face	smiley|träne|traurig|weinen|awful|cry|feels|miss|sad|tear|triste|unhappy
+😭	heulendes Gesicht	loudly crying face	flennen|heulen|schluchzen|smiley|tränen|tränenfluss|traurig|weinen|bawling|cry|sad|sob|tear|tears|unhappy
+😱	vor Angst schreiendes Gesicht	face screaming in fear	ängstlich|munch|omg|panik|schrei|schreien|schreiend|epic|fearful|scared|scream|screamer|shocked|surprised|woah
+😖	verwirrtes Gesicht	confounded face	bestürzt|frustriert|konfus|smiley|verwirrt|verzweifelt|annoyed|confused|cringe|distraught|feels|frustrated|mad|sad
+😣	entschlossenes Gesicht	persevering face	ausdauernd|durchhalten|fokus|konzentration|konzentrieren|kopfschmerzen|concentrate|concentration|focus|headache|persevere
+😞	enttäuschtes Gesicht	disappointed face	enttäuscht|leider|schade|smiley|traurig|verloren|awful|blame|dejected|fail|losing|sad|unhappy
+😓	bedrücktes Gesicht mit Schweiß	downcast face with sweat	angstschweiß|augen|bedrückt|geschlossen|kopfschmerzen|smiley|close|cold|feels|headache|nervous|sad|scared|yikes
+😩	erschöpftes Gesicht	weary face	erschöpft|fehlschlag|hungrig|müde|nein|smiley|unglücklich|crying|fail|feels|hungry|mad|nooo|sad|sleepy|tired|unhappy
+😫	müdes Gesicht	tired face	müde|niesen|smiley|traurig|cost|feels|nap|sad|sneeze
+🥱	gähnendes Gesicht	yawning face	gähnen|gähnend|gelangweilt|langweilig|müde|öde|schnarch|smiley|zzz|bedtime|bored|goodnight|nap|night|sleep|sleepy|tired|whatever|yawn
+😤	schnaubendes Gesicht	face with steam from nose	erleichtert|gewonnen|anger|angry|feels|fume|fuming|furious|fury|mad|triumph|unhappy|won
+😡	schmollendes Gesicht	enraged face	rot|rot angelaufener smiley|wütend|anger|angry|feels|mad|maddening|pouting|rage|red|shade|unhappy|upset
+😠	verärgertes Gesicht	angry face	ärgern|böse|smiley|verärgert|wut|wütend|zornig|anger|blame|feels|frustrated|mad|maddening|rage|shade|unhappy|upset
+🤬	Gesicht mit Symbolen über dem Mund	face with symbols on mouth	ärger|ärgern|fluchen|schimpfen|schimpfwort|smiley|symbole|verdammt|wut|wütend|zensur|censor|cursing|cussing|mad|pissed|swearing
+😈	grinsendes Gesicht mit Hörnern	smiling face with horns	böse|dämon|dämonin|fantasie|grinsen|hörner|lila|märchen|satan|smiley|teufel|violett|demon|devil|evil|fairy|fairytale|fantasy|purple|shade|smile|tale
+👿	wütendes Gesicht mit Hörnern	angry face with horns	böse|dämon|dämonin|fantasie|fantasy|hörner|kobold|lila|märchen|satan|teufel|teufelchen|violett|wütend|demon|devil|evil|fairy|fairytale|imp|mischievous|purple|shade|tale
+💀	Totenkopf	skull	gesicht|knochen|märchen|schädel|tod|tot|yolo|body|dead|death|face|fairy|fairytale|i’m|lmao|monster|tale
+☠️	Totenkopf mit gekreuzten Knochen	skull and crossbones	gekreuzt|gesicht|piratenflagge|schädel|tod|tot|bone|dead|death|face|monster
+💩	Kothaufen	pile of poo	kot|mist|bs|comic|doo|dung|face|fml|monster|poop|smelly|smh|stink|stinks|stinky|turd
+🤡	Clown-Gesicht	clown face	gesicht
+👹	Ungeheuer	ogre	gesicht|gruselig|japan|japanisch|märchen|maske|monster|oger|creature|devil|face|fairy|fairytale|fantasy|mask|scary|tale
+👺	Kobold	goblin	gemein|gesicht|japan|japanisch|märchen|maske|monster|tengu|ungeheuer|wütend|angry|creature|face|fairy|fairytale|fantasy|mask|mean|tale
+👻	Gespenst	ghost	buh|fantasy|geist|gesicht|gruselig|halloween|märchen|spuk|zunge|boo|creature|excited|face|fairy|fairytale|haunting|monster|scary|silly|tale
+👽	Außerirdischer	alien	all|außerirdisch|außerirdische|fantasy|gesicht|märchen|monster|ufo|weltraum|wesen|creature|extraterrestrial|face|fairy|fairytale|space|tale
+👾	Computerspiel-Monster	alien monster	gesicht|ufo|creature|extraterrestrial|face|fairy|fairytale|fantasy|game|gamer|games|pixelated|space|tale
+🤖	Roboter	robot	gesicht|monster|robotergesicht|roboterkopf|face
+😺	grinsende Katze	grinning cat	gesicht|grinsen|katzengesicht|lachen|lol|lustig|mund|offen|smiley|tier|animal|face|mouth|open|smile|smiling
+😸	grinsende Katze mit lachenden Augen	grinning cat with smiling eyes	gesicht|grinsen|katzengesicht|lachen|smiley|tier|animal|eye|face|grin|smile
+😹	Katze mit Freudentränen	cat with tears of joy	freude|gesicht|katzengesicht|lachen|smiley|tier|tränen|animal|face|laugh|laughing|lol|tear
+😻	lachende Katze mit Herzen als Augen	smiling cat with heart-eyes	gesicht|herzaugen|katzengesicht|lächeln|lachen|liebe|smiley|tier|verliebt|animal|eye|face|heart|love|smile
+😼	verwegen lächelnde Katze	cat with wry smile	gesicht|grinsen|ironisch|katzengesicht|lächeln|lachen|smiley|tier|animal|face|ironic
+😽	küssende Katze	kissing cat	augen|geschlossen|gesicht|katzengesicht|kuss|küsschen|küsse|küssen|rot|smiley|tier|wangen|animal|closed|eye|eyes|face|kiss
+🙀	erschöpfte Katze	weary cat	angst|erschöpft|gesicht|katzengesicht|panik|schock|schockiert|schrei|schreien|smiley|tier|überrascht|animal|face|oh|surprised
+😿	weinende Katze	crying cat	gesicht|katzengesicht|smiley|tier|träne|traurig|weinen|animal|cry|face|sad|tear
+😾	schmollende Katze	pouting cat	gesicht|katzengesicht|schmollen|schmollmund|smiley|tier|verärgert|animal|face
+🙈	sich die Augen zuhaltendes Affengesicht	see-no-evil monkey	affe|böse|geheimnis|gemein|geste|nein|omg|sehen|tier|verboten|vergessen|verstecken|zuhalten|embarrassed|evil|face|forbidden|forgot|gesture|hide|no|prohibited|scared|secret|smh|watch
+🙉	sich die Ohren zuhaltendes Affengesicht	hear-no-evil monkey	affe|böse|geheimnis|gemein|geste|hören|nein|tier|verboten|zuhalten|zuhören|animal|ears|evil|face|forbidden|gesture|hear|listen|no|not|prohibited|secret|shh|tmi
+🙊	sich den Mund zuhaltendes Affengesicht	speak-no-evil monkey	affe|böse|geheimnis|gemein|geste|hand|heimlich|leise|nein|sagen|sprechen|still|tier|ups|verboten|zuhalten|animal|evil|face|forbidden|gesture|no|not|oops|prohibited|quiet|secret|speak|stealth
+💌	Liebesbrief	love letter	brief|herz|liebe|post|siegel|heart|mail|romance|valentine
+💘	Herz mit Pfeil	heart with arrow	liebe|143|adorbs|cupid|date|emotion|ily|love|romance|valentine
+💝	Herz mit Schleife	heart with ribbon	hochzeitstag|jahrestag|küsschen|küsse|liebe|valentinstag|xoxo|143|anniversary|emotion|ily|kisses|valentine
+💖	funkelndes Herz	sparkling heart	aufregung|funkeln|gefühl|glitzern|liebe|morgen|nacht|rosa|xoxo|143|emotion|excited|good|ily|kisses|morning|night|sparkle
+💗	wachsendes Herz	growing heart	aufregung|gefühl|herzschlag|küsschen|küsse|liebe|nervös|nervosität|puls|wachsen|xoxo|143|emotion|excited|heartpulse|ily|kisses|muah|nervous|pulse
+💓	schlagendes Herz	beating heart	gefühl|herzschlag|liebe|puls|pulsieren|schlagen|143|cardio|emotion|heartbeat|ily|love|pulsating|pulse
+💞	kreisende Herzen	revolving hearts	emotion|gefühl|herz|hochzeitstag|jahrestag|kreisen|liebe|süß|143|adorbs|anniversary|heart
+💕	zwei Herzen	two hearts	date|gefühl|herz|hochzeitstag|jahrestag|küsschen|küsse|liebe|rendezvous|xoxo|143|anniversary|dating|emotion|heart|ily|kisses|love|loving
+💟	Herzdekoration	heart decoration	deko|emotion|gefühl|herz|liebe|lila|violett|weiß|143|hearth|purple|white
+❣️	Herz als Ausrufezeichen	heart exclamation	satzzeichen|bang|heavy|mark|punctuation
+💔	gebrochenes Herz	broken heart	allein|gebrochen|gefühl|herzschmerz|liebeskummer|schmerz|traurig|trennung|zerbrochen|break|crushed|emotion|heartbroken|lonely|sad
+❤️‍🔥	Herz in Flammen	heart on fire	brennendes herz|leidenschaft|liebe|burn|love|lust|sacred
+❤️‍🩹	Herz mit Verband	mending heart	besserung|genesen|healthier|improving|recovering|recuperating|well
+❤️	Herz	heart	rotes herz|red heart|emotion|love|red
+🩷	pinkes Herz	pink heart	gefallen|gefällt|gefühl|liebe|mag|mögen|niedlich|rosa|süß|verliebt|143|adorable|cute|emotion|ily|like|love|special|sweet
+🧡	oranges Herz	orange heart	liebe|143
+💛	gelbes Herz	yellow heart	gefühl|gelb|herzlich|liebe|143|cardiac|emotion|ily|love
+💚	grünes Herz	green heart	gefühl|grün|liebe|romantisch|143|emotion|ily|love|romantic
+💙	blaues Herz	blue heart	blau|gefühl|liebe|romantisch|143|emotion|ily|love|romance
+🩵	hellblaues Herz	light blue heart	aquamarin|emotion|gefallen|gefällt|gefühl|hdl|hellblau|liebe|mag|mögen|niedlich|süß|türkis|zyan|143|cute|cyan|ily|like|love|sky|special|teal
+💜	lila Herz	purple heart	beste|gefühl|hdl|liebe|lilafarben|violett|143|bestest|emotion|ily|love
+🤎	braunes Herz	brown heart	braun|143
+🖤	schwarzes Herz	black heart	böse|schwarz|evil|wicked
+🩶	graues Herz	grey heart	emotion|grau|hdl|liebe|schieferfarben|silber|silberfarben|143|gray|ily|love|silver|slate|special
+🤍	weißes Herz	white heart	weiß|143
+💋	Kussabdruck	kiss mark	gefühl|knutsch|kuss|küssen|liebe|lippen|lippenstift|romantisch|sexy|dating|emotion|heart|kissing|lips|romance
+💯	100 Punkte	hundred points	punktestand|volle punktzahl|a+|agree|clearly|definitely|faithful|fleek|full|keep|perfect|point|score|true|truth|yup
+💢	Ärger	anger symbol	comic|wut|angry|mad|upset
+🫯	Kampfwolke	fight cloud	handgemenge|kampf|krawall|prügelei|rauferei|schlägerei|streit|wortgefecht|argument|brawl|debate|disagreement|ruckus|wrestle
+💥	Zusammenstoß	collision	bombe|boom|comic|explodieren|explosion|kollidieren|kollision|zusammenstoßen|bomb|collide|explode
+💫	schwindlig	dizzy	benommen|benommenheit|comic|komet|stern|sterne|sternschnuppe|shining|shooting|star|stars
+💦	Schweißtropfen	sweat droplets	comic|feucht|nass|schweiß|schwitzen|trainieren|training|tropfen|wasser|drip|droplet|drops|splashing|squirt|water|wet|work|workout
+💨	Staubwolke	dashing away	comic|rennen|weglaufen|cloud|dash|fart|fast|go|gone|gotta|running|smoke
+🕳️	Loch	hole	schwarz
+💬	Sprechblase mit drei Punkten	speech balloon	comic|dialog|gespräch|unterhaltung|bubble|message|sms|talk|text|typing
+👁️‍🗨️	Auge in Sprechblase	eye in speech bubble	dialog|reden|sprechen|zeuge|balloon|witness
+🗨️	Sprechblase links	left speech bubble	dialog|reden|sprechen|unterhaltung|balloon
+🗯️	Sprechblase für wütende Aussage rechts	right anger bubble	wütend|angry|balloon|mad
+💭	Gedankenblase	thought balloon	comic|nachdenken|bubble|cartoon|cloud|daydream|decisions|dream|idea|invent|invention|realize|think|thoughts|wonder
+💤	Schlafen	ZZZ	buchstaben|comic|gähn|langweilig|müde|nickerchen|öde|schlaf|schnarchen|good|goodnight|night|sleep|sleeping|sleepy|tired
+# Menschen und Körper	People and Body			
+👋^	winkende Hand	waving hand	auf wiedersehen|bis später|ciao|guten tag|hallo|hey|hi|tschüs|tschüss|winken|bye|cya|g2g|greetings|gtg|hello|later|outtie|ttfn|ttyl|wave|yo|you
+🤚^	erhobene Hand von hinten	raised back of hand	erhoben|erhobener handrücken|backhand
+🖐~	Hand mit gespreizten Fingern	hand with fingers splayed	5|finger|fünf|gespreizt|raised|stop
+✋^	erhobene Hand	raised hand	5|erhoben|halt|handfläche|high five|schlag ein|stopp|warte|five|high|stop
+🖖^	vulkanischer Gruß	vulcan salute	finger|grüßen|hand|hände|spreizen|hands
+🫱^	nach rechts weisende Hand	rightwards hand	ausgestreckt|ausstrecken|hände|händeschütteln|reichen|schütteln|weisen|handshake|hold|reach|right|rightward|shake
+🫲^	nach links weisende Hand	leftwards hand	ausgestreckt|ausstrecken|hände|händeschütteln|reichen|schütteln|weisen|handshake|hold|left|leftward|reach|shake
+🫳^	Hand mit Handfläche nach unten	palm down hand	abweisen|fallen lassen|fallenlassen|handgeste|hau ab|verscheuchen|wegscheuchen|wegschicken|dismiss|drop|dropped|pick|shoo|up
+🫴^	Hand mit Handfläche nach oben	palm up hand	anbieten|angebot|darbieten|einladen|entgegenstrecken|handgeste|kommen|locken|reichen|beckon|catch|come|hold|know|lift|me|offer|tell
+🫷^	nach links schiebende Hand	leftwards pushing hand	drücken|halt|high 5|high five|moment|nein|schieben|schluss|stopp|warte mal|warten|block|five|high|hold|leftward|pause|push|refuse|slap|stop|wait
+🫸^	nach rechts schiebende Hand	rightwards pushing hand	drücken|halt|high 5|high five|moment|nein|schieben|schluss|stopp|warte mal|warten|block|five|high|hold|pause|push|refuse|rightward|slap|stop|wait
+👌^	OK-Zeichen	OK hand	exzellent|finger|genial|in ordnung|natürlich|perfekt|super|awesome|bet|dope|fleek|fosho|got|gotcha|legit|okay|pinch|rad|sure|sweet|three
+🤌^	zusammengedrückte Finger	pinched fingers	bündelhand|fingerspitzen|gehts noch|geste|hand|handgeste|italienisch|was|zusammengedrückt|zusammengelegt|gesture|hold|huh|interrogation|patience|relax|sarcastic|ugh|what|zip
+🤏^	Wenig-Geste	pinching hand	betrag|finger|gering|geste|klein|menge|unbedeutend|wenig|winzig|amount|bit|fingers|little|small|sort
+✌~	Victory-Geste	victory hand	sieg|v|peace
+🤞^	Hand mit gekreuzten Fingern	crossed fingers	finger|gekreuzt|cross|luck
+🫰^	Hand mit gekreuztem Zeigefinger und Daumen	hand with index finger and thumb crossed	fingerherz|gekreuzt|geld|handgeste|kosten|teuer|<3|expensive|heart|love|money|snap
+🤟^	Ich-liebe-dich-Geste	love-you gesture	drei|finger|geste|hand|hdl|liebe|fingers|ily|love|three|you
+🤘^	Teufelsgruß	sign of the horns	corna|finger|hand|heavy|hörner|mano cornuta|metal|metalhand|pommesgabel|rock|teufel|yeah|rock-on
+🤙^	Ruf-mich-an-Handzeichen	call me hand	anruf|anrufen|ruf|shaka|hang|loose
+👈^	nach links weisender Zeigefinger	backhand index pointing left	finger|handrückseite|weisen|zeigen|hand|point
+👉^	nach rechts weisender Zeigefinger	backhand index pointing right	finger|handrückseite|weisen|zeigen|hand|point
+👆^	nach oben weisender Zeigefinger von hinten	backhand index pointing up	aufwärts|finger|handrücken|handrückseite|hier|hinauf|melden|rauf|weisen|zeigen|hand|point
+🖕^	Mittelfinger	middle finger	hand
+👇^	nach unten weisender Zeigefinger	backhand index pointing down	abwärts|finger|handrücken|handrückseite|hinab|hinunter|runter|weisen|zeigen|hand|point
+☝~	nach oben weisender Zeigefinger von vorne	index pointing up	finger|hand|handvorderseite|hier|melden|weisen|zeigen|point|this
+🫵^	auf Betrachter zeigender Zeigefinger	index pointing at the viewer	deuten|du|finger|fingerzeig|hand|handgeste|sie|stupsen|zeigen|poke|you
+👍^	Daumen hoch	thumbs up	einverstanden|finger|gut|hand|in ordnung|jawohl|klar|klasse|like|nach oben|ok|super|top|+1|good|thumb|yes
+👎^	Daumen runter	thumbs down	hand|nach unten|schlecht|-1|bad|dislike|good|no|nope|thumb
+🫹^	Daumen nach links	leftwards thumb sign	geschlossene finger|neutral|zeigen|grip|left|point|that|this
+🫺^	Daumen nach rechts	rightwards thumb sign	geschlossene finger|neutral|zeigen|grip|point|right|that|this
+✊^	erhobene Faust	raised fist	erhoben|hand|kampf|solidarität|clenched|punch|solidarity
+👊^	geballte Faust	oncoming fist	absolut|bro|geballt|hand|korrekt|zustimmen|absolutely|agree|boom|bruh|bump|clenched|correct|knuckle|pound|punch|rock|ttyl
+🤛^	Faust nach links	left-facing fist	hand|leftwards
+🤜^	Faust nach rechts	right-facing fist	hand|rightwards
+👏^	klatschende Hände	clapping hands	applaudieren|applaus|beifall|gratulation|großartig|gut|hand|klatschen|klatschend|toll|applause|approval|awesome|clap|congrats|congratulations|excited|good|great|homie|job|nice|prayed|well|yay
+🙌^	zwei erhobene Handflächen	raising hands	erhoben|feiern|geste|hände|hurra|celebration|gesture|hand|hooray|praise|raised
+🫶^	Hände, die Herz bilden	heart hands	<3|finger|geste|händeherz|handgeste|handherz|hdl|liebe|love|you
+👐^	offene Hände	open hands	jazz|offen|umarmen|umarmung|hand|hug|swerve
+🤲^	Handflächen nach oben	palms up together	beten|gebet|hand|hände|zusammen|cupped|dua|hands|pray|prayer|wish
+🤝^	Handschlag	handshake	hände|händeschütteln|vereinbarung|agreement|deal|hand|meeting|shake
+🙏^	zusammengelegte Handflächen	folded hands	beten|betend|bitten|danke|danken|gebet|gefaltet|grüßen|zusammengelegt|appreciate|ask|beg|blessed|bow|cmon|five|gesture|hand|high|please|pray|thanks|thx
+✍~	schreibende Hand	writing hand	schreiben|schreibend|stift|write
+💅^	Nagellack	nail polish	kosmetik|maniküre|nagel|nagelpflege|bored|care|cosmetics|done|makeup|manicure|whatever
+🤳^	Selfie	selfie	smartphone|camera|phone
+💪^	angespannter Bizeps	flexed biceps	arm|bodybuilder|bro|fitnessstudio|gewichtheben|muckies|muskeln|stark|training|beast|bench|curls|flex|gains|gym|jacked|muscle|press|ripped|strong|weightlift
+🦾	Armprothese	mechanical arm	barrierefreiheit|prothese|accessibility|prosthetic
+🦿	Beinprothese	mechanical leg	barrierefreiheit|bein|prothese|accessibility|prosthetic
+🦵^	Bein	leg	extremität|fuß|gebeugtes knie|gliedmaße|knie|körperglied|körperteil|treten|tritt|bent|foot|kick|knee|limb
+🦶^	Fuß	foot	füße|kick|knöchel|körperteil|stampfen|treten|tritt|ankle|feet|stomp
+👂^	Ohr	ear	hören|körperteil|body|ears|hear|hearing|listen|listening|sound
+🦻^	Ohr mit Hörgerät	ear with hearing aid	barrierefreiheit|gehörlos|hilfsgerät|hörhilfe|schwerhörig|taub|accessibility|hard
+👃^	Nase	nose	körperteil|riechen|body|noses|nosey|odor|smell|smells
+🧠	Gehirn	brain	hirn|intelligent|intelligenz|klug|schlau|smart
+🫀	Herz (Organ)	anatomical heart	anatomie|herzschlag|körper|körperteil|mensch|organ|puls|schlagen|beat|cardiology|heartbeat|pulse|real|red
+🫁	Lunge	lungs	atem|atmen|ausatmen|einatmen|körper|körperteil|lungenflügel|mensch|organ|breath|breathe|exhalation|inhalation|lung|respiration
+🦷	Zahn	tooth	perlweiß|weiß|zahnarzt|zahnärztin|zähne|dentist|pearly|teeth|white
+🦴	Knochen	bone	hund|hundeknochen|kauknochen|skelett|bones|dog|skeleton|wishbone
+👀	Augen	eyes	auge|gesicht|gucken|schauen|sehen|body|eye|face|googly|look|looking|omg|peep|see|seeing
+👁️	Auge	eye	blick|körper|körperteil|schauen|sehen|1|body|one
+👅	Zunge	tongue	ätsch|hmm|körperteil|lecken|lecker|mmh|body|lick|slurp
+👄	Mund	mouth	körperteil|kuss|lippen|lippenstift|beauty|body|kiss|kissing|lips|lipstick
+🫦	auf Lippe beißen	biting lip	angst|ängstlich|besorgt|flirten|flirtend|kuss|lippenstift|mund|nervös|sexy|unbehaglich|zähne|anxious|bite|fear|flirt|flirting|kiss|lipstick|nervous|uncomfortable|worried|worry
+👶^	Baby	baby	gesicht|jung|kind|kleinkind|locke|babies|children|goo|infant|newborn|pregnant|young
+🧒^	Kind	child	enkelkind|jung|jünger|munter|strahlend|bright-eyed|grandchild|kid|young|younger
+👦^	Junge	boy	enkelsohn|gesicht|jung|jünger|kind|munter|sohn|strahlend|bright-eyed|child|grandson|kid|son|young|younger
+👧^	Mädchen	girl	enkeltochter|gesicht|jung|jünger|kind|munter|strahlend|tochter|bright-eyed|child|daughter|granddaughter|kid|virgo|young|younger|zodiac
+🧑^	Person	person	erwachsen|erwachsene person|mensch|adult
+👱^	Person: blondes Haar	person: blond hair	blondhaarig|gesicht|mensch|blond-haired|human
+👨^	Mann	man	erwachsen|gesicht|adult|bro
+🧔^	Person: Bart	person: beard	bärtig|schnurrbart|bearded|whiskers
+🧔^‍♂️	Mann: Bart	man: beard	mann mit bart|mann: bart|bearded|whiskers
+🧔^‍♀️	Frau: Bart	woman: beard	frau mit bart|frau: bart|bearded|whiskers
+👨^‍🦰	Mann: rotes Haar	man: red hair	erwachsen|gesicht|adult|bro
+👨^‍🦱	Mann: lockiges Haar	man: curly hair	erwachsen|gesicht|adult|bro
+👨^‍🦳	Mann: weißes Haar	man: white hair	erwachsen|gesicht|adult|bro
+👨^‍🦲	Mann: Glatze	man: bald	erwachsen|gesicht|adult|bro
+👩^	Frau	woman	erwachsen|gesicht|adult|lady
+👩^‍🦰	Frau: rotes Haar	woman: red hair	erwachsen|gesicht|adult|lady
+🧑^‍🦰	Person: rotes Haar	person: red hair	erwachsen|erwachsene person|mensch|adult
+👩^‍🦱	Frau: lockiges Haar	woman: curly hair	erwachsen|gesicht|adult|lady
+🧑^‍🦱	Person: lockiges Haar	person: curly hair	erwachsen|erwachsene person|mensch|adult
+👩^‍🦳	Frau: weißes Haar	woman: white hair	erwachsen|gesicht|adult|lady
+🧑^‍🦳	Person: weißes Haar	person: white hair	erwachsen|erwachsene person|mensch|adult
+👩^‍🦲	Frau: Glatze	woman: bald	erwachsen|gesicht|adult|lady
+🧑^‍🦲	Person: Glatze	person: bald	erwachsen|erwachsene person|mensch|adult
+👱^‍♀️	Frau: blond	woman: blond hair	blonde frau|frau: blond|gesicht|haar|blond-haired|blonde
+👱^‍♂️	Mann: blond	man: blond hair	blonder mann|gesicht|haar|mann: blond|blond-haired
+🧓^	ältere Person	older person	alt|älter|erwachsen|großeltern|mensch|weise|adult|elderly|grandparent|old|wise
+👴^	älterer Mann	old man	alt|älter|erwachsen|großeltern|großvater|mensch|opa|senior|weise|adult|bald|elderly|gramps|grandfather|grandpa|wise
+👵^	ältere Frau	old woman	alt|älter|erwachsen|großeltern|großmutter|mensch|oma|seniorin|weise|adult|elderly|grandma|grandmother|granny|lady|wise
+🙍^	missmutige Person	person frowning	frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert|annoyed|disappointed|disgruntled|disturbed|frown|frustrated|gesture|irritated|upset
+🙍^‍♂️	missmutiger Mann	man frowning	frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert|annoyed|disappointed|disgruntled|disturbed|frown|frustrated|gesture|irritated|upset
+🙍^‍♀️	missmutige Frau	woman frowning	frustriert|gesicht|missmutig|runzeln|stirnrunzelnd|unzufrieden|verärgert|annoyed|disappointed|disgruntled|disturbed|frown|frustrated|gesture|irritated|upset
+🙎^	schmollende Person	person pouting	eingeschnappt|enttäuscht|jammerd|jammern|schmollen|schmollend|verärgert|disappointed|downtrodden|frown|grimace|scowl|sulk|upset|whine
+🙎^‍♂️	schmollender Mann	man pouting	eingeschnappt|enttäuscht|jammerd|jammern|schmollen|schmollend|verärgert|disappointed|downtrodden|frown|grimace|scowl|sulk|upset|whine
+🙎^‍♀️	schmollende Frau	woman pouting	eingeschnappt|enttäuscht|jammerd|jammern|schmollen|schmollend|verärgert|disappointed|downtrodden|frown|grimace|scowl|sulk|upset|whine
+🙅^	Person mit überkreuzten Armen	person gesturing NO	arme|gesicht|nein|nicht|überkreuzt|verbieten|verboten|forbidden|gesture|hand|not|prohibit
+🙅^‍♂️	Mann mit überkreuzten Armen	man gesturing NO	arme|gesicht|nein|nicht|überkreuzt|verbieten|verboten|forbidden|gesture|hand|not|prohibit
+🙅^‍♀️	Frau mit überkreuzten Armen	woman gesturing NO	arme|gesicht|forbidden|gesture|hand|not|prohibit
+🙆^	Person mit Händen auf dem Kopf	person gesturing OK	geste|hände|oje|omg|über kopf|übung|exercise|gesture|hand
+🙆^‍♂️	Mann mit Händen auf dem Kopf	man gesturing OK	geste|hände|oje|omg|über kopf|übung|exercise|gesture|hand
+🙆^‍♀️	Frau mit Händen auf dem Kopf	woman gesturing OK	geste|hände|oje|omg|über kopf|übung|exercise|gesture|hand
+💁^	Infoschalter-Mitarbeiter(in)	person tipping hand	abgekippt|beleidigen|gerüchte|geste|klatsch|klatschen|sarkasmus|sarkastisch|tratsch|tratschen|fetch|flick|flip|gossip|sarcasm|sarcastic|sassy|seriously|whatever
+💁^‍♂️	Infoschalter-Mitarbeiter	man tipping hand	abgekippt|beleidigen|gerüchte|geste|klatsch|klatschen|mann|sarkasmus|sarkastisch|tratsch|tratschen|fetch|flick|flip|gossip|sarcasm|sarcastic|sassy|seriously|whatever
+💁^‍♀️	Infoschalter-Mitarbeiterin	woman tipping hand	auskunft|frau|informationen|fetch|flick|flip|gossip|sarcasm|sarcastic|sassy|seriously|whatever
+🙋^	Person mit erhobenem Arm	person raising hand	aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|sich melden|wissen|gesture|here|know|me|pick|question|raise
+🙋^‍♂️	Mann mit erhobenem Arm	man raising hand	aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|sich melden|wissen|gesture|here|know|me|pick|question|raise
+🙋^‍♀️	Frau mit erhobenem Arm	woman raising hand	aufzeigen|drankommen|drannehmen|frage|geste|heben|hier|ich|sich melden|wissen|gesture|here|know|me|pick|question|raise
+🧏^	gehörlose Person	deaf person	barrierefreiheit|gehörlos|hören|ohr|schwerhörig|taub|accessibility|ear|gesture|hear
+🧏^‍♂️	gehörloser Mann	deaf man	gehörlos|taub|accessibility|ear|gesture|hear
+🧏^‍♀️	gehörlose Frau	deaf woman	gehörlos|taub|accessibility|ear|gesture|hear
+🙇^	sich verbeugende Person	person bowing	bedauern|bitten|demut|entschuldigung|geste|kniefall|meditation|meditieren|sorry|unterwerfen|verbeugen|verzeihung|apology|ask|beg|bow|favor|forgive|gesture|meditate|pity|regret
+🙇^‍♂️	sich verbeugender Mann	man bowing	demut|verbeugen|apology|ask|beg|bow|favor|forgive|gesture|meditate|meditation|pity|regret|sorry
+🙇^‍♀️	sich verbeugende Frau	woman bowing	bedauern|bitten|demut|entschuldigung|geste|kniefall|meditation|meditieren|sorry|unterwerfen|verbeugen|verzeihung|apology|ask|beg|bow|favor|forgive|gesture|meditate|pity|regret
+🤦^	sich an den Kopf fassende Person	person facepalming	fassen|frustriert|genervt|gesicht|oh nein|omg|unfassbar|unglaublich|verzweifelt|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|shock|smh
+🤦^‍♂️	sich an den Kopf fassender Mann	man facepalming	fassen|frustriert|genervt|gesicht|oh nein|omg|unfassbar|unglaublich|verzweifelt|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|shock|smh
+🤦^‍♀️	sich an den Kopf fassende Frau	woman facepalming	fassen|frustriert|genervt|gesicht|oh nein|omg|unfassbar|unglaublich|verzweifelt|again|bewilder|disbelief|exasperation|facepalm|no|not|oh|shock|smh
+🤷^	schulterzuckende Person	person shrugging	egal|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|shrug|whatever|who
+🤷^‍♂️	schulterzuckender Mann	man shrugging	egal|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|shrug|whatever|who
+🤷^‍♀️	schulterzuckende Frau	woman shrugging	egal|gleichgültig|keine ahnung|schultern zucken|schulterzuckend|weiß nicht|zweifel|doubt|dunno|guess|idk|ignorance|indifference|knows|maybe|shrug|whatever|who
+🧑^‍⚕️	Arzt/Ärztin	health worker	arztkittel|doktor(in)|doctor|healthcare|nurse|therapist
+👨^‍⚕️	Arzt	man health worker	arztkittel|doktor|krankenpfleger|pfleger|doctor|healthcare|nurse|therapist
+👩^‍⚕️	Ärztin	woman health worker	arztkittel|doktor|krankenschwester|pflegerin|doctor|healthcare|nurse|therapist
+🧑^‍🎓	Student(in)	student	absolvent(in)|doktorhut|uni|graduate
+👨^‍🎓	Student	man student	absolvent|diplom|doktorhut|uni|graduate
+👩^‍🎓	Studentin	woman student	abschluss|absolventin|diplom|doktorhut|uni|graduate
+🧑^‍🏫	Lehrer(in)	teacher	dozent(in)|professor(in)|instructor|lecturer|professor
+👨^‍🏫	Lehrer	man teacher	dozent|mann|professor|tafel|instructor|lecturer
+👩^‍🏫	Lehrerin	woman teacher	dozentin|frau|professorin|instructor|lecturer|professor
+🧑^‍⚖️	Richter(in)	judge	waage|justice|law|scales
+👨^‍⚖️	Richter	man judge	gerechtigkeit|mann|recht|justice|law|scales
+👩^‍⚖️	Richterin	woman judge	frau|gerechtigkeit|recht|justice|law|scales
+🧑^‍🌾	Bauer/Bäuerin	farmer	farmer(in)|gärtner(in)|landwirt(in)|gardener|rancher
+👨^‍🌾	Bauer	man farmer	ähre|gärtner|landwirt|rancher|gardener
+👩^‍🌾	Bäuerin	woman farmer	ähre|farmerin|gärtnerin|landwirtin|gardener|rancher
+🧑^‍🍳	Koch/Köchin	cook	kochen|chef
+👨^‍🍳	Koch	man cook	kochen|restaurant|chef
+👩^‍🍳	Köchin	woman cook	kochen|chef
+🧑^‍🔧	Mechaniker(in)	mechanic	elektriker(in)|klempner(in)|electrician|plumber|tradesperson
+👨^‍🔧	Mechaniker	man mechanic	elektriker|handwerker|klempner|mann|electrician|plumber|tradesperson
+👩^‍🔧	Mechanikerin	woman mechanic	elektrikerin|frau|handwerkerin|klempnerin|electrician|plumber|tradesperson
+🧑^‍🏭	Fabrikarbeiter(in)	factory worker	arbeiter(in)|fabrik|industriell|montage|assembly|industrial
+👨^‍🏭	Fabrikarbeiter	man factory worker	fabrik|helm|assembly|industrial
+👩^‍🏭	Fabrikarbeiterin	woman factory worker	fabrik|frau|helm|assembly|industrial
+🧑^‍💼	Büroangestellte(r)	office worker	architekt(in)|business|manager(in)|schlips und kragen|architect|manager|white-collar
+👨^‍💼	Büroangestellter	man office worker	angestellter|büro|manager|mann|architect|business|white-collar
+👩^‍💼	Büroangestellte	woman office worker	angestellte|büro|frau|managerin|mangerin|architect|business|manager|white-collar
+🧑^‍🔬	Wissenschaftler(in)	scientist	forscher(in)|labor|biologist|chemist|engineer|mathematician|physicist
+👨^‍🔬	Wissenschaftler	man scientist	chemie|forscher|labor|biologist|chemist|engineer|mathematician|physicist
+👩^‍🔬	Wissenschaftlerin	woman scientist	forscherin|frau|labor|biologist|chemist|engineer|mathematician|physicist
+🧑^‍💻	IT-Experte/IT-Expertin	technologist	bildschirm|computer|entwickler(in)|coder|developer|inventor|software
+👨^‍💻	IT-Experte	man technologist	arbeit|bildschirm|büro|computer|entwickler|mann|office|coder|developer|inventor|software
+👩^‍💻	IT-Expertin	woman technologist	arbeit|bildschirm|büro|computer|entwickler|entwicklerin|frau|laptop|office|coder|developer|inventor|software
+🧑^‍🎤	Sänger(in)	singer	entertainer(in)|rock|star|actor|entertainer|rockstar
+👨^‍🎤	Sänger	man singer	mann|mikrofon|popstar|schauspieler|actor|entertainer|rock|rockstar|star
+👩^‍🎤	Sängerin	woman singer	frau|mikrofon|popstar|schauspielerin|actor|entertainer|rock|rockstar|star
+🧑^‍🎨	Künstler(in)	artist	farbpalette|maler(in)|palette
+👨^‍🎨	Künstler	man artist	farbpalette|maler|mann|palette
+👩^‍🎨	Künstlerin	woman artist	farbpalette|frau|malerin|palette
+🧑^‍✈️	Pilot(in)	pilot	flugzeug|plane
+👨^‍✈️	Pilot	man pilot	flugzeug|mann|plane
+👩^‍✈️	Pilotin	woman pilot	flieger|flugzeug|frau|plane
+🧑^‍🚀	Astronaut(in)	astronaut	raumfahrt|weltraum|rocket|space
+👨^‍🚀	Astronaut	man astronaut	mann|raumfahrt|weltraum|rocket|space
+👩^‍🚀	Astronautin	woman astronaut	frau|raumfahrt|weltraum|rocket|space
+🧑^‍🚒	Feuerwehrmann/-frau	firefighter	feuerwehrhelm|fire|firetruck
+👨^‍🚒	Feuerwehrmann	man firefighter	feuerwehr|feuerwehrhelm|mann|fire|firetruck
+👩^‍🚒	Feuerwehrfrau	woman firefighter	feuerwehrhelm|frau|fire|firetruck
+👮^	Polizist(in)	police officer	beruf|festnehmen|gesetzeshüter|gesicht|person|polizei|polizist|polizistin|uniform|verhaften|apprehend|arrest|citation|cop|law|over|pulled|undercover
+👮^‍♂️	Polizist	man police officer	mann|polizei|apprehend|arrest|citation|cop|law|over|pulled|undercover
+👮^‍♀️	Polizistin	woman police officer	beruf|festnehmen|frau|gesetzeshüterin|person|polizei|uniform|verhaften|apprehend|arrest|citation|cop|law|over|pulled|undercover
+🕵~	Detektiv(in)	detective	detektiv|lupe|sherlock|spion|sleuth|spy
+🕵~‍♂️	Detektiv	man detective	mann|spion|sleuth|spy
+🕵~‍♀️	Detektivin	woman detective	frau|spionage|spionin|sleuth|spy
+💂^	Wache	guard	bärenfellmütze|buckingham palace|gesicht|london|wachfrau|wachmann|wachsoldat|wachsoldatin|wächter|buckingham|helmet|palace
+💂^‍♂️	Wachsoldat	man guard	buckingham palace|wache|buckingham|helmet|london|palace
+💂^‍♀️	Wachsoldatin	woman guard	buckingham|buckingham palace|helm|london|palast|wache|wächter|helmet|palace
+🥷^	Ninja	ninja	ausdauer|geheimmission|kämpfer|killer|krieger|kunoichi|mörder|person|shinobi|soldat|vermummt|assassin|fight|fighter|hidden|secret|skills|sly|soldier|stealth|war
+👷^	Bauarbeiter(in)	construction worker	arbeit|bau|bauarbeiter|bauarbeiterin|beruf|gesicht|helm|person|schutzhelm|umbauen|build|fix|hardhat|hat|man|rebuild|remodel|repair|work
+👷^‍♂️	Bauarbeiter	man construction worker	baustelle|helm|build|fix|hardhat|hat|rebuild|remodel|repair|work
+👷^‍♀️	Bauarbeiterin	woman construction worker	bauarbeiter|baustelle|frau|helm|mann|build|fix|hardhat|hat|man|rebuild|remodel|repair|work
+🫅^	Person mit Krone	person with crown	adelig|könig|königin|königlich|königliche hoheit|krönung|monarch|monarchin|prinz|prinzessin|noble|regal|royal|royalty
+🤴^	Prinz	prince	krone|crown|fairy|fairytale|fantasy|king|royal|royalty|tale
+👸^	Prinzessin	princess	gesicht|krone|märchen|crown|fairy|fairytale|fantasy|queen|royal|royalty|tale
+👳^	Person mit Turban	person wearing turban	bart|dreitagebart
+👳^‍♂️	Mann mit Turban	man wearing turban	gesicht
+👳^‍♀️	Frau mit Turban	woman wearing turban	gesicht
+👲^	Mann mit chinesischem Hut	person with skullcap	china|chinesisch|gesicht|kappe|mütze|cap|chinese|gua|guapi|hat|mao|pi
+🧕^	Frau mit Kopftuch	woman with headscarf	hidschab|hijab|mantilla|person|tichel|tuch|bandana|head|kerchief
+🤵^	Person im Smoking	person in tuxedo	anzug|bräutigam|formell|mann|vornehm|formal|wedding
+🤵^‍♂️	Mann im Smoking	man in tuxedo	formal|groom|wedding
+🤵^‍♀️	Frau im Smoking	woman in tuxedo	formal|wedding
+👰^	Person mit Schleier	person with veil	braut|braut mit schleier|gesicht|hochzeit|wedding
+👰^‍♂️	Mann mit Schleier	man with veil	wedding
+👰^‍♀️	Frau mit Schleier	woman with veil	bride|wedding
+🤰^	schwangere Frau	pregnant woman	schwanger
+🫃^	schwangerer Mann	pregnant man	aufgebläht|bauch|dick|person|schwanger|überfressen|zu viel gegessen|belly|bloated|full|overeat
+🫄^	schwangere Person	pregnant person	aufgebläht|bauch|dick|dicker bauch|schwanger|schwangerschaft|überfressen|zu viel gegessen|belly|bloated|full|overeat|stuffed
+🤱^	Stillen	breast-feeding	baby|brust|frau|person|breast|feeding|mom|mother|nursing|woman
+👩^‍🍼	Frau, die Baby die Flasche gibt	woman feeding baby	eltern|flasche geben|flasche gebende frau|füttern|mama|milch|mutter|neugeborenes|person|säugling|feed|mom|mother|nanny|newborn|nursing
+👨^‍🍼	Mann, der Baby die Flasche gibt	man feeding baby	flasche geben|flasche gebender mann|füttern|dad|father|feed|nanny|newborn|nursing
+🧑^‍🍼	Person, die Baby die Flasche gibt	person feeding baby	flasche geben|flasche gebende person|feed|nanny|newborn|nursing|parent
+👼^	Putte	baby angel	engel|gesicht|kind|märchen|church|face|fairy|fairytale|fantasy|tale
+🎅^	Weihnachtsmann	Santa Claus	weihnachten|celebration|christmas|fairy|fantasy|father|holiday|merry|tale|xmas
+🤶^	Weihnachtsfrau	Mrs. Claus	weihnachten|celebration|christmas|fairy|fantasy|holiday|merry|mother|mrs|santa|tale|xmas
+🧑^‍🎄	Weihnachtsperson	Mx Claus	gesicht|gesicht mit hut|person|santa claus|weihnachten|weihnachtsfrau|weihnachtshut|weihnachtsmann|weihnachtsmütze|celebration|christmas|fairy|fantasy|holiday|merry|santa|tale|xmas
+🦸^	Superheld(in)	superhero	held|person|superheld|superheldin|superkraft|superkräfte|superman|übermensch|umhang|good|hero|superpower
+🦸^‍♂️	Superheld	man superhero	held|good|hero|superpower
+🦸^‍♀️	Heldin	woman superhero	superheldin|good|hero|heroine|superpower
+🦹^	Bösewicht	supervillain	böse|bösewichtin|krimineller|person|schurke|schurkin|superkräfte|superschurke|superschurkin|verbrecher|bad|criminal|evil|superpower|villain
+🦹^‍♂️	männlicher Bösewicht	man supervillain	böse|bad|criminal|evil|superpower|villain
+🦹^‍♀️	weiblicher Bösewicht	woman supervillain	böse|bad|criminal|evil|superpower|villain
+🧙^	Magier(in)	mage	hexe|hexenmeister|magier|magiker|person|zauberer|zauberin|zaubern|zauberspruch|zauberstab|fantasy|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard
+🧙^‍♂️	Magier	man mage	hexenmeister|zauberer|fantasy|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard
+🧙^‍♀️	Magierin	woman mage	hexe|zauberin|fantasy|magic|play|sorcerer|sorceress|sorcery|spell|summon|witch|wizard
+🧚^	Märchenfee	fairy	elf|elfe|fantasy|fee|flügel|geflügelt|märchen|mystisch|person|wesen|fairytale|myth|pixie|tale|wings
+🧚^‍♂️	männliche Fee	man fairy	oberon|puck|zauberer|fairytale|fantasy|myth|person|pixie|tale|wings
+🧚^‍♀️	Fee	woman fairy	titania|fairytale|fantasy|myth|person|pixie|tale|wings
+🧛^	Vampir	vampire	blutsauger|dracula|halloween|person|reißzähne|untot|untoter|zähne|blood|fangs|scary|supernatural|teeth|undead
+🧛^‍♂️	männlicher Vampir	man vampire	dracula|untoter|blood|fangs|halloween|scary|supernatural|teeth|undead
+🧛^‍♀️	weiblicher Vampir	woman vampire	untoter|blood|fangs|halloween|scary|supernatural|teeth|undead
+🧜^	Wassermensch	merperson	märchen|meerjungfrau|meermann|nixe|person|sirene|wasserfrau|wassermann|creature|fairytale|folklore|ocean|sea|siren|trident
+🧜^‍♂️	Wassermann	merman	triton|creature|fairytale|folklore|neptune|ocean|poseidon|sea|siren|trident
+🧜^‍♀️	Meerjungfrau	mermaid	nixe|wasserfrau|creature|fairytale|folklore|merwoman|ocean|sea|siren|trident
+🧝^	Elf(e)	elf	elbe|elben|elbin|elfe|fantasy|herr der ringe|magie|magisch|person|elves|enchantment|folklore|magic|magical|myth
+🧝^‍♂️	Elf	man elf	alb|elbe|magisch|elves|enchantment|fantasy|folklore|magic|magical|myth
+🧝^‍♀️	Elfe	woman elf	elbin|magisch|elves|enchantment|fantasy|folklore|magic|magical|myth
+🧞	Flaschengeist	genie	aladdin|aladin|dschinn|lampe|person|wunderlampe|wünsche|djinn|fantasy|jinn|lamp|myth|rub|wishes
+🧞‍♂️	männlicher Flaschengeist	man genie	dschinn|djinn|fantasy|jinn|lamp|myth|rub|wishes
+🧞‍♀️	weiblicher Flaschengeist	woman genie	dschinn|djinn|fantasy|jinn|lamp|myth|rub|wishes
+🧟	Zombie	zombie	apokalypse|halloween|horror|person|untot|untoter|walking dead|wandelnder toter|apocalypse|dead|scary|undead|walking
+🧟‍♂️	männlicher Zombie	man zombie	untoter|wandelnder toter|apocalypse|dead|halloween|horror|scary|undead|walking
+🧟‍♀️	weiblicher Zombie	woman zombie	untote|wandelnde tote|apocalypse|dead|halloween|horror|scary|undead|walking
+🧌	Troll	troll	fantasy|gruslig|kobold|märchen|monster|ork|ungeheuer|fairy|tale|trolling
+🫈	haariges Wesen	hairy creature	bigfoot|fabelwesen|gigant|haarig|kryptid|riese|sasquatch|wald|wilder mann|woodwose|yeti|cryptid|forest|giant
+💆^	Person, die eine Kopfmassage bekommt	person getting massage	behandlung|entspannen|kopfschmerzen|migräne|person, die eine kopfmassage bekommt|salon|spa|therapie|face|headache|relax|relaxing|soothe|tension|therapy|treatment
+💆^‍♂️	Mann, der eine Kopfmassage bekommt	man getting massage	entspannen|kopfschmerzen|mann, der eine kopfmassage bekommt|salon|face|headache|relax|relaxing|soothe|spa|tension|therapy|treatment
+💆^‍♀️	Frau, die eine Kopfmassage bekommt	woman getting massage	behandlung|entspannen|entspannend|gesicht|kopf|kopfschmerzen|kopfweh|lindern|relaxen|salon|spa|therapie|verspannung|face|headache|relax|relaxing|soothe|tension|therapy|treatment
+💇^	Person beim Haareschneiden	person getting haircut	friseur|friseurin|friseuse|frisör|frisörin|frisur|haare|haarschnitt|schere|barber|beauty|chop|cosmetology|cut|groom|hair|parlor|shears|style
+💇^‍♂️	Mann beim Haareschneiden	man getting haircut	friseur|frisur|haarschnitt|salon|schere|barber|beauty|chop|cosmetology|cut|groom|hair|parlor|person|shears|style
+💇^‍♀️	Frau beim Haareschneiden	woman getting haircut	friseur|haarschnitt|schere|barber|beauty|chop|cosmetology|cut|groom|hair|parlor|person|shears|style
+🚶^	Fußgänger(in)	person walking	fußgänger|fußgängerin|gehen|gehend|schlendern|schlurfen|wandern|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk
+🚶^‍♂️	Fußgänger	man walking	gehen|mann|spaziergang|amble|gait|hike|pace|pedestrian|stride|stroll|walk
+🚶^‍♀️	Fußgängerin	woman walking	frau|gehen|schlendern|spazieren|spaziergang|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk
+🚶^‍➡️	Fußgänger(in): nach rechts	person walking: facing right	fußgänger|fußgängerin|gehen|gehend|schlendern|schlurfen|wandern|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk
+🚶^‍♀️‍➡️	Fußgängerin: nach rechts	woman walking: facing right	frau|gehen|schlendern|spazieren|spaziergang|amble|gait|hike|man|pace|pedestrian|stride|stroll|walk
+🚶^‍♂️‍➡️	Fußgänger: nach rechts	man walking: facing right	gehen|mann|spaziergang|amble|gait|hike|pace|pedestrian|stride|stroll|walk
+🧍^	stehende Person	person standing	mensch|stand|stehen
+🧍^‍♂️	stehender Mann	man standing	stehen|stand
+🧍^‍♀️	stehende Frau	woman standing	stehen|stand
+🧎^	kniende Person	person kneeling	fersensitz|knien|kniend|meditation|meditieren|mensch|seiza|zazen|kneel|knees
+🧎^‍♂️	kniender Mann	man kneeling	kniend|kneel|knees
+🧎^‍♀️	kniende Frau	woman kneeling	kniend|kneel|knees
+🧎^‍➡️	kniende Person: nach rechts	person kneeling: facing right	fersensitz|knien|kniend|meditation|meditieren|mensch|seiza|zazen|kneel|knees
+🧎^‍♀️‍➡️	kniende Frau: nach rechts	woman kneeling: facing right	kniend|kneel|knees
+🧎^‍♂️‍➡️	kniender Mann: nach rechts	man kneeling: facing right	kniend|kneel|knees
+🧑^‍🦯	Person mit Langstock	person with white cane	barrierefreiheit|blind|person mit blindenstock|accessibility|probing
+🧑^‍🦯‍➡️	Person mit Langstock: nach rechts	person with white cane: facing right	barrierefreiheit|blind|person mit blindenstock|accessibility|probing
+👨^‍🦯	Mann mit Langstock	man with white cane	barrierefreiheit|behinderung|blind|mann mit blindenstock|mann mit gehstock|mensch|person|sehbehindert|accessibility|probing
+👨^‍🦯‍➡️	Mann mit Langstock: nach rechts	man with white cane: facing right	barrierefreiheit|behinderung|blind|mann mit blindenstock|mann mit gehstock|mensch|person|sehbehindert|accessibility|probing
+👩^‍🦯	Frau mit Langstock	woman with white cane	barrierefreiheit|behinderung|blind|frau mit blindenstock|frau mit gehstock|mensch|person|accessibility|probing
+👩^‍🦯‍➡️	Frau mit Langstock: nach rechts	woman with white cane: facing right	barrierefreiheit|behinderung|blind|frau mit blindenstock|frau mit gehstock|mensch|person|accessibility|probing
+🧑^‍🦼	Person in elektrischem Rollstuhl	person in motorized wheelchair	barrierefreiheit|accessibility
+🧑^‍🦼‍➡️	Person in elektrischem Rollstuhl: nach rechts	person in motorized wheelchair: facing right	barrierefreiheit|accessibility
+👨^‍🦼	Mann in elektrischem Rollstuhl	man in motorized wheelchair	barrierefreiheit|behinderung|mensch|person|accessibility
+👨^‍🦼‍➡️	Mann in elektrischem Rollstuhl: nach rechts	man in motorized wheelchair: facing right	barrierefreiheit|behinderung|mensch|person|accessibility
+👩^‍🦼	Frau in elektrischem Rollstuhl	woman in motorized wheelchair	barrierefreiheit|behinderung|mensch|person|accessibility
+👩^‍🦼‍➡️	Frau in elektrischem Rollstuhl: nach rechts	woman in motorized wheelchair: facing right	barrierefreiheit|behinderung|mensch|person|accessibility
+🧑^‍🦽	Person in manuellem Rollstuhl	person in manual wheelchair	barrierefreiheit|accessibility
+🧑^‍🦽‍➡️	Person in manuellem Rollstuhl: nach rechts	person in manual wheelchair: facing right	barrierefreiheit|accessibility
+👨^‍🦽	Mann in manuellem Rollstuhl	man in manual wheelchair	barrierefreiheit|behinderung|mensch|person|accessibility
+👨^‍🦽‍➡️	Mann in manuellem Rollstuhl: nach rechts	man in manual wheelchair: facing right	barrierefreiheit|behinderung|mensch|person|accessibility
+👩^‍🦽	Frau in manuellem Rollstuhl	woman in manual wheelchair	barrierefreiheit|behinderung|mensch|person|accessibility
+👩^‍🦽‍➡️	Frau in manuellem Rollstuhl: nach rechts	woman in manual wheelchair: facing right	barrierefreiheit|behinderung|mensch|person|accessibility
+🏃^	laufende Person	person running	eilig|joggen|laufen|läufer|läuferin|marathon|rennen|schnell|sport|fast|hurry|move|quick|race|racing|run|rush|speed
+🏃^‍♂️	laufender Mann	man running	joggen|jogger|laufen|marathon|fast|hurry|move|quick|race|racing|run|rush|speed
+🏃^‍♀️	laufende Frau	woman running	athlet|athletin|joggen|joggerin|laufen|läufer|läuferin|marathon|rennen|renner|rennerin|rennt|schell|fast|hurry|move|quick|race|racing|run|rush|speed
+🏃^‍➡️	laufende Person: nach rechts	person running: facing right	eilig|joggen|laufen|läufer|läuferin|marathon|rennen|schnell|sport|fast|hurry|move|quick|race|racing|run|rush|speed
+🏃^‍♀️‍➡️	laufende Frau: nach rechts	woman running: facing right	athlet|athletin|joggen|joggerin|laufen|läufer|läuferin|marathon|rennen|renner|rennerin|rennt|schell|fast|hurry|move|quick|race|racing|run|rush|speed
+🏃^‍♂️‍➡️	laufender Mann: nach rechts	man running: facing right	joggen|jogger|laufen|marathon|fast|hurry|move|quick|race|racing|run|rush|speed
+🧑^‍🩰	Balletttänzerin	ballet dancer	ballett|tänzerin
+💃^	tanzende Frau	woman dancing	elegant|festlich|flair|flamenco|salsa|schwung|tango|tanz|tanzen|tänzerin|dance|dancer|festive|groove|let’s
+🕺^	tanzender Mann	man dancing	elegant|festlich|flair|flamenco|salsa|schwung|tango|tanz|tanzen|tänzer|dance|dancer|festive|groove|let’s
+🕴~	schwebender Mann im Anzug	person in suit levitating	geschäftlich|business
+👯^	Personen mit Hasenohren	people with bunny ears	bunnys|doppelt|leute|party|person|seelenverwandt|tanzen|tänzerinnen|zwillinge|bestie|bff|counterpart|dancer|double|ear|identical|pair|partying|soulmate|twin|twinsies
+👯^‍♂️	Männer mit Hasenohren	men with bunny ears	bunnys|party|tanzen|zwillinge|bestie|bff|counterpart|dancer|double|ear|identical|pair|partying|people|soulmate|twin|twinsies
+👯^‍♀️	Frauen mit Hasenohren	women with bunny ears	bunnys|party|bestie|bff|counterpart|dancer|double|ear|identical|pair|partying|people|soulmate|twin|twinsies
+🧖^	Person in Dampfsauna	person in steamy room	abschalten|dampfbad|entspannen|frau|luxuriös|relaxen|sauna|spa|day|luxurious|pamper|relax|steam|steambath|unwind
+🧖^‍♂️	Mann in Dampfsauna	man in steamy room	sauna|day|luxurious|pamper|relax|spa|steam|steambath|unwind
+🧖^‍♀️	Frau in Dampfsauna	woman in steamy room	sauna|day|luxurious|pamper|relax|spa|steam|steambath|unwind
+🧗^	Bergsteiger(in)	person climbing	bergsteiger|fels|kletterer|klettern|sport|climb|climber|mountain|rock|scale|up
+🧗^‍♂️	Bergsteiger	man climbing	climb|climber|mountain|rock|scale|up
+🧗^‍♀️	Bergsteigerin	woman climbing	bergsteiger|climb|climber|mountain|rock|scale|up
+🤺	Fechter(in)	person fencing	fechten|fechter|schwert|sport|fencer|sword
+🏇^	Pferderennen	horse racing	jockey auf pferd|schnell|sport|um die wette|wetten|jockey|racehorse|riding
+⛷️	Skifahrer(in)	skier	schnee|ski|skifahrer|skifahrerin|sport|snow
+🏂^	Snowboarder(in)	snowboarder	snowboard|snowboarden|snowboarderin|sport|ski|snow
+🏌~	Golfer(in)	person golfing	abschlagplatz|golf|golfer|golferin|golfspieler|golfspielerin|sport|sportler|sportlerin|ball|birdie|caddy|driving|green|pga|putt|range|tee
+🏌~‍♂️	Golfer	man golfing	golf|golfen|golfspieler|mann|ball|birdie|caddy|driving|green|pga|putt|range|tee
+🏌~‍♀️	Golferin	woman golfing	frau|golf|golfen|golfspielerin|ball|birdie|caddy|driving|green|pga|putt|range|tee
+🏄^	Surfer(in)	person surfing	sport|surfboard|surfbrett|surfen|surfer|surferin|wassersport|wellenreiten|wellenreiter|wellenreiterin|beach|ocean|surf|swell|waves
+🏄^‍♂️	Surfer	man surfing	mann|wellenreiten|beach|ocean|sport|surf|swell|waves
+🏄^‍♀️	Surferin	woman surfing	frau|sport|strand|surf|surfbrett|wellen|wellenreiten|beach|ocean|person|surfer|swell|waves
+🚣^	Person im Ruderboot	person rowing boat	angeln|boot|kanu|paddel|rudern|sport|canoe|cruise|fishing|lake|oar|paddle|raft|river|row|rowboat
+🚣^‍♂️	Mann im Ruderboot	man rowing boat	boot|rudern|canoe|cruise|fishing|lake|oar|paddle|raft|river|row|rowboat
+🚣^‍♀️	Frau im Ruderboot	woman rowing boat	boot|bootfahrerin|ruder|ruderin|rudern|see|canoe|cruise|fishing|lake|oar|paddle|raft|river|row|rowboat
+🏊^	Schwimmer(in)	person swimming	kraulen|pool|schwimmbecken|schwimmen|schwimmer|schwimmerin|sport|triathlon|wasser|freestyle|swim|swimmer
+🏊^‍♂️	Schwimmer	man swimming	kraulen|pool|schwimmbad|schwimmen|freestyle|sport|swim|swimmer|triathlon
+🏊^‍♀️	Schwimmerin	woman swimming	frau|kraulen|pool|schwimmbad|schwimmen|sport|freestyle|man|swim|swimmer|triathlon
+⛹~	Person mit Ball	person bouncing ball	basketball|basketballer|basketballspieler|basketballspielerin|dribbeln|sport|sportler|sportlerin|athletic|championship|dribble|net|player|throw
+⛹~‍♂️	Mann mit Ball	man bouncing ball	ballsport|handball|athletic|basketball|championship|dribble|net|player|throw
+⛹~‍♀️	Frau mit Ball	woman bouncing ball	ballsport|basketball|basketballspieler|handball|sport|athletic|championship|dribble|net|player|throw
+🏋~	Gewichtheber(in)	person lifting weights	gewicht|gewichtheber|gewichtheberin|hantel|muskeln|schwer|sport|stark|training|barbell|bodybuilder|deadlift|lifter|powerlifting|weight|weightlifter|workout
+🏋~‍♂️	Gewichtheber	man lifting weights	gewicht heben|mann|barbell|bodybuilder|deadlift|lifter|powerlifting|weight|weightlifter|workout
+🏋~‍♀️	Gewichtheberin	woman lifting weights	frau|gewicht heben|gewichte heben|gewichteheberin|barbell|bodybuilder|deadlift|lifter|powerlifting|weight|weightlifter|workout
+🚴^	Radfahrer(in)	person biking	fahrrad|rad|radeln|radfahren|radfahrer|radfahrerin|sport|tour de france|bicycle|bicyclist|bike|cycle|cyclist|riding
+🚴^‍♂️	Radfahrer	man biking	fahrrad|mann|rad|bicycle|bicyclist|bike|cycle|cyclist|riding|sport
+🚴^‍♀️	Radfahrerin	woman biking	fahrrad|fahrradfahrerin|frau|frauen|rad|radeln|radlerin|bicycle|bicyclist|bike|cycle|cyclist|riding|sport
+🚵^	Mountainbiker(in)	person mountain biking	fahrrad|mountainbiker|mountainbikerin|mountainbiking|rad|radfahren|radfahrer|radfahrerin|sport|tour de france|bicycle|bicyclist|bike|cycle|cyclist|riding
+🚵^‍♂️	Mountainbiker	man mountain biking	fahrrad|mann|mountainbike|rad|bicycle|bicyclist|bike|cycle|cyclist|riding|sport
+🚵^‍♀️	Mountainbikerin	woman mountain biking	fahrrad|fahrradfahrerin|frau|mountain bike|mountain bikerin|mountainbike|rad|radeln|radfahrerin|sport|bicycle|bicyclist|bike|cycle|cyclist|riding
+🤸^	Rad schlagende Person	person cartwheeling	akrobatik|bodenturnen|gymnastik|rad schlagen|radschlag|sport|turner|turnerin|active|cartwheel|excited|flip|gymnastics|happy|somersault
+🤸^‍♂️	Rad schlagender Mann	man cartwheeling	akrobatik|bodenturnen|gymnastik|person|rad schlagen|radschlag|sport|turner|active|cartwheel|excited|flip|gymnastics|happy|somersault
+🤸^‍♀️	Rad schlagende Frau	woman cartwheeling	akrobatik|bodenturnen|gymnastik|person|rad schlagen|radschlag|sport|turnerin|active|cartwheel|excited|flip|gymnastics|happy|somersault
+🤼^	Ringer(in)	people wrestling	catchen|catcher|person|ringen|ringer|ringkampf|sport|sportler|wrestler|combat|duel|grapple|ring|tournament|wrestle
+🤼^‍♂️	ringende Männer	men wrestling	catchen|catcher|ringen|ringer|ringkampf|sport|wrestler|combat|duel|grapple|ring|tournament|wrestle
+🤼^‍♀️	ringende Frauen	women wrestling	catchen|catcherin|person|ringen|ringer|ringerin|ringkampf|sport|wrestlerin|combat|duel|grapple|ring|tournament|wrestle
+🤽^	Wasserballspieler(in)	person playing water polo	schwimmsport|sport|sportler|sportlerin|wasser|wasserball|wasserballspieler|wasserballspielerin|wassersport|swimming|waterpolo
+🤽^‍♂️	Wasserballspieler	man playing water polo	mann|person|schwimmsport|sport|sportler|wasser|wasserball|wassersport|swimming|waterpolo
+🤽^‍♀️	Wasserballspielerin	woman playing water polo	ballspiele|frau|person|schwimmsport|sport|sportlerin|wasser|wasserball|wassersport|swimming|waterpolo
+🤾^	Handballspieler(in)	person playing handball	handballer|handballerin|handballspieler|handballspielerin|schleudern|sport|sportler|werfen|athletics|ball|catch|chuck|hurl|lob|pitch|throw|toss
+🤾^‍♂️	Handballspieler	man playing handball	mann|sport|athletics|ball|catch|chuck|hurl|lob|pitch|throw|toss
+🤾^‍♀️	Handballspielerin	woman playing handball	frau|handballerin|person|schleudern|sport|sportlerin|werfen|athletics|ball|catch|chuck|hurl|lob|pitch|throw|toss
+🤹^	Jongleur(in)	person juggling	artist|artistin|geschickt|jongleur|jongleurin|jongleuse|jonglieren|multitasking|zirkus|act|balance|balancing|handle|juggle|manage|multitask|skill
+🤹^‍♂️	Jongleur	man juggling	artist|entertainer|geschickt|jonglieren|mann|multitasking|person|unterhalter|zirkus|act|balance|balancing|handle|juggle|manage|multitask|skill
+🤹^‍♀️	Jongleurin	woman juggling	frau|geschickt|jonglieren|multitasking|act|balance|balancing|handle|juggle|manage|multitask|skill
+🧘^	Person im Lotossitz	person in lotus position	burmesischer sitz|frau|lotussitz|meditation|person in lotussitz|schneidersitz|yoga|zen|cross|legged|legs|peace|relax|serenity|yogi
+🧘^‍♂️	Mann im Lotossitz	man in lotus position	meditation|yoga|cross|legged|legs|peace|relax|serenity|yogi|zen
+🧘^‍♀️	Frau im Lotossitz	woman in lotus position	meditation|yoga|cross|legged|legs|peace|relax|serenity|yogi|zen
+🛀^	badende Person	person taking bath	bad|baden|badewanne|badezimmer|dusche|entspannen|bathtub|tub
+🛌^	im Bett liegende Person	person in bed	gute nacht|heia|müde|nachtruhe|schlaf schön|schlafen|zzz|bedtime|good|goodnight|hotel|nap|night|sleep|tired
+🧑^‍🤝‍🧑^	sich an den Händen haltende Personen	people holding hands	händchen halten|hände|hände halten|menschen|paar|pärchen|bae|bestie|bff|couple|dating|flirt|friends|hand|hold|twins
+👭^	Händchen haltende Frauen	women holding hands	händchen halten|paar|pärchen aus frau und frau|bae|bestie|bff|couple|dating|flirt|friends|girls|hand|hold|sisters|twins
+👫^	Mann und Frau halten Hände	woman and man holding hands	händchen halten|paar|pärchen aus frau und mann|bae|bestie|bff|couple|dating|flirt|friends|hand|hold|twins
+👬^	Händchen haltende Männer	men holding hands	händchen halten|paar|pärchen aus mann und mann|zwillinge|bae|bestie|bff|boys|brothers|couple|dating|flirt|friends|hand|hold|twins
+💏^	sich küssendes Paar	kiss	frau|herz|kuss|küssen|mann|anniversary|babe|bae|couple|date|dating|heart|love|mwah|person|romance|together|xoxo
+👩^‍❤️‍💋‍👨^	sich küssendes Paar: Frau, Mann	kiss: woman, man	herz|kuss|küssen|anniversary|babe|bae|couple|date|dating|heart|love|mwah|person|romance|together|xoxo
+👨^‍❤️‍💋‍👨^	sich küssendes Paar: Mann, Mann	kiss: man, man	frau|herz|kuss|küssen|anniversary|babe|bae|couple|date|dating|heart|love|mwah|person|romance|together|xoxo
+👩^‍❤️‍💋‍👩^	sich küssendes Paar: Frau, Frau	kiss: woman, woman	herz|kuss|küssen|mann|anniversary|babe|bae|couple|date|dating|heart|love|mwah|person|romance|together|xoxo
+💑^	Liebespaar	couple with heart	frau|herz|liebe|mann|paar|anniversary|babe|bae|dating|kiss|love|person|relationship|romance|together|you
+👩^‍❤️‍👨^	Liebespaar: Frau, Mann	couple with heart: woman, man	herz|liebe|paar|anniversary|babe|bae|dating|kiss|love|person|relationship|romance|together|you
+👨^‍❤️‍👨^	Liebespaar: Mann, Mann	couple with heart: man, man	frau|herz|liebe|paar|anniversary|babe|bae|dating|kiss|love|person|relationship|romance|together|you
+👩^‍❤️‍👩^	Liebespaar: Frau, Frau	couple with heart: woman, woman	herz|liebe|mann|paar|anniversary|babe|bae|dating|kiss|love|person|relationship|romance|together|you
+👨‍👩‍👦	Familie: Mann, Frau und Junge	family: man, woman, boy	kind|mutter|vater|child
+👨‍👩‍👧	Familie: Mann, Frau und Mädchen	family: man, woman, girl	junge|kind|mutter|vater|child
+👨‍👩‍👧‍👦	Familie: Mann, Frau, Mädchen und Junge	family: man, woman, girl, boy	kind|mutter|vater|child
+👨‍👩‍👦‍👦	Familie: Mann, Frau, Junge und Junge	family: man, woman, boy, boy	kind|mutter|vater|child
+👨‍👩‍👧‍👧	Familie: Mann, Frau, Mädchen und Mädchen	family: man, woman, girl, girl	junge|kind|mutter|vater|child
+👨‍👨‍👦	Familie: Mann, Mann und Junge	family: man, man, boy	kind|mutter|vater|child
+👨‍👨‍👧	Familie: Mann, Mann und Mädchen	family: man, man, girl	junge|kind|mutter|vater|child
+👨‍👨‍👧‍👦	Familie: Mann, Mann, Mädchen und Junge	family: man, man, girl, boy	kind|mutter|vater|child
+👨‍👨‍👦‍👦	Familie: Mann, Mann, Junge und Junge	family: man, man, boy, boy	kind|mutter|vater|child
+👨‍👨‍👧‍👧	Familie: Mann, Mann, Mädchen und Mädchen	family: man, man, girl, girl	junge|kind|mutter|vater|child
+👩‍👩‍👦	Familie: Frau, Frau und Junge	family: woman, woman, boy	kind|mutter|vater|child
+👩‍👩‍👧	Familie: Frau, Frau und Mädchen	family: woman, woman, girl	junge|kind|mutter|vater|child
+👩‍👩‍👧‍👦	Familie: Frau, Frau, Mädchen und Junge	family: woman, woman, girl, boy	kind|mutter|vater|child
+👩‍👩‍👦‍👦	Familie: Frau, Frau, Junge und Junge	family: woman, woman, boy, boy	kind|mutter|vater|child
+👩‍👩‍👧‍👧	Familie: Frau, Frau, Mädchen und Mädchen	family: woman, woman, girl, girl	junge|kind|mutter|vater|child
+👨‍👦	Familie: Mann, Junge	family: man, boy	kind|mutter|vater|child
+👨‍👦‍👦	Familie: Mann, Junge und Junge	family: man, boy, boy	kind|mutter|vater|child
+👨‍👧	Familie: Mann, Mädchen	family: man, girl	junge|kind|mutter|vater|child
+👨‍👧‍👦	Familie: Mann, Mädchen und Junge	family: man, girl, boy	kind|mutter|vater|child
+👨‍👧‍👧	Familie: Mann, Mädchen und Mädchen	family: man, girl, girl	junge|kind|mutter|vater|child
+👩‍👦	Familie: Frau, Junge	family: woman, boy	kind|mutter|vater|child
+👩‍👦‍👦	Familie: Frau, Junge und Junge	family: woman, boy, boy	kind|mutter|vater|child
+👩‍👧	Familie: Frau, Mädchen	family: woman, girl	junge|kind|mutter|vater|child
+👩‍👧‍👦	Familie: Frau, Mädchen und Junge	family: woman, girl, boy	kind|mutter|vater|child
+👩‍👧‍👧	Familie: Frau, Mädchen und Mädchen	family: woman, girl, girl	junge|kind|mutter|vater|child
+🗣️	sprechender Kopf	speaking head	gesicht|silhouette|sprechen|sprechend|sprechende person|face|speak
+👤	Silhouette einer Büste	bust in silhouette	person|mysterious|shadow
+👥	Silhouette mehrerer Büsten	busts in silhouette	personen|bff|bust|everyone|friend|friends|people
+🫂	sich umarmende Personen	people hugging	abschied|danke|drücken|drücker|freundschaft|hallo|liebe|tschüss|umarmung|comfort|embrace|farewell|friendship|goodbye|hello|hug|love|thanks
+👪	Familie	family	junge|kind|mutter|vater|child
+🧑‍🧑‍🧒	Familie: 2 Erwachsene, 1 Kind	family: adult, adult, child	erwachsener
+🧑‍🧑‍🧒‍🧒	Familie: 2 Erwachsene, 2 Kinder	family: adult, adult, child, child	erwachsener|kind
+🧑‍🧒	Familie: 1 Erwachsene(r), 1 Kind	family: adult, child	erwachsene|erwachsener
+🧑‍🧒‍🧒	Familie: 1 Erwachsene(r), 2 Kinder	family: adult, child, child	erwachsene|erwachsener|kind
+👣	Fußabdrücke	footprints	abdruck|auf dem weg|fuß|fußabdruck|barefoot|clothing|footprint|omw|print|walk
+🫆	Fingerabdruck	fingerprint	forensik|identität|sicherheit|clue|crime|detective|forensics|identity|mystery|print|safety|trace
+# Tiere und Natur	Animals and Nature			
+🐵	Affengesicht	monkey face	affe|banane|dschungel|gesicht|tier|zoo|animal|banana
+🐒	Affe	monkey	tier|animal|banana
+🦍	Gorilla	gorilla	affe|gesicht|tier|animal
+🦧	Orang-Utan	orangutan	affe|tier|animal|ape|monkey
+🐶	Hundegesicht	dog face	gesicht|hund|tier|treu|wau|wuff|adorbs|animal|pet|puppies|puppy
+🐕	Hund	dog	haustier|tier|wau|wuff|animal|animals|dogs|pet
+🦮	Blindenhund	guide dog	barrierefreiheit|behinderung|blind|hund|sehbehindert|tier|accessibility|animal
+🐕‍🦺	Assistenzhund	service dog	assistenz|barrierefreiheit|behinderung|hund|tier|accessibility|animal|assistance
+🐩	Pudel	poodle	hund|tier|animal|dog|fluffy
+🐺	Wolf	wolf	gesicht|tier|wolfsgesicht|animal|face
+🦊	Fuchs	fox	fuchsgesicht|gesicht|tier|animal|face
+🦝	Waschbär	raccoon	klug|neugierig|schlau|tier|animal|curious|sly
+🐱	Katzengesicht	cat face	gesicht|katze|miau|miez|miezekatze|tier|animal|kitten|kitty|pet
+🐈	Katze	cat	haustier|miau|tier|animal|animals|cats|kitten|pet
+🐈‍⬛	schwarze Katze	black cat	kater|miau|pech|schwarz|schwarzer kater|tier|unglück|animal|feline|halloween|meow|unlucky
+🦁	Löwe	lion	gesicht|löwengesicht|sternzeichen|tier|tierkreis|alpha|animal|face|leo|mane|order|rawr|roar|safari|strong|zodiac
+🐯	Tigergesicht	tiger face	gesicht|raubkatze|tier|animal|big|cat|predator
+🐅	Tiger	tiger	tier|animal|big|cat|predator|zoo
+🐆	Leopard	leopard	gepunktet|punkte|raubkatze|raubtier|tier|zoo|animal|big|cat|predator
+🐴	Pferdegesicht	horse face	gesicht|pferd|pferdekopf|tier|animal|dressage|equine|farm|horses
+🫎	Elch	moose	geweih|säugetier|tier|alces|animal|antlers|elk|mammal
+🫏	Esel	donkey	austreten|dickschädel|dummkopf|maultier|säugetier|störrisch|stur|tier|animal|ass|burro|hinny|mammal|mule|stubborn
+🐎	Pferd	horse	rennen|rennpferd|tier|animal|equestrian|farm|racehorse|racing
+🦄	Einhorn	unicorn	einhorngesicht|gesicht|face
+🦓	Zebra	zebra	streifen|tier|animal|stripe
+🦌	Hirsch	deer	gesicht|tier|animal
+🦬	Bison	bison	büffel|herde|ochse|tier|wisent|animal|buffalo|herd
+🐮	Kuhgesicht	cow face	gesicht|kuh|tier|animal|farm|milk|moo
+🐂	Ochse	ox	kuh|sternzeichen|stier|tier|tierkreis|animal|animals|bull|farm|taurus|zodiac
+🐃	Wasserbüffel	water buffalo	büffel|tier|wasser|animal|zoo
+🐄	Kuh	cow	bauernhof|muh|tier|animal|animals|farm|milk|moo
+🐷	Schweinegesicht	pig face	gesicht|schwein|tier|animal|bacon|farm|pork
+🐖	Schwein	pig	bauernhof|sau|tier|animal|bacon|farm|pork|sow
+🐗	Wildschwein	boar	eber|schwein|tier|animal|pig
+🐽	Schweinerüssel	pig nose	nase|schwein|tier|animal|face|farm|smell|snout
+🐏	Widder	ram	schaf|sternzeichen|tierkreis|animal|aries|horns|male|sheep|zodiac|zoo
+🐑	Schaf	ewe	bock|mäh|tier|widder|wolle|animal|baa|farm|female|fluffy|lamb|sheep|wool
+🐐	Ziege	goat	steinbock|sternzeichen|tier|tierkreis|animal|capricorn|farm|milk|zodiac
+🐪	Dromedar	camel	einhöckrig|kamel|tier|wüste|animal|desert|dromedary|hump|one
+🐫	Kamel	two-hump camel	tier|wüste|zweihöckrig|animal|bactrian|desert|hump|two
+🦙	Lama	llama	alpaca|alpaka|anden|kamel|tier|vicuña|wolle|animal|guanaco|wool
+🦒	Giraffe	giraffe	flecken|tier|animal|spots
+🐘	Elefant	elephant	tier|animal
+🦣	Mammut	mammoth	aussterben|groß|natur|stoßzahn|tier|wollig|animal|extinction|large|tusk|wooly
+🦏	Nashorn	rhinoceros	rhinozeros|tier|animal
+🦛	Nilpferd	hippopotamus	flusspferd|hippo|tier|animal
+🐭	Mäusegesicht	mouse face	gesicht|maus|mausgesicht|nagetier|tier|animal
+🐁	Maus	mouse	nage|tier|animal|animals
+🐀	Ratte	rat	nagetier|tier|animal
+🐹	Hamster	hamster	gesicht|hamstergesicht|tier|animal|face|pet
+🐰	Hasengesicht	rabbit face	gesicht|hase|kaninchen|karnickel|langohr|mümmelmann|nager|nagetier|tier|animal|bunny|pet
+🐇	Hase	rabbit	kaninchen|karnickel|mümmelmann|nagetier|tier|animal|bunny|pet
+🐿️	Streifenhörnchen	chipmunk	tier|animal|squirrel
+🦫	Biber	beaver	biberschwanz|biberzahn|damm|natur|otter|tier|animal|dam|teeth
+🦔	Igel	hedgehog	stachelig|stacheln|tier|animal|spiny
+🦇	Fledermaus	bat	tier|vampir|animal|vampire
+🐻	Bär	bear	bärengesicht|gesicht|tier|animal|face|grizzly|growl|honey
+🐻‍❄️	Eisbär	polar bear	arktis|nordpol|weiß|animal|arctic|white
+🐨	Koala	koala	koalabär|koalagesicht|tier|animal|australia|bear|down|face|marsupial|under
+🐼	Panda	panda	gesicht|pandabär|pandagesicht|tier|animal|bamboo|face
+🦥	Faultier	sloth	faul|langsam|tier|träge|lazy|slow
+🦦	Otter	otter	fischen|tier|verspielt|animal|fishing|playful
+🦨	Stinktier	skunk	stinken|tier|animal|stink
+🦘	Känguru	kangaroo	australien|beuteltier|down under|hüpfen|quokka|skippy|springen|tier|wallaby|animal|joey|jump|marsupial
+🦡	Dachs	badger	dachse|frechdachs|honigdachs|ratel|tier|animal|honey|pester
+🐾	Tatzenabdrücke	paw prints	abdruck|tatzen|tier|feet|paws|print
+🦃	Truthahn	turkey	geflügel|pute|thanksgiving|bird|gobble
+🐔	Huhn	chicken	geflügel|henne|tier|tierkopf|animal|bird|ornithology
+🐓	Hahn	rooster	tier|animal|bird|ornithology
+🐣	schlüpfendes Küken	hatching chick	ei|küken in eierschale|piep|schlüpfen|tier|vogel|animal|baby|bird|egg
+🐤	Küken	baby chick	kükenkopf|tier|animal|bird|ornithology
+🐥	Küken von vorne	front-facing baby chick	geflügel|küken in frontansicht|tier|animal|bird|newborn|ornithology
+🐦	Vogel	bird	papagei|taube|tier|vogelkopf|animal|ornithology
+🐧	Pinguin	penguin	pinguinkopf|tier|vogel|animal|antarctica|bird|ornithology
+🕊️	Taube	dove	fliegen|friede|frieden|friedenstaube|vogel|bird|fly|ornithology|peace
+🦅	Adler	eagle	tier|vogel|animal|bird|ornithology
+🦆	Ente	duck	tier|vogel|animal|bird|ornithology
+🦢	Schwan	swan	hässliches entlein|tier|vogel|animal|bird|cygnet|duckling|ornithology|ugly
+🦉	Eule	owl	raubvogel|tier|uhu|vogel|weise|animal|bird|ornithology|wise
+🦤	Dodo	dodo	aussterben|dronte|groß|mauritius|natur|tier|vogel|animal|bird|extinction|large|ornithology
+🪶	Feder	feather	federleicht|federn|fliegen|gefieder|leicht|vogelfeder|bird|flight|light|plumage
+🦩	Flamingo	flamingo	bunt|farbenfroh|rosa|tier|tropen|tropisch|vogel|animal|bird|flamboyant|ornithology|tropical
+🦚	Pfau	peacock	bunt|stolz|stolzieren|tier|vogel|animal|bird|colorful|ornithology|ostentatious|peahen|pretty|proud
+🦜	Papagei	parrot	ausplaudern|pirat|plappern|sprechen|tier|vogel|wiederholen|animal|bird|ornithology|pirate|talk
+🪽	Flügel	wing	engel|engelsflügel|federn|fliegen|flug|himmlisch|mythologie|vogel|angelic|ascend|aviation|bird|fly|flying|heavenly|mythology|soar
+🐦‍⬛	schwarzer Vogel	black bird	amsel|krächzen|krähe|rabe|schnabel|schwarz|tier|animal|beak|caw|corvid|crow|ornithology|raven|rook
+🪿	Gans	goose	blöd|dumm|dumme gans|gänserich|ganter|geflügel|schnattern|tier|vogel|animal|bird|duck|flock|fowl|gaggle|gander|geese|honk|ornithology|silly
+🐦‍🔥	Phönix	phoenix	asche|fabelwesen|fantasy|feuer|feuervogel|reinkarnation|tier|vogel|wiedergeburt|ascend|ascension|emerge|firebird|glory|immortal|rebirth|reincarnation|reinvent|renewal|revival|revive|rise|transform
+🐸	Frosch	frog	froschgesicht|gesicht|grün|quak|tier|animal|face
+🐊	Krokodil	crocodile	reptil|schnappi|tier|animal|zoo
+🐢	Schildkröte	turtle	tier|animal|terrapin|tortoise
+🦎	Eidechse	lizard	reptil|animal|reptile
+🐍	Schlange	snake	schlangenträger|sternzeichen|tier|tierkreis|animal|bearer|ophiuchus|serpent|zodiac
+🐲	Drachengesicht	dragon face	drache|gesicht|märchen|tier|animal|fairy|fairytale|tale
+🐉	Drache	dragon	chinesisch neujahr|märchen|tier|animal|fairy|fairytale|knights|tale
+🦕	Sauropode	sauropod	brachiosaurus|brontosaurus|dino|dinosaurier|diplodocus|saurier|dinosaur
+🦖	T-Rex	T-Rex	dino|dinosaurier|saurier|tree|tyrannosaurus rex|dinosaur|rex|t|tyrannosaurus
+🐳	blasender Wal	spouting whale	meer|ozean|tier|animal|beach|face|ocean
+🐋	Wal	whale	ozean|tier|animal|beach|ocean
+🐬	Delfin	dolphin	meer|ozean|strand|tier|animal|beach|flipper|ocean
+🫍	Orca	orca	meer|meeressäuger|meerestier|orka|ozean|wal|marine|ocean|whale
+🦭	Seehund	seal	meer|ozean|robbe|seelöwe|tier|animal|lion|ocean|sea
+🐟	Fisch	fish	aquarium|fische|meehr|sternzeichen|tier|tierkreis|animal|dinner|fishes|fishing|pisces|zodiac
+🐠	Tropenfisch	tropical fish	fisch|tier|animal|fishes
+🐡	Kugelfisch	blowfish	fisch|kugelrund|meer|tier|animal|fish
+🦈	Hai	shark	fisch|haifisch|meer|tier|animal|fish
+🐙	Oktopus	octopus	krake|meer|tier|tintenfisch|animal|creature|ocean
+🐚	Schneckenhaus	spiral shell	muschel|strand|tier|animal|beach|conch|sea
+🪸	Koralle	coral	great barrier reef|klimawandel|korallenriff|meer|ozean|riff|tier|change|climate|ocean|reef|sea
+🪼	Qualle	jellyfish	autsch|brennen|gallert|glibber|meer|meeresbewohner|meerestier|nesseltier|ozean|tentakeln|animal|aquarium|burn|invertebrate|jelly|life|marine|ocean|ouch|plankton|sea|sting|stinger|tentacles
+🦀	Krebs	crab	krabbe|meer|sternzeichen|strand|tierkreis|cancer|zodiac
+🦞	Hummer	lobster	meeresfrucht|meeresfrüchte|meerestier|scheren|tier|animal|bisque|claws|seafood
+🦐	Garnele	shrimp	gourmet|krustentier|meeresfrucht|food|shellfish|small
+🦑	Tintenfisch	squid	kalmar|tier|animal|food|mollusk
+🦪	Auster	oyster	meer|muschel|perle|tauchen|tier|diving|pearl
+🐌	Schnecke	snail	langsam|tier|animal|escargot|garden|nature|slug
+🦋	Schmetterling	butterfly	insekt|schön|insect|pretty
+🫌	Monarchfalter	monarch butterfly	hoffnung|insekt|metamorphose|raupe|veränderung|verwandlung|wechsel|zart|caterpillar|change|fragile|hope|insect|metamorphosis|migration|transformation
+🐛	Raupe	bug	gefräßig|insekt|tier|animal|garden|insect
+🐜	Ameise	ant	insekt|tier|animal|garden|insect
+🐝	Biene	honeybee	honig|honigbiene|hummel|insekt|maja|natur|summ|tier|animal|bee|bumblebee|honey|insect|nature|spring
+🪲	Käfer	beetle	insekt|krabbeltier|minzkäfer|tier|wanze|animal|bug|insect
+🐞	Marienkäfer	lady beetle	glückskäfer|insekt|käfer|krabbel|punkte|tier|animal|garden|insect|ladybird|ladybug|nature
+🦗	Grille	cricket	grashüpfer|heuschrecke|insekt|tier|zikade|animal|bug|grasshopper|insect|orthoptera
+🪳	Kakerlake	cockroach	insekt|käfer|krabbeln|krabbeltier|küchenschabe|la cucaracha|schabe|tier|animal|insect|pest|roach
+🕷️	Spinne	spider	insekt|tier|animal|insect
+🕸️	Spinnennetz	spider web	netz|spinne
+🦂	Skorpion	scorpion	horoskop|sternzeichen|tierkreis|scorpio|scorpius|zodiac
+🦟	Mücke	mosquito	biss|fieber|insekt|insektenbiss|insektenstich|krankheit|malaria|moskito|schnake|stechmücke|stich|tier|virus|bite|disease|fever|insect|pest
+🪰	Fliege	fly	fliegen|insekt|krankheit|made|mücke|plage|schmeißfliege|tier|verwesen|animal|disease|insect|maggot|pest|rotting
+🪱	Wurm	worm	insekt|natur|parasit|regenwurm|ringelwurm|tier|animal|annelid|earthworm|parasite
+🦠	Mikrobe	microbe	amöbe|amöben|bakterie|bakterien|einzeller|medizin|virus|wissenschaft|amoeba|bacteria|science
+💐	Blumenstrauß	bouquet	blumen|anniversary|birthday|date|flower|love|plant|romance
+🌸	Kirschblüte	cherry blossom	blume|blüte|kirsche|pflanze|flower|plant|spring|springtime
+💮	Blumenstempel	white flower	blume
+🪷	Lotusblüte	lotus	blume|buddhismus|erleuchtung|gleichmut|hinduismus|liebe|lotosblume|pflanze|reinheit|ruhe|schönheit|beauty|buddhism|calm|flower|hinduism|peace|purity|serenity
+🏵️	Rosette	rosette	pflanze|plant
+🌹	Rose	rose	blume|blüte|pflanze|beauty|elegant|flower|love|plant|red|valentine
+🥀	welke Blume	wilted flower	am sterben|sterbend|verwelkt|welk|welkende blume|dying
+🌺	Hibiskus	hibiscus	blume|blüte|pflanze|rosa|flower|plant
+🌻	Sonnenblume	sunflower	blume|blüte|pflanze|sonne|flower|outdoors|plant|sun
+🌼	gelbe Blüte	blossom	blume|pflanze|buttercup|dandelion|flower|plant
+🌷	Tulpe	tulip	blume|blüte|pflanze|blossom|flower|growth|plant
+🪻	Hyazinthe	hyacinth	blaue wiesenlupine|blühen|blume|blüte|frühling|lavendel|lila|löwenmaul|lupine|pflanze|violett|bloom|bluebonnet|flower|indigo|lavender|lilac|plant|purple|shrub|snapdragon|spring|violet
+🌱	Spross	seedling	junge pflanze|plant|sapling|sprout|young
+🪴	Topfpflanze	potted plant	dekor|grünpflanze|haus|pflanze|pflegen|wachsen|zimmerpflanze|decor|grow|house|nurturing|pot
+🌲	Nadelbaum	evergreen tree	baum|pflanze|tannenbaum|christmas|forest|pine
+🌳	Laubbaum	deciduous tree	baum|blätter|grün|laub|pflanze|wald|forest|green|habitat|shedding
+🌴	Palme	palm tree	baum|kokusnuss|oase|pflanze|strand|tropen|beach|plant|tropical
+🌵	Kaktus	cactus	dürre|natur|pflanze|trockenzeit|wüste|desert|drought|nature|plant
+🌾	Reisähre	sheaf of rice	ähre|pflanze|reis|reispflanze|ear|grain|grains|plant
+🌿	Kräuter	herb	blätter|pflanze|leaf|plant
+☘️	Kleeblatt	shamrock	grün|pflanze|irish|plant
+🍀	Glücksklee	four leaf clover	blatt|glück|klee|kleeblatt|pflanze|silverster|vier|vierblättrig|vierblättriges kleeblatt|4|four-leaf|irish|lucky|plant
+🍁	Ahornblatt	maple leaf	ahorn|blatt|herbst|laub|pflanze|falling
+🍂	Laub	fallen leaf	blatt|blätter|fallendes laub|herbst|pflanze|autumn|fall|falling
+🍃	Blätter im Wind	leaf fluttering in wind	blatt|laub|pflanze|blow|flutter
+🪹	leeres Nest	empty nest	heim|nestbau|nisten|vogelnest|zuhause|branch|home|nesting
+🪺	Nest mit Eiern	nest with eggs	heim|nest mit blauen eiern|nestbau|nisten|vogelnest|zuhause|bird|branch|egg|nesting
+🍄	Fliegenpilz	mushroom	giftig|pilz|fungus|toadstool
+🪾	kahler Baum	leafless tree	dürr|kahl|karg|trocken|winter|bare|barren|branches|dead|drought|trunk|wood
+# Essen und Trinken	Food and Drink			
+🍇	Trauben	grapes	frucht|obst|traube|wein|dionysus|fruit|grape
+🍈	Honigmelone	melon	cantaloupe|frucht|melone|obst|fruit
+🍉	Wassermelone	watermelon	frucht|melone|obst|wasser|fruit
+🍊	Mandarine	tangerine	apfelsine|frucht|obst|orange|vitamin|c|citrus|fruit|nectarine
+🍋	Zitrone	lemon	frucht|obst|sauer|zitrusfrucht|citrus|fruit|sour
+🍋‍🟩	Limette	lime	cocktail|essen|frucht|obst|saft|sauer|tequila|tropisch|zitrusfrucht|acidity|citrus|fruit|garnish|key|margarita|mojito|refreshing|salsa|sour|tangy|tropical|zest
+🍌	Banane	banana	frucht|obst|schale|fruit|potassium
+🍍	Ananas	pineapple	frucht|obst|colada|fruit|pina|tropical
+🥭	Mango	mango	essen|frucht|früchte|obst|shaker|tropisch|food|fruit|tropical
+🍎	roter Apfel	red apple	frucht|obst|rot|diet|food|fruit|health|ripe
+🍏	grüner Apfel	green apple	frucht|gesund|grün|obst|fruit
+🍐	Birne	pear	frucht|obst|fruit
+🍑	Pfirsich	peach	frucht|obst|fruit
+🍒	Kirschen	cherries	frucht|kirsche|obst|berries|cherry|fruit|red
+🍓	Erdbeere	strawberry	beere|essen|frucht|obst|berry|fruit
+🫐	Blaubeeren	blueberries	beere|blau|blaubeere|essen|frucht|heidelbeere|heidelbeeren|lebensmittel|nahrung|obst|berries|berry|bilberry|blue|blueberry|food|fruit
+🥝	Kiwi	kiwi fruit	frucht|obst|food
+🍅	Tomate	tomato	essen|gemüse|obst|food|fruit|vegetable
+🫒	Olive	olive	essen|grün|lebensmittel|nahrung|olivenöl|olivenzweig|zweig|food
+🥥	Kokosnuss	coconut	colada|essen|frucht|palme|piña|palm
+🥑	Avocado	avocado	essen|frucht|food|fruit
+🍆	Aubergine	eggplant	gemüse|vegetable
+🥔	Kartoffel	potato	essen|gemüse|food|vegetable
+🥕	Karotte	carrot	gemüse|möhre|mohrrübe|food|vegetable
+🌽	Maiskolben	ear of corn	gemüse|mais|crops|farm|maize|maze
+🌶️	Peperoni	hot pepper	chili|paprika|pfeffer|pflanze|scharf
+🫑	Paprika	bell pepper	essen|gemüse|gemüsepaprika|grün|lebensmittel|nahrung|peperoni|capsicum|food|vegetable
+🥒	Gurke	cucumber	essen|gemüse|scheiben|food|pickle|vegetable
+🫝	Saure Gurke	pickle	eingelegt|essig|gewürzgurke|brine|condiment|cucumber|ferment|gherkin|relish|trouble
+🥬	Blattgemüse	leafy green	blattgrün|essen|gemüse|grünkohl|grünzeug|kohl|kraut|mangold|pak choi|pok choi|salat|salatblatt|spinat|bok|burgers|cabbage|choy|kale|lettuce|salad
+🥦	Brokkoli	broccoli	essen|gemüse|gemüsekohl|kohl|cabbage|wild
+🧄	Knoblauch	garlic	essen|geschmack|lebensmittel|nahrung|würze|zutat|flavoring
+🧅	Zwiebel	onion	essen|geschmack|gewürz|lebensmittel|nahrung|würze|flavoring
+🥜	Erdnuss	peanuts	essen|food|nut|peanut|vegetable
+🫘	Bohnen	beans	bohne|essen|gemüse|hülsenfrucht|kidney-bohne|kidneybohne|lebensmittel|food|kidney|legume|small
+🌰	Kastanie	chestnut	marone|almond|plant
+🫚	Ingwer	ginger root	gesund|gewürz|ginger ale|ingwerbier|scharf|wurzel|würzig|beer|health|herb|natural|spice
+🫛	Erbsenschote	pea pod	bohne|edamame|erbse|erbsen|essen|gemüse|hülsenfrucht|hülsenfrüchte|schote|beans|beanstalk|legume|soybean|vegetable|veggie
+🍄‍🟫	brauner Pilz	brown mushroom	braun|essen|fungus|gemüse|lebensmittel|natur|pflanze|wald|food|fungi|nature|pizza|portobello|shiitake|shroom|spore|sprout|toppings|truffle|vegetable|vegetarian|veggie
+🫜	Wurzelgemüse	root vegetable	bete|garten|gemüse|rote bete|rübe|wurzel|beet|food|garden|radish|salad|turnip|vegetarian
+🍞	Brot	bread	brotlaib|essen|kohlenhydrate|laib brot|toast|weißbrot|weizen|carbs|food|grain|loaf|restaurant|wheat
+🥐	Croissant	croissant	corissant|französisch|frühstück|frühstückshörnchen|bread|breakfast|crescent|food|french|roll
+🥖	Baguette	baguette bread	brot|französisch|frühstück|food|french
+🫓	Fladenbrot	flatbread	arepa|brot|essen|lavasch|lebensmittel|naan|nahrung|pita|bread|food|gordita|lavash
+🥨	Brezel	pretzel	brezen|brezn|essen|gedreht|oktoberfest|convoluted|twisted
+🥯	Bagel	bagel	bäckerei|backwaren|brötchen|essen|frühstück|pausenbrot|bakery|bread|breakfast|schmear
+🥞	Pfannkuchen	pancakes	crepe|eierpfannkuchen|essen|breakfast|crêpe|food|hotcake|pancake
+🧇	Waffel	waffle	essen|lebensmittel|nahrung|waffel mit butter|breakfast|indecisive|iron
+🧀	Käsestück	cheese wedge	käse
+🍖	Fleischhachse	meat on bone	fleisch|knochen|restaurant
+🍗	Hähnchenschenkel	poultry leg	fleisch|geflügel|hühnerbein|restaurant|bone|chicken|drumstick|hungry|turkey
+🥩	Fleischstück	cut of meat	essen|fleisch|kotelett|lammkotelett|rot|schnitzel|schweinekotelett|steak|chop|lambchop|porkchop|red
+🥓	Bacon	bacon	essen|frühstücksspeck|speck|speckstreifen|breakfast|food|meat
+🍔	Hamburger	hamburger	burger|fast food|restaurant|eat|fast|food|hungry
+🍟	Pommes frites	french fries	fritten|fast|food
+🍕	Pizza	pizza	pizzastück|pizzeria|cheese|food|hungry|pepperoni|slice
+🌭	Hotdog	hot dog	essen|frankfurter|wurst|würstchen|sausage
+🥪	Sandwich	sandwich	brot|essen|bread
+🌮	Taco	taco	essen|mexikanisch|mexican
+🌯	Burrito	burrito	essen|mexikanisch|mexican|wrap
+🫔	Tamale	tamale	burrito|eingewickelt|essen|lebensmittel|mexikanisch|streetfood|wrap|food|mexican|pamonha|wrapped
+🥙	Döner	stuffed flatbread	döner kebab|falafel|wrap|food|gyro|kebab
+🧆	Falafel	falafel	bällchen|essen|fleischbällchen|kichererbsen|lebensmittel|nahrung|chickpea|meatball
+🥚	Ei	egg	frühstück|frühstücksei|breakfast|food
+🍳	Spiegelei in Bratpfanne	cooking	braten|kochen|pfanne|breakfast|easy|egg|fry|frying|over|pan|restaurant|side|sunny|up
+🥘	Pfannengericht	shallow pan of food	essen|paella|reispfanne|casserole
+🍲	Topf mit Essen	pot of food	eintopf|gericht|schüssel|suppe|soup|stew
+🫕	Fondue	fondue	essen|geschmolzen|käse|schokolade|schweizerisch|topf|cheese|chocolate|food|melted|pot|ski
+🥣	Schüssel mit Löffel	bowl with spoon	brei|cerealien|essen|frühstück|haferbrei|reisbrei|suppe|breakfast|cereal|congee|oatmeal|porridge
+🥗	Salat	green salad	blattgemüse|essen|gesund|grün|food
+🍿	Popcorn	popcorn	kino|snack|corn|movie|pop
+🧈	Butter	butter	essen|lebensmittel|milchprodukt|nahrung|dairy
+🧂	Salz	salt	gesalzen|geschmack|gewürz|salzig|salzstreuer|würze|zutat|condiment|flavor|mad|salty|shaker|taste|upset
+🥫	Konserve	canned food	büchse|dose|essen|can
+🍱	Bento-Box	bento box	japanisches essen|sushi|food
+🍘	Reiscracker	rice cracker	food
+🍙	Reisbällchen	rice ball	essen|japanisch|reis|food|japanese
+🍚	Reis in Schüssel	cooked rice	essen|food
+🍛	Reis mit Curry	curry rice	food
+🍜	Schüssel und Essstäbchen	steaming bowl	chinesisches essen|dampfend|eiernudeln|nudeln|stäbchen|suppe|chopsticks|food|noodle|pho|ramen|soup
+🍝	Spaghetti	spaghetti	essse|nudeln mit tomatensoße|pasta|restaurant|food|meatballs
+🍠	geröstete Süßkartoffel	roasted sweet potato	essen|gemüse|geröstet|food
+🍢	Oden	oden	japanisches gericht|restaurant|food|kebab|seafood|skewer|stick
+🍣	Sushi	sushi	japanisches gericht|restaurant|food
+🍤	frittierte Garnele	fried shrimp	restaurant|tempura|prawn
+🍥	Fischfrikadelle	fish cake with swirl	fisch|restaurant|spirale|food|pastry
+🥮	Mondkuchen	moon cake	essen|fest|festival|herbst|kuchen|mondfest|pinyin|yuebing|autumn|yuèbǐng
+🍡	Dango	dango	japanisches gericht|mochi-kugeln auf einem spieß|restaurant|dessert|japanese|skewer|stick|sweet
+🥟	Teigtasche	dumpling	chinesische teigtasche|empanada|essen|gyōza|jiaozi|kloß|pierogi|potsticker
+🥠	Glückskeks	fortune cookie	essen|prophezeiung|prophecy
+🥡	Takeaway-Schachtel	takeout box	chinesisches essen|essen|stäbchen|takeaway-box|chopsticks|delivery|food|oyster|pail
+🍦	Softeis	soft ice cream	eis|dessert|food|icecream|restaurant|serve|sweet
+🍧	Wassereis	shaved ice	eis|sorbet|zerstoßen|dessert|restaurant|sweet
+🍨	Eiscreme	ice cream	eis|eisbecher|eisdiele|dessert|food|restaurant|sweet
+🍩	Donut	doughnut	essen|kuchen|süß|breakfast|dessert|food|sweet
+🍪	Keks	cookie	plätchen|chip|chocolate|dessert|sweet
+🎂	Geburtstagskuchen	birthday cake	essen|feier|geburtstag|geburtstagstorte|happy birthday|kerzen|kuchen|lebensmittel|torte|bday|celebration|dessert|happy|pastry|sweet
+🍰	Torte	shortcake	kuchen|kuchenstück|stück torte|tortenstück|cake|dessert|pastry|slice|sweet
+🧁	Cupcake	cupcake	bäckerei|dessert|essen|gebäck|kalorienbombe|konditorei|muffin|nachspeise|streusel|süß|zucker|bakery|sprinkles|sugar|sweet|treat
+🥧	Kuchen	pie	essen|füllung|gebäck|pastete|torte|apple|filling|fruit|meat|pastry|pumpkin|slice
+🍫	Schokoladentafel	chocolate bar	essen|schokolade|süßigkeit|candy|dessert|halloween|sweet|tooth
+🍬	Bonbon	candy	süß|süßigkeit|cavities|dessert|halloween|restaurant|sweet|tooth|wrapper
+🍭	Lutscher	lollipop	lolli|süßigkeit|candy|dessert|food|restaurant|sweet
+🍮	Pudding	custard	dessert|flan|nachspeise|nachtisch|schokolade|soße|sweet
+🍯	Honigtopf	honey pot	honig|süß|barrel|bear|food|honeypot|jar|sweet
+🍼	Babyflasche	baby bottle	fläschchen|flasche|kind|milch|trinken|babies|birth|born|drink|infant|milk|newborn
+🥛	Glas Milch	glass of milk	getränk|trinken|drink
+☕	Heißgetränk	hot beverage	cafe|dampfend|getränk|heiß|kaffee|tasse|tee|trinken|caffeine|chai|coffee|drink|morning|steaming|tea
+🫖	Teekanne	teapot	getränk|kanne|lebensmittel|tee|tee brühen|teekrug|trinken|brew|drink|food|pot|tea
+🍵	Teetasse ohne Henkel	teacup without handle	getränk|grüner tee|oolong|schale|tee|beverage|cup|drink|tea
+🍶	Sake-Flasche mit Tasse	sake	flasche|getränk|sake-flasche und -tasse|trinken|bar|beverage|bottle|cup|drink|restaurant
+🍾	Flasche mit knallendem Korken	bottle with popping cork	champagner|getränk|knallen|sekt|trinken|bar|drink
+🍷	Weinglas	wine glass	alkohol|bar|glas|wein|alcohol|beverage|booze|club|drink|drinking|drinks|restaurant
+🍸	Cocktailglas	cocktail glass	bar|drink|martini|alcohol|booze|club|drinking|drinks|mad|men
+🍹	Cocktail	tropical drink	bar|exotisches getränk|alcohol|booze|club|drinking|drinks|drunk|mai|party|tai|tropics
+🍺	Bierkrug	beer mug	bar|bier|krug|oktoberfest|prost|weizenbier|alcohol|ale|booze|drink|drinking|drinks|octoberfest|pint|stein|summer
+🍻	Bierkrüge	clinking beer mugs	anstoßen|bier|oktoberfest|prosit|prost|weizen|alcohol|bar|booze|bottoms|cheers|clink|drinking|drinks
+🥂	Sektgläser	clinking glasses	anstoßen|feier|feiern|getränk|gläser|prost|sekt|celebrate|clink|drink|glass
+🥃	Trinkglas	tumbler glass	bar|schnaps|whiskey|liquor|scotch|shot|whisky
+🫗	Flüssigkeit ausgießen	pouring liquid	ausleeren|getränk|gießen|glas|leer|missgeschick|tropfende flüssigkeit|verschütten|accident|drink|empty|glass|oops|pour|spill|water
+🥤	Becher mit Strohhalm	cup with straw	brause|erfrischung|saft|selters|soda|trinken|trinkhalm|wasser|drink|juice|malt|soft|water
+🧋	Bubble Tea	bubble tea	blase|essen|getränk|lebensmittel|milch|perle|taiwan|tee|boba|food|milk|pearl
+🧃	Trinkpäckchen	beverage box	fruchtsaft|getränk|obstsaft|saft|saftpackung|juice|straw|sweet
+🧉	Mate-Tee	mate	getränk|tee|drink
+🧊	Eiswürfel	ice	eisberg|gefroren|kalt|kühlen|würfel|cold|cube|iceberg
+🥢	Essstäbchen	chopsticks	chinesisches essen|essen|hashi|japanisches essen|stäbchen|jeotgarak|kuaizi
+🍽️	Teller mit Messer und Gabel	fork and knife with plate	geschirr|kochen|cooking|dinner|eat
+🍴	Messer und Gabel	fork and knife	abendessen|besteck|essen|frühstück|geschirr|hunger|lecker|mittagessen|restaurant|breakfast|breaky|cooking|cutlery|delicious|dinner|eat|feed|food|hungry|lunch|yum|yummy
+🥄	Löffel	spoon	besteck|eat|tableware
+🔪	Küchenmesser	kitchen knife	messer|schneiden|chef|cooking|hocho|tool|weapon
+🫙	Einmachglas	jar	einweckglas|essen|gewürzglas|leer|leerer behälter|leeres einweckglas|leeres glas|marmeladeglas|schraubglas|condiment|container|empty|nothing|sauce|store
+🏺	Amphore	amphora	gefäß|kochen|krug|sternzeichen|tierkreis|trinken|vase|wassermann|aquarius|cooking|drink|jug|tool|weapon|zodiac
+# Reisen und Orte	Travel and Places			
+🌍	Globus mit Europa und Afrika	globe showing Europe-Africa	erde|weltkugel|africa|earth|europe|world
+🌎	Globus mit Amerika	globe showing Americas	erde|nordamerika|südamerika|weltkugel|earth|world
+🌏	Globus mit Asien und Australien	globe showing Asia-Australia	erde|weltkugel|asia|australia|earth|world
+🌐	Globus mit Meridianen	globe with meridians	breitengrad|längengrad|earth|internet|web|world|worldwide
+🗺️	Weltkarte	world map	karte|landkarte|reisen|welt
+🗾	Umriss von Japan	map of Japan	karte
+🧭	Kompass	compass	himmelsrichtung|magnetisch|navigation|orientierung|richtung|windrose|direction|magnetic|orienteering
+🏔️	schneebedeckter Berg	snow-capped mountain	gebirge|kalt|schnee|cold|snow
+⛰️	Berg	mountain	gebirge
+🛘	Erdrutsch	landslide	berg|erdbeben|felsen|gefahr|katastrophe|lawine|murenabgang|murgang|schlammlawine|avalanche|danger|disaster|earthquake|mountain|mudslide|rocks
+🌋	Vulkan	volcano	ausbruch|berg|lava|vulkanausbruch|wetter|eruption|mountain|nature
+🗻	Fuji	mount fuji	berg|vulkan|mountain|nature
+🏕️	Camping	camping	campen|zelt|zelten
+🏖️	Strand mit Sonnenschirm	beach with umbrella	meer
+🏜️	Wüste	desert	heiß
+🏝️	einsame Insel	desert island	einsam|meer|palme|strand|verlassen
+🏞️	Nationalpark	national park	berg|fluss|natur|schutzgebiet
+🏟️	Stadion	stadium	arena
+🏛️	antikes Gebäude	classical building	antik|klassizistisch
+🏗️	Kran	building construction	bau|bauen|crane
+🧱	Ziegelstein	brick	bauen|grenze|klinker|mauer|mauerwerk|mörtel|wand|ziegel|ziegelsteine|zugemauert|bricks|clay|mortar|wall
+🪨	Felsen	rock	felsig|hart|natur|schwer|stein|steinig|boulder|heavy|solid|stone|tough
+🪵	Holz	wood	baumstamm|feuerholz|holzig|holzscheite|lagerfeuer|log|lumber|timber
+🛖	Hütte	hut	behausung|gebäude|haus|jurte|objekt|rundhaus|schutz|home|house|roundhouse|shelter|yurt
+🏘️	Wohnhäuser	houses	dorf|gebäude|haus|häuser|wohnhaus|wohnsiedlung|house
+🏚️	verfallenes Haus	derelict house	gebäude|heruntergekommen|verfallen|verlassen|verlassenes haus|home
+🏠	Haus	house	gebäude|zuhause|building|country|heart|home|ranch|settle|simple|suburban|suburbia|where
+🏡	Haus mit Garten	house with garden	baum|haus mit baum|building|country|heart|home|ranch|settle|simple|suburban|suburbia|where
+🏢	Bürogebäude	office building	hochhaus|city|cubical|job
+🏣	japanisches Postgebäude	Japanese post office	japan|building
+🏤	Postgebäude	post office	europa|europäisches postgebäude|building|european
+🏥	Krankenhaus	hospital	ambulanz|arzt|gebäude|krank|medizin|notaufnahme|building|doctor|medicine
+🏦	Bank	bank	gebäude|geld|building
+🏨	Hotel	hotel	gebäude|übernachten|unterkunft|building
+🏩	Stundenhotel	love hotel	gebäude|liebe|unterkunft|building
+🏪	Minimarkt	convenience store	einkaufen|gebäude|geschäft|lebensmittel|24|building|hours
+🏫	Schule	school	gebäude|schulgebäude|building
+🏬	Kaufhaus	department store	einkaufen|gebäude|geschäft|shoppen|building
+🏭	Fabrik	factory	fabrikgebäude|gebäude|building
+🏯	japanisches Schloss	Japanese castle	bauwerk|gebäude|japan|japanisch|building
+🏰	Schloss	castle	bauwerk|burg|europa|europäisch|gebäude|märchen|märchenschloss|building|european
+💒	Hochzeit	wedding	herz|kirche|chapel|hitched|nuptials|romance
+🗼	Tokyo Tower	Tokyo tower	fernsehturm|tokio
+🗽	Freiheitsstatue	Statue of Liberty	amerika|freiheit|new|ny|nyc|york
+⛪	Kirche	church	christ|christentum|christlich|gebäude|kreuz|religion|bless|chapel|christian|cross
+🕌	Moschee	mosque	islam|moslem|muslim|religion|masjid
+🛕	Hindutempel	hindu temple	gebäude|tempel
+🕍	Synagoge	synagogue	jude|jüdisch|religion|tempel|jew|jewish|judaism|temple
+⛩️	Shinto-Schrein	shinto shrine	religion|schrein
+🕋	Kaaba	kaaba	hajj|islam|moslem|muslim|religion|umrah
+⛲	Springbrunnen	fountain	brunnen|garten|park
+⛺	Zelt	tent	camping|campingurlaub|zeltplatz
+🌁	neblig	foggy	nebel|wetter|fog
+🌃	Sternenhimmel	night with stars	city|hochhäuser|nacht|skyline|stadt|sterne|star
+🏙️	Skyline	cityscape	gebäude|großstadt|häuser|hochhäuser|stadt|wolkenkratzer|city
+🌄	Sonnenaufgang über Bergen	sunrise over mountains	berge|morning|sun
+🌅	Sonnenaufgang über dem Meer	sunrise	morning|nature|sun
+🌆	Abendstimmung in der Stadt	cityscape at dusk	hochhäuser|new york|skyline|sonnenaufgang|sonnenuntergang|wolkenkratzer|building|city|evening|landscape|sun|sunset
+🌇	Sonnenuntergang in der Stadt	sunset	großstadt|hochhäuser|morgenrot|sonnenaufgang|wolkenkratzer|building|dusk|sun
+🌉	Brücke vor Nachthimmel	bridge at night	golden gate|nacht|nachts
+♨️	heiße Quellen	hot springs	dampf|dampfend|heiß|heiße quelle|quelle|hotsprings|steaming
+🎠	Karussellpferd	carousel horse	karussell|pferd|reiten|entertainment
+🛝	Spielplatzrutsche	playground slide	rutschbahn|rutsche|spielen|spielplatz|vergnügungspark|amusement|park|play|playing|sliding|theme
+🎡	Riesenrad	ferris wheel	freizeitpark|rad|volksfest|amusement|park|theme
+🎢	Achterbahn	roller coaster	freizeitpark|volksfest|amusement|park|theme
+💈	Barbershop-Säule	barber pole	friseur|herrenfriseur|säule|cut|fresh|haircut|shave
+🎪	Zirkuszelt	circus tent	unterhaltung|zelt|zirkus
+🚂	Dampflokomotive	locomotive	bahn|dampf|dampflok|fahrzeug|lokomotive|schiene|zug|caboose|engine|railway|steam|train|trains|travel
+🚃	Eisenbahnwagen	railway car	fahrzeug|straßenbahn|straßenbahnwagen|tram|wagen|waggon|wagon|zug|electric|train|travel|trolleybus
+🚄	Hochgeschwindigkeitszug mit spitzer Nase	high-speed train	ice|shinkansen|tgv|zug|railway|speed
+🚅	Hochgeschwindigkeitszug	bullet train	bahn|japan|shinkansen|zug|high-speed|nose|railway|speed|travel
+🚆	Zug	train	bahn|eisenbahn|ice|arrived|choo|railway
+🚇	U-Bahn	metro	subway|travel
+🚈	S-Bahn	light rail	bahn|ice|monorail|zug|arrived|railway
+🚉	Bahnhof	station	bahn|zug|railway|train
+🚊	Straßenbahn	tram	verkehrsmittel|trolleybus
+🚝	Einschienenbahn	monorail	bahn|magnetschwebebahn|vehicle
+🚞	Bergbahn	mountain railway	bahn|bimmelbahn|zug|car|trip
+🚋	Straßenbahnwagen	tram car	straßenbahn|tramwagen|transport|verkehrsmittel|waggon|bus|trolley|trolleybus
+🚌	Bus	bus	fahrzeug|schulbus|school|vehicle
+🚍	Bus von vorne	oncoming bus	verkehrsmittel|vorderansicht bus|cars
+🚎	Oberleitungsbus	trolleybus	straßenbahn|bus|tram|trolley
+🚐	Kleinbus	minibus	bus|fahrzeug|drive|van|vehicle
+🚑	Krankenwagen	ambulance	ambulanz|notfall|emergency|vehicle
+🚒	Feuerwehrauto	fire engine	brand|löschfahrzeug|truck
+🚓	Polizeiwagen	police car	polizei|streifenwagen|5–0|cops|patrol
+🚔	Polizeiwagen von vorne	oncoming police car	polizei|streifenwagen|vorderansicht polizeiwagen
+🚕	Taxi	taxi	auto|fahrzeug|cab|cabbie|car|drive|vehicle|yellow
+🚖	Taxi von vorne	oncoming taxi	auto|fahren|gelb|vorderansicht taxi|cab|cabbie|cars|drove|hail|yellow
+🚗	Auto	automobile	fahren|fahrzeug|rot|verkehr|car|driving|vehicle
+🚘	Auto von vorne	oncoming automobile	automobil|fahrzeug|rot|vorderansicht auto|car|cars|drove|vehicle
+🚙	Wohnmobil	sport utility vehicle	auto|blau|fahren|verreisen|car|drive|recreational|sportutility
+🛻	Pick-up	pickup truck	auto|fahren|fahrzeug|laster|lastwagen|lieferwagen|lkw|transport|automobile|car|flatbed|transportation
+🚚	Lieferwagen	delivery truck	lastwagen|lkw|car|drive|vehicle
+🚛	Sattelzug	articulated lorry	lastwagen|lkw|umziehen|ziehen um|car|drive|move|semi|truck|vehicle
+🚜	Traktor	tractor	bauernhof|landwirtschaft|trecker|vehicle
+🏎️	Rennauto	racing car	autorennen|zoom
+🏍️	Motorrad	motorcycle	moped|motorrennen|racing
+🛵	Motorroller	motor scooter	motoroller|roller|vespa
+🦽	manueller Rollstuhl	manual wheelchair	barrierefreiheit|behinderung|accessibility
+🦼	elektrischer Rollstuhl	motorized wheelchair	barrierefreiheit|behinderung|accessibility
+🛺	Autorikscha	auto rickshaw	fahrzeug|tuk-tuk|tuk
+🚲	Fahrrad	bicycle	bmx|rad|radeln|radler|spinning|bike|class|cycle|cycling|cyclist|gang|ride|spin
+🛴	Tretroller	kick scooter	roller
+🛹	Skateboard	skateboard	board|brett|räder|skateboard fahren|skaten|skater|skate|wheels
+🛼	Rollschuh	roller skate	rollen|rollerskate|rollschuh laufen|schuh|sport|blades|skates
+🚏	Bushaltestelle	bus stop	haltestelle|busstop
+🛣️	Autobahn	motorway	schnellstraße|highway|road
+🛤️	Bahngleis	railway track	bahn|gleise|schienen|train
+🛢️	Ölfass	oil drum	fass|öl
+⛽	Tanksäule	fuel pump	benzin|tanke|tanken|tankstelle|diesel|fuelpump|gas|gasoline|station
+🛞	Autorad	wheel	autoreifen|drehen|rad|reifen|reifen mit felgen|rotieren|car|circle|tire|turn|vehicle
+🚨	Polizeilicht	police car light	polizei|sirene|alarm|alert|beacon|emergency|revolving|siren
+🚥	horizontale Verkehrsampel	horizontal traffic light	ampel|vertikal|intersection|signal|stop|stoplight
+🚦	vertikale Verkehrsampel	vertical traffic light	ampel|horizontal|drove|intersection|signal|stop|stoplight
+🛑	Stoppschild	stop sign	achteckig|schild|stopp|octagonal
+🚧	Baustellenabsperrung	construction	baustelle|baustellenschild|schild|barrier
+🛙	Leuchtturm	lighthouse	hoffnung|leuchtfeuer|licht|meer|orientierung|schiffe|seefahrt|wegweiser|beacon|enlightenment|guidance|hope|light|maritime|navigation|sea|signal
+⚓	Anker	anchor	hafen|meer|ship|tool
+🛟	Rettungsring	ring buoy	leben retten|lebensretter|retten|rettung|schwimmring|sicherheit|float|life|lifesaver|preserver|rescue|safety|save|saver|swim
+⛵	Segelboot	sailboat	boot|boat|resort|sailing|sea|yacht
+🛶	Kanu	canoe	boot|wassersport|boat
+🚤	Schnellboot	speedboat	boot|luxus|see|sommer|wasser|yacht|billionaire|boat|lake|luxury|millionaire|summer|travel
+🛳️	Passagierschiff	passenger ship	aida|rundreise|schiff|seereise|traumschiff
+⛴️	Fähre	ferry	schiff|boat|passenger
+🛥️	Motorboot	motor boat	boot|schiff|motorboat
+🚢	Schiff	ship	dampfer|kreuzfahrtschiff|traumschiff|boat|passenger|travel
+✈️	Flugzeug	airplane	flieger|aeroplane|fly|flying|jet|plane|travel
+🛩️	kleines Flugzeug	small airplane	klein|privatjet|aeroplane|plane
+🛫	Abflug	airplane departure	fliegen|flughafen|flugzeug|start|start eines flugzeugs|aeroplane|check-in|departures|plane
+🛬	Landung eines Flugzeugs	airplane arrival	ankunft|flieger|flughafen|flugzeug|landen|aeroplane|arrivals|arriving|landing|plane
+🪂	Fallschirm	parachute	fallschirmspringen|paragliding|skydiving|sport|hang-glide|parasail|skydive
+💺	Sitzplatz	seat	bus|flugzeug|sitz|zug|chair
+🚁	Hubschrauber	helicopter	fliegen|helikopter|reisen|copter|roflcopter|travel|vehicle
+🚟	Schwebebahn	suspension railway	hängebahn
+🚠	Bergschwebebahn	mountain cableway	schwebebahn|cable|gondola|lift|ski
+🚡	Bergseilbahn	aerial tramway	gondel|seilbahn|cable|car|gondola|ropeway
+🛰️	Satellit	satellite	sputnik|weltraum|space
+🚀	Rakete	rocket	all|weltraum|launch|rockets|space|travel
+🛸	fliegende Untertasse	flying saucer	alien|außerirdisch|ufo|aliens|extra|terrestrial
+🛎️	Rezeptionsklingel	bellhop bell	klingel|hotel
+🧳	Gepäck	luggage	ballast|hartschalenkoffer|koffer|reise|trolley-tasche|bag|packing|roller|suitcase|travel
+⌛	Sanduhr	hourglass done	prozess|vorgang läuft|zeit|sand|time|timer
+⏳	laufende Sanduhr	hourglass not done	prozess|vorgang läuft|flowing|hours|sand|timer|waiting|yolo
+⌚	Armbanduhr	watch	uhr|zeit|clock|time
+⏰	Wecker	alarm clock	uhr|uhrzeit|zeit|hours|hrs|late|time|waiting
+⏱️	Stoppuhr	stopwatch	uhr|zeit|clock|time
+⏲️	Zeitschaltuhr	timer clock	uhr
+🕰️	Kaminuhr	mantelpiece clock	tick tack|uhr|time
+🕛	Ziffernblatt 12:00 Uhr	twelve o’clock	0 uhr|12:00 uhr|mittag|mitternacht|ziffernblatt 12:00 uhr|ziffernblatt 12.00 uhr|zwölf uhr|12:00|clock|time
+🕧	12:30 Uhr	twelve-thirty	00:30|12:30|halb eins|zeit|ziffernblatt 12:30 uhr|ziffernblatt 12.30 uhr|clock|thirty|time|twelve
+🕐	1:00 Uhr	one o’clock	01:00|1:00 uhr|13:00|punkt eins|zeit|ziffernblatt 1:00 uhr|ziffernblatt 1.00 uhr|1:00|clock|time
+🕜	1:30 Uhr	one-thirty	1:30 uhr|halb zwei|ziffernblatt 1:30 uhr|ziffernblatt 1.30 uhr|1:30|clock|one|thirty|time
+🕑	2:00 Uhr	two o’clock	2:00 uhr|zeit|ziffernblatt 2:00 uhr|ziffernblatt 2.00 uhr|2:00|clock|time
+🕝	2:30 Uhr	two-thirty	2:30 uhr|halb drei|zeit|ziffernblatt 2:30 uhr|ziffernblatt 2.30 uhr|2:30|clock|thirty|time|two
+🕒	3:00 Uhr	three o’clock	3:00 uhr|zeit|ziffernblatt 3:00 uhr|ziffernblatt 3.00 uhr|3:00|clock|time
+🕞	3:30 Uhr	three-thirty	3:30 uhr|halb vier|ziffernblatt 3:30 uhr|ziffernblatt 3.30 uhr|3:30|clock|thirty|three|time
+🕓	4:00 Uhr	four o’clock	4:00 uhr|zeit|ziffernblatt 4:00 uhr|ziffernblatt 4.00 uhr|4:00|clock|time
+🕟	4:30 Uhr	four-thirty	04:30|16:30|4:30 uhr|halb fünf|zeit|ziffernblatt 4:30 uhr|ziffernblatt 4.30 uhr|4:30|clock|four|thirty|time
+🕔	5:00 Uhr	five o’clock	05:00|17:00|5:00 uhr|punkt fünf|zeit|ziffernblatt 5:00 uhr|ziffernblatt 5.00 uhr|5:00|clock|time
+🕠	5:30 Uhr	five-thirty	05:30|17:30|5:30 uhr|halb sechs|ziffernblatt 5:30 uhr|ziffernblatt 5.30 uhr|5:30|clock|five|thirty|time
+🕕	6:00 Uhr	six o’clock	6:00 uhr|zeit|ziffernblatt 6:00 uhr|ziffernblatt 6.00 uhr|6:00|clock|time
+🕡	6:30 Uhr	six-thirty	6:30 uhr|halb sieben|ziffernblatt 6.30 uhr|6:30|clock|six|thirty
+🕖	7:00 Uhr	seven o’clock	7:00 uhr|ziffernblatt 7:00 uhr|ziffernblatt 7.00 uhr|0|7:00|clock
+🕢	7:30 Uhr	seven-thirty	7:30 uhr|halb acht|zeit|ziffernblatt 7:30 uhr|ziffernblatt 7.30 uhr|7:30|clock|seven|thirty
+🕗	8:00 Uhr	eight o’clock	8:00 uhr|um 8|zeit|ziffernblatt 8:00 uhr|ziffernblatt 8.00 uhr|8:00|clock|time
+🕣	8:30 Uhr	eight-thirty	8:30 uhr|halb neun|ziffernblatt 8:30 uhr|ziffernblatt 8.30 uhr|8:30|clock|eight|thirty|time
+🕘	9:00 Uhr	nine o’clock	9:00 uhr|zeit|ziffernblatt 9:00 uhr|ziffernblatt 9.00 uhr|9:00|clock|time
+🕤	9:30 Uhr	nine-thirty	9:30 uhr|halb zehn|zeit|ziffernblatt 9:30 uhr|ziffernblatt 9.30 uhr|9:30|clock|nine|thirty|time
+🕙	10:00 Uhr	ten o’clock	10:00 uhr|zeit|ziffernblatt 10:00 uhr|ziffernblatt 10.00 uhr|0|10:00|clock
+🕥	10:30 Uhr	ten-thirty	10:30 uhr|halb elf|ziffernblatt 10:30 uhr|ziffernblatt 10.30 uhr|10:30|clock|ten|thirty|time
+🕚	11:00 Uhr	eleven o’clock	11:00 uhr|zeit|ziffernblatt 11:00 uhr|ziffernblatt 11.00 uhr|11:00|clock|time
+🕦	11:30 Uhr	eleven-thirty	11:30 uhr|halb zwölf|zeit|ziffernblatt 11:30 uhr|ziffernblatt 11.30 uhr|11:30|clock|eleven|thirty|time
+🌑	Neumond	new moon	mond|dark|space
+🌒	erstes Mondviertel	waxing crescent moon	mond|zunehmend|dreams|space
+🌓	zunehmender Halbmond	first quarter moon	mond|zunehmend|space
+🌔	zweites Mondviertel	waxing gibbous moon	mond|zunehmend|space
+🌕	Vollmond	full moon	mond|space
+🌖	drittes Mondviertel	waning gibbous moon	abnehmend|mond|space
+🌗	abnehmender Halbmond	last quarter moon	abnehmend|space
+🌘	letztes Mondviertel	waning crescent moon	abnehmend|mond|nacht|space
+🌙	Mondsichel	crescent moon	mond|nacht|ramadan|space
+🌚	Neumond mit Gesicht	new moon face	mond|mondgesicht|space
+🌛	Mondsichel mit Gesicht links	first quarter moon face	mond|weltall|space
+🌜	Mondsichel mit Gesicht rechts	last quarter moon face	nacht|dreams
+🌡️	Thermometer	thermometer	temperatur|wetter|weather
+☀️	Sonne	sun	sonnenstrahlen|sonnig|strahlen|wetter|bright|rays|space|sunny|weather
+🌝	Vollmond mit Gesicht	full moon face	bright
+🌞	Sonne mit Gesicht	sun with face	sonnengesicht|sonnenschein|beach|bright|day|heat|shine|sunny|sunshine|weather
+🪐	Ringplanet	ringed planet	gasplanet|himmelskörper|saturn|saturnine
+⭐	weißer mittelgroßer Stern	star	astronomie|gelber stern|himmel|astronomy|medium|stars|white
+🌟	funkelnder Stern	glowing star	funkeln|glitzern|glittery|glow|night|shining|sparkle|win
+🌠	Sternschnuppe	shooting star	himmel|falling|night|space
+🌌	Milchstraße	milky way	galaxie|universum|space
+☁️	Wolke	cloud	wetter|wolkig|weather
+⛅	Sonne hinter Wolke	sun behind cloud	wolkig|cloudy|weather
+⛈️	Wolke mit Blitz und Regen	cloud with lightning and rain	gewitter|wetter|wolkig|thunder|thunderstorm
+🌤️	Sonne hinter kleiner Wolke	sun behind small cloud	bewölkt|kleine wolke|wetter|weather
+🌥️	Sonne hinter großer Wolke	sun behind large cloud	bewölkt|große wolke|wetter|weather
+🌦️	Sonne hinter Regenwolke	sun behind rain cloud	wetter|weather
+🌧️	Wolke mit Regen	cloud with rain	regenwolke|wetter|weather
+🌨️	Wolke mit Schnee	cloud with snow	kalt|wetter|cold|weather
+🌩️	Wolke mit Blitz	cloud with lightning	gewitter|wetter|weather
+🌪️	Wirbelsturm	tornado	wetter|cloud|weather|whirlwind
+🌫️	Nebel	fog	neblig|wetter|cloud|weather
+🌬️	Wind	wind face	wetter|windig|blow|cloud
+🌀	Wirbel	cyclone	spirale|wirbelsturm|dizzy|hurricane|twister|typhoon|weather
+🌈	Regenbogen	rainbow	wetter|gay|genderqueer|glbt|glbtq|lesbian|lgbt|lgbtq|lgbtqia|nature|pride|queer|rain|trans|transgender|weather
+🌂	geschlossener Regenschirm	closed umbrella	regen|clothing|rain
+☂️	Regenschirm	umbrella	bekleidung|regen|wetter|clothing|rain
+☔	Regenschirm im Regen	umbrella with rain drops	clothing|drop|weather
+⛱️	aufgestellter Sonnenschirm	umbrella on ground	aufgestellt|strand|rain|sun
+⚡	Hochspannung	high voltage	blitz|elektrizität|gefahr|gewitter|hochspannungszeichen|strom|danger|electric|electricity|lightning|nature|thunder|thunderbolt|zap
+❄️	Schneeflocke	snowflake	flocke|kalt|schnee|schneien|wetter|winter|cold|snow|weather
+☃️	Schneemann im Schnee	snowman	cold|man|snow
+⛄	Schneemann ohne Schneeflocken	snowman without snow	kalt|schnee|winter|cold|man
+☄️	Komet	comet	weltall|space
+🪋	Meteor	meteor	atmosphäre|feuerkugel|gestein|sternschnuppe|verglühen|apocalypse|falling|fireball|gravity|rock|space|star
+🔥	Feuer	fire	brennen|flamme|heiß|af|burn|flame|hot|lit|litaf|tool
+💧	Tropfen	droplet	schweiß|träne|wasser|wassertropfen|cold|comic|drop|nature|sad|sweat|tear|water|weather
+🌊	Welle	water wave	meer|nature|ocean|surf|surfer|surfing
+# Aktivitäten	Activities			
+🎃	Halloweenkürbis	jack-o-lantern	halloween|herbst|kürbis|kürbislaterne|celebration|jack|lantern|pumpkin
+🎄	Weihnachtsbaum	Christmas tree	baum|tanne|weihnachten|celebration
+🎆	Feuerwerk	fireworks	silvester|boom|celebration|entertainment|yolo
+🎇	Wunderkerze	sparkler	feiern|feuerwerk|party|boom|celebration|fireworks|sparkle
+🧨	Feuerwerkskörper	firecracker	dynamit|explosion|explosiv|feuer|feuerwerk|funken|knall|knallen|knaller|kracher|silvester|sprengen|sprengstoff|zündstoff|dynamite|explosive|fire|fireworks|light|pop|popping|spark
+✨	funkelnde Sterne	sparkles	*|funkel|funkeln|magic|sparkle|star
+🎈	Luftballon	balloon	ballon|feier|geburtstag|birthday|celebrate|celebration
+🎉	Konfettibombe	party popper	böller|feier|juhu|knaller|konfetti|super|yay|awesome|birthday|celebrate|celebration|excited|hooray|tada|woohoo
+🎊	Konfettiball	confetti ball	feier|konfetti|party|celebrate|celebration|woohoo
+🎋	Tanabata-Baum	tanabata tree	baum|fest|japan|sternenfest|zettel|banner|celebration|japanese
+🎍	Piniendekoration	pine decoration	japan|neujahrsfest|bamboo|celebration|japanese|plant
+🎎	japanische Puppen	Japanese dolls	puppenfest japan|celebration|doll|festival
+🎏	traditionelle japanische Windsäcke	carp streamer	feier|karpfen|celebration
+🎐	japanisches Windspiel	wind chime	bimmel|feier|glocke|bell|celebration
+🎑	traditionelles Mondfest	moon viewing ceremony	japan|mond|celebration
+🧧	roter Umschlag	red envelope	geld|geschenk|glück|hong bao|hongbao|gift|good|hóngbāo|lai|luck|money|see
+🎀	pinke Schleife	ribbon	feier|geschenk|pink|rosa|celebration
+🎁	Geschenk	wrapped gift	feier|geburtstag|schachtel|schleife|überraschung|verpackt|weihnachten|birthday|bow|box|celebration|christmas|present|surprise
+🎗️	Gedenkschleife	reminder ribbon	schleife|celebration
+🎟️	Eintrittskarten	admission tickets	billet|eintrittskarte|ticket
+🎫	Ticket	ticket	konzert|unterhaltung|admission|stub
+🎖️	Militärorden	military medal	orden|award|celebration
+🏆	Pokal	trophy	bundesliga|champion|gewinnen|preis|sieger|sport|trophäe|champs|prize|slay|victory|win|winning
+🏅	Sportmedaille	sports medal	gewinn|goldmedaille|medaille|award|gold|winner
+🥇	Goldmedaille	1st place medal	erster|gewinn|medaille 1. platz|first|gold
+🥈	Silbermedaille	2nd place medal	medaille 2. platz|zweiter|second|silver
+🥉	Bronzemedaille	3rd place medal	dritter|medaille 3. platz|bronze|third
+⚽	Fußball	soccer ball	bundesliga|messi|football|futbol|sport
+⚾	Baseball	baseball	ball|sport
+🥎	Softball	softball	ball|baseball|handschuh|sport|unterarm|werfen|glove|sports|underarm
+🏀	Basketball	basketball	ball|korb|sport|hoop
+🏐	Volleyball	volleyball	ball|sport|game
+🏈	Football	american football	amerika|ball|sport|super bowl|bowl|super
+🏉	Rugbyball	rugby football	ball|sport
+🎾	Tennisball	tennis	ball|sport|racquet
+🥏	Frisbee	flying disc	disk|fliegende untertasse|scheibe|ultimate
+🎳	Bowling	bowling	bowlingkugel|kugel|spiel|ball|game|sport|strike
+🏏	Kricket	cricket game	ball|schläger|bat
+🏑	Feldhockey	field hockey	schläger|ball|game|stick
+🏒	Eishockey	ice hockey	eishockey-schläger und puck|puck|schläger|game|stick
+🥍	Lacrosse	lacrosse	ball|schläger|sport|stick|stock|tor|goal|sports
+🏓	Tischtennis	ping pong	ball|schläger|spiel|sport|bat|game|paddle|pingpong|table|tennis
+🏸	Badminton	badminton	federball|schläger|birdie|game|racquet|shuttlecock
+🥊	Boxhandschuh	boxing glove	boxen|handschuh|sport
+🥋	Kampfsportanzug	martial arts uniform	judo|kampfkunst|kampfsport|karate|taekwondo
+🥅	Tor	goal net	fußball|netz|sport
+⛳	Golffahne	flag in hole	golfplatz|golf|sport
+⛸️	Schlittschuh	ice skate	eislauf|skating
+🎣	Angel mit Fisch	fishing pole	angeln|entspannung|entertainment|fish|sport
+🤿	Tauchmaske	diving mask	schnorcheln|schwimmen|sport|sporttauchen|tauchen|scuba|snorkeling
+🎽	Laufshirt	running shirt	laufen|laufshirt mit schärpe|schärpe|sport|athletics|sash
+🎿	Ski	skis	ski und stöcke|snow|sport
+🛷	Schlitten	sled	rodel|rodeln|schnee|luge|sledge|sleigh|snow|toboggan
+🥌	Curlingstein	curling stone	spiel|sport|stein|game|rock
+🎯	Darts	bullseye	dart|pfeil|spiel|volltreffer|zielscheibe|bull|direct|entertainment|game|hit|target
+🪀	Jo-Jo	yo-yo	spielzeug|fluctuate|toy
+🪁	Drachen	kite	fliegen|hochfliegen|steigen|wind|fly|soar
+🔫	Wasserpistole	water pistol	pistole|revolver|waffe|gun|handgun|tool|weapon
+🎱	Billardkugel	pool 8 ball	8-ball|billard|kugel|schwarz|spiel|8ball|billiard|eight|game
+🔮	Kristallkugel	crystal ball	wahrsager|zukunft|fairy|fairytale|fantasy|fortune|future|magic|tale|tool
+🪄	Zauberstab	magic wand	abrakadabra|hexe|hexer|magie|magisch|wunder|zauberei|zauberer|zauberin|zaubern|magician|witch|wizard
+🎮	Gamepad	video game	gaming|unterhaltung|videospiel|controller|entertainment
+🕹️	Joystick	joystick	gaming|videospiel|game|video|videogame
+🎰	Spielautomat	slot machine	glücksspiel|spiel|casino|gamble|gambling|game|slots
+🎲	Spielwürfel	game die	casino|spiel|unterhaltung|würfel|würfeln|zufall|dice|entertainment
+🧩	Puzzleteil	puzzle piece	bestandteile|hinweise|hobby|passen|puzzeln|puzzlestück|puzzleteile|spiel|teile|zusammenpassen|zusammensetzen|clue|interlocking|jigsaw
+🧸	Teddybär	teddy bear	bär|kuscheltier|plüschteddy|plüschtier|spielwaren|spielzeug|stoffbär|stofftier|plaything|plush|stuffed|toy
+🪅	Piñata	piñata	feier|hau drauf|mexikanisch|mexiko|objekt|party|pinada|pinata|süß|süßigkeiten|candy|celebrate|celebration|cinco|de|festive|mayo
+🪩	Discokugel	mirror ball	disco|lichtreflexe|party|spiegel|spiegelkugel|tanz|tanzen|dance|glitter
+🪆	Matroschka	nesting dolls	babuschka|matrioschka|matrjoschka|puppe|russland|spielzeug|babooshka|baboushka|babushka|doll|matryoshka|russia
+♠️	Pik	spade suit	karten|kartenspiel|card|game
+♥️	Herz (Spielkarte)	heart suit	kartenspiel|card|emotion|game|hearts
+♦️	Karo	diamond suit	kartenspiel|card|game
+♣️	Kreuz	club suit	kartenspiel|card|clubs|game
+♟️	Bauer Schach	chess pawn	dupe|expendable
+🃏	Jokerkarte	joker	spielkarte|card|game|wildcard
+🀄	Mahjong-Stein	mahjong red dragon	roter drache|spiel|game
+🎴	japanische Blumenkarte	flower playing cards	blume|hanafuda|japan|karte|card|game|japanese
+🎭	Masken	performing arts	kunst|theater|unterhaltung|actor|actress|art|entertainment|mask|theatre|thespian
+🖼️	gerahmtes Bild	framed picture	gemälde|kunst|malen|rahmen|zeichnen|zeichnung|art|frame|museum|painting
+🎨	Mischpalette	artist palette	farben|kunst|künstler|art|artsy|arty|colorful|creative|entertainment|museum|painter|painting
+🧵	Faden	thread	nadel|nähen|nähfaden|nähgarn|rolle|spule|zwirn|needle|sewing|spool|string
+🪡	Nähnadel	sewing needle	einfädeln|faden|nadel|nadel und faden|nähen|nähte|schneidern|stiche|sticken|embroidery|sew|stitches|sutures|tailoring|thread
+🧶	Wollknäuel	yarn	ball|garn|häkeln|spinnen|stricken|wolle|zwirn|crochet|knit
+🪢	Knoten	knot	achterknoten|binden|schnur|schnürsenkel|seemansknoten|segelboot|segeln|seil|verknoten|zusammendrehen|cord|rope|tangled|tie|twine|twist
+# Gegenstände	Objects			
+👓	Brille	glasses	accessoire|clothing|eye|eyeglasses|eyewear
+🕶️	Sonnenbrille	sunglasses	augen|brille|dunkel|dark|eye|eyewear|glasses
+🥽	Schutzbrille	goggles	augenschutz|brille|schweißen|schweißerbrille|schwimmen|tauchen|taucherbrille|dive|eye|protection|scuba|swimming|welding
+🥼	Laborkittel	lab coat	arzt|arztkittel|doc|doktor|experiment|kleidung|kleidungsstück|labormantel|weiße jacke|weißer mantel|wissenschaftler|clothes|doctor|dr|jacket|scientist|white
+🦺	Sicherheitsweste	safety vest	kleidung|notfall|sicherheit|weste|emergency
+👔	Hemd mit Krawatte	necktie	kleidung|kragen|schlips|clothing|employed|serious|shirt|tie
+👕	T-Shirt	t-shirt	kleidung|shirt|blue|casual|clothes|clothing|collar|dressed|shopping|tshirt|weekend
+👖	Jeans	jeans	hose|kleidung|blue|casual|clothes|clothing|denim|dressed|pants|shopping|trousers|weekend
+🧣	Schal	scarf	hals|kalt|kleidung|warm anziehen|bundle|cold|neck|up
+🧤	Handschuhe	gloves	hand|handschuh
+🧥	Mantel	coat	brr|jacke|kalt|kleidung|warm anziehen|bundle|cold|jacket|up
+🧦	Socken	socks	strumpf|strümpfe|stocking
+👗	Kleid	dress	kleidung|clothes|clothing|dressed|fancy|shopping
+👘	Kimono	kimono	japanisch|kleid|kleidung|clothing|comfortable
+🥻	Sari	sari	kleid|kleidung|clothing|dress
+🩱	einteiliger Badeanzug	one-piece swimsuit	kleidung|bathing|suit
+🩲	Slip	briefs	badeanzug|einteiler|kleidung|unterwäsche|bathing|one-piece|suit|swimsuit|underwear
+🩳	Shorts	shorts	badebekleidung|badehose|boxershorts|kleidung|schwimmshorts|bathing|pants|suit|swimsuit|underwear
+👙	Bikini	bikini	badeanzug|kleidung|bathing|beach|clothing|pool|suit|swim
+👚	Bluse	woman’s clothes	damenmode|kleidung|oberbekleidung|shirt|blouse|clothing|collar|dress|dressed|lady|shopping|woman
+🪭	Faltfächer	folding hand fan	abkühlung|fächer|flirten|heiß|kühlen|luft zufächeln|schüchtern|spanisch|tanz|warm|clack|clap|cool|cooling|dance|flirt|flutter|hot|shy
+👛	Geldbörse	purse	accessoire|brieftasche|münzen|portemonnaie|clothes|clothing|coin|dress|fancy|handbag|shopping
+👜	Handtasche	handbag	accessoire|einkaufen|tasche|bag|clothes|clothing|dress|lady|purse|shopping
+👝	Clutch	clutch bag	accessoire|beutel|handtasche|kulturbeutel|tasche|waschtasche|clothes|clothing|dress|handbag|pouch|purse
+🛍️	Einkaufstüten	shopping bags	einkaufen|shoppen|tasche|tüte|bag|hotel
+🎒	Schulranzen	backpack	ranzen|rucksack|schule|tornister|backpacking|bag|bookbag|education|satchel|school
+🩴	Zehensandale	thong sandal	badelatschen|flipflops|latschen|sandalen|schuh|strandschuh|zehensandalen|beach|flip|flop|sandals|shoe|thongs|zōri
+👞	Herrenschuh	man’s shoe	gehen|herren|schuh|brown|clothes|clothing|feet|foot|kick|man|shoes|shopping
+👟	Sportschuh	running shoe	laufen|rennen|schuh|sneaker|sportlich|turnschuh|athletic|clothes|clothing|fast|kick|shoes|shopping|tennis
+🥾	Wanderstiefel	hiking boot	brauner schuh|campen|camping|kleidungsstück|outdoor|rucksacktour|schuh|stiefel|wandern|wanderung|backpacking|brown|outdoors|shoe
+🥿	flacher Schuh	flat shoe	ballerina|ballet-pumps|bequem|frauenschuh|kleidungsstück|slipper|ballet|comfy|flats|slip-on
+👠	Stöckelschuh	high-heeled shoe	absatz|absatzschuh|damen|elegant|high heel|highheels|pumps|rot|schuh|vornehm|clothes|clothing|dress|fashion|heel|heels|shoes|shopping|stiletto|woman
+👡	Damensandale	woman’s sandal	damen|sandale|schuh|clothing|shoe|woman
+🩰	Ballettschuhe	ballet shoes	ballett|kleidung|schuhe|tanz|dance
+👢	Damenstiefel	woman’s boot	damen|schuh|stiefel|clothes|clothing|dress|shoe|shoes|shopping|woman
+🪮	Haarkamm	hair pick	afro|afro pick|haare|kamm|kämmen|comb|groom
+👑	Krone	crown	könig|königin|kopfbedeckung|majestät|clothing|family|king|medieval|queen|royal|royalty|win
+👒	Damenhut	woman’s hat	damenhut mit schleife|hut|kleidung|kopfbedeckung|schleife|clothes|clothing|garden|hats|party|woman
+🎩	Zylinder	top hat	hut|kopfbedeckung|unterhaltung|zauberer|zylinderhut|clothes|clothing|fancy|formal|magic|tophat
+🎓	Doktorhut	graduation cap	abschlussfeier|diplom|celebration|clothing|education|hat|scholar
+🧢	Baseballmütze	billed cap	baseball|baseball-kappe|baseball-mütze|baseballkappe|mütze|schirmkappe|bent|dad|hat
+🪖	Militärhelm	military helmet	armee|heer|helm|kämpfer|kämpferin|krieg|militär|schutzhelm|soldat|soldatin|army|soldier|war|warrior
+⛑️	Rettungshelm	rescue worker’s helmet	bergen|erste hilfe|helm|helm mit weißem kreuz|hilfe|kreuz|retten|roter helm|sanitäter|aid|cross|face|hat
+📿	Gebetskette	prayer beads	beten|gebet|kette|religion|rosenkranz|clothing|necklace
+💄	Lippenstift	lipstick	kosmetik|make-up|makeup|rot|schminke|cosmetics|date
+💍	Ring	ring	diamantring|edelstein|schmuck|verlobung|diamond|engaged|engagement|married|romance|shiny|sparkling|wedding
+💎	Edelstein	gem stone	diamant|diamond|engagement|jewel|money|romance|wedding
+🔇	durchgestrichener Lautsprecher	muted speaker	leise|psst|stumm|stummgeschaltet|mute|quiet|silent|sound
+🔈	Lautsprecher mit geringer Lautstärke	speaker low volume	eingeschaltet|ton an|soft|sound
+🔉	Lautsprecher mit mittlerer Lautstärke	speaker medium volume	lautsprecher mit einer schallwelle|leise|mittellaut|ton|sound
+🔊	Lautsprecher mit hoher Lautstärke	speaker high volume	dezibel|laut|lautsprecher mit drei schallwellen|musik|schallwellen|loud|music|sound
+📢	Lautsprecher	loudspeaker	megafon|schallendes megafon|address|communication|loud|public|sound
+📣	Megafon	megaphone	jubel|lautsprecher|cheering|sound
+📯	Posthorn	postal horn	brief|e-mail|post
+🔔	Glocke	bell	ding dong|klingeling|ton eingeschaltet|break|church|sound
+🔕	durchgestrichene Glocke	bell with slash	kein ton|leise|ton ausgeschaltet|forbidden|mute|no|not|prohibited|quiet|silent|sound
+🎼	Notenschlüssel	musical score	musik|noten|partitur|violinschlüssel|music|note
+🎵	Musiknote	musical note	lied|melodie|musik|music|sound
+🎶	Musiknoten	musical notes	musik|noten|music|note|sound
+🎙️	Studiomikrofon	studio microphone	mikrofon|mic|music
+🎚️	Schieberegler	level slider	musik|music
+🎛️	Drehregler	control knobs	bedienknöpfe|knöpfe|stellknöpfe|music
+🎤	Mikrofon	microphone	karaoke|singen|unterhaltung|mic|music|sing|sound
+🎧	Kopfhörer	headphone	musik|unterhaltung|earbud|sound
+📻	Radio	radio	musik|entertainment|tbt|video
+🎷	Saxofon	saxophone	instrument|musik|musikinstrument|music|sax
+🎺	Trompete	trumpet	instrument|musik|musikinstrument|music
+🪊	Posaune	trombone	blasinstrument|blechbläser|blechblasinstrument|instrument|jazz|musik|schieben|traurig|ziehen|brass|music|sad|slide
+🪗	Akkordeon	accordion	akkordeons|concertina|harmonika|instrument|musik|musikinstrument|quetschkommode|quetschkommoden|schifferklavier|spielen|ziehharmonika|ziehharmonikas|box|music|squeeze|squeezebox
+🎸	Gitarre	guitar	instrument|musik|musikinstrument|music|strat
+🎹	Klaviatur	musical keyboard	instrument|klavier|musik|musikinstrument|piano|tastatur|tasten|music
+🎻	Geige	violin	instrument|musik|musikinstrument|violine|music
+🪕	Banjo	banjo	instrument|musik|saiteninstrument|zupfinstrument|music|stringed
+🥁	Trommel	drum	drumsticks|instrument|musik|schlägel|sticks|trommelstöcke|music
+🪘	afrikanische Trommel	long drum	conga|handtrommel|instrument|musikinstrument|rhythmus|trommeln|beat|rhythm
+🪇	Maracas	maracas	cha-cha-cha|instrument|musik|musikinstrument|musizieren|party|percussion|rassel|rasseln|tanz|tanzen|cha|dance|music|rattle|shake|shaker
+🪈	Flöte	flute	band|blaskapelle|holzblasinstrument|instrument|musik|musikinstrument|musizieren|orchester|spielmannszug|fife|flautist|marching|music|orchestra|piccolo|pipe|recorder|woodwind
+🪉	Harfe	harp	amor|cupido|instrument|liebe|musik|orchester|cupid|love|music|orchestra
+📱	Mobiltelefon	mobile phone	handy|iphone|smartphone|telefonieren|cell|communication|telephone
+📲	Mobiltelefon mit Pfeil	mobile phone with arrow	anruf|anrufen|handy|iphone|kommunikation|whatsapp|build|call|cell|communication|receive|telephone
+☎️	Telefon	telephone	anruf|anrufen|festnetz|phone
+📞	Telefonhörer	telephone receiver	anrufen|hörer|kommunikation|telefon|communication|phone|voip
+📟	Pager	pager	kommunikation|piepser|communication
+📠	Faxgerät	fax machine	kommunikation|communication
+🔋	Batterie	battery	akku
+🪫	schwache Batterie	low battery	akku|akku fast leer|akku leer|aufladen|batterie fast leer|batterie leer|elektronik|ladestand|niedriger akkustand|schwacher akku|drained|electronic|energy|power
+🔌	Netzstecker	electric plug	stecker|stromstecker|electricity
+💻	Laptop	laptop	bildschirm|computer|computermonitor|monitor|notebook|pc|office|personal
+🖥️	Desktopcomputer	desktop computer	bildschirm|imac|monitor
+🖨️	Drucker	printer	computer
+⌨️	Tastatur	keyboard	computer
+🖱️	Computermaus	computer mouse	maus
+🖲️	Trackball	trackball	computer
+💽	Minidisc	computer disk	md|minidisk|optical
+💾	Diskette	floppy disk	datenträger|computer
+💿	CD	optical disk	blu-ray|dvd|computer
+📀	DVD	dvd	blu-ray|cd|computer|disk|optical
+🧮	Abakus	abacus	abaki|abakusse|berechnung|kalkulation|mathe|mathematik|rechenhilfe|rechenrahmen|rechenschieber|rechnen|zählen|zählrahmen|calculation|calculator
+🎥	Filmkamera	movie camera	film|kino|unterhaltung|bollywood|cinema|hollywood|record
+🎞️	Filmstreifen	film frames	filmband|kino|cinema|movie
+📽️	Filmprojektor	film projector	kino|unterhaltung|cinema|movie|video
+🎬	Filmklappe	clapper board	film|klappe|unterhaltung|action|movie
+📺	Fernseher	television	fernsehen|film|tv|video
+📷	Fotoapparat	camera	fotos|kamera|photo|selfie|snap|tbt|trip|video
+📸	Fotoapparat mit Blitz	camera with flash	video
+📹	Videokamera	video camera	filmen|videos|camcorder|tbt
+📼	Videokassette	videocassette	vhs|video|old|school|tape|vcr
+🔍	Lupe nach links	magnifying glass tilted left	suche|vergrößerungsglas|lab|left-pointing|science|search|tool
+🔎	Lupe nach rechts	magnifying glass tilted right	suche|vergrößerungsglas|contact|lab|right-pointing|science|search|tool
+🕯️	Kerze	candle	licht|light
+💡	Glühbirne	light bulb	hell|idee|lampe|licht|comic|electric|idea
+🔦	Taschenlampe	flashlight	lampe|licht|electric|light|tool|torch
+🏮	rote Papierlaterne	red paper lantern	izakaya|japanische laterne|japanisches lokal|bar|light|restaurant
+🪔	Öllampe	diya lamp	lampe|öl|light|oil
+📔	Notizbuch mit dekorativem Einband	notebook with decorative cover	book|decorated|education|school|writing
+📕	geschlossenes Buch	closed book	geschlossen|education
+📖	offenes Buch	open book	bibliothek|blättern|geöffnet|lernen|lesen|offen|seite|education|fantasy|knowledge|library|novels|reading
+📗	grünes Buch	green book	grün|lesen|education|fantasy|library|reading
+📘	blaues Buch	blue book	blau|education|fantasy|library|reading
+📙	orangefarbenes Buch	orange book	orangefarben|education|fantasy|library|reading
+📚	Bücherstapel	books	bücher|fantasie|lesen|roman|book|education|fantasy|knowledge|library|novels|reading|school|study
+📓	Notizbuch	notebook	notizen
+📒	Spiralblock	ledger	notizblock|notebook
+📃	teilweise eingerolltes Blatt	page with curl	dokument|papier|seite|document|paper
+📜	Schriftrolle	scroll	papier|paper
+📄	Vorderseite eines Blattes	page facing up	dokument|papier|seite|document|paper
+📰	Zeitung	newspaper	medien|nachrichten|presse|communication|news|paper
+🗞️	zusammengerollte Zeitung	rolled-up newspaper	zusammengerollt|news|paper|rolled
+📑	Pagemarker	bookmark tabs	notizen|mark|marker
+🔖	Lesezeichen	bookmark	etikett|lesen|mark
+🏷️	Etikett	label	marke|tag
+🪙	Münze	coin	bezahlen|dollar|euro|geld|gold|goldesel|metall|reich|schatz|silber|sparen|metal|money|rich|silver|treasure
+💰	Geldsack	money bag	geld|moneten|reich|sack|bank|bet|billion|cash|cost|dollar|gold|million|moneybag|paid|paying|pot|rich|win
+🪎	Schatztruhe	treasure chest	beute|edelstein|geld|gold|juwelen|preis|reichtum|silber|wertgegenstände|gem|jewels|loot|money|prize|silver|valuables|wealth
+💴	Yen-Banknote	yen banknote	geld|geldschein|bank|bill|currency|money|note
+💵	Dollar-Banknote	dollar banknote	geld|geldschein|währung|bank|bill|currency|money|note
+💶	Euro-Banknote	euro banknote	euroschein|geld|geldschein|100|bank|bill|currency|money|note|rich
+💷	Pfund-Banknote	pound banknote	geld|geldschein|pfund|bank|bill|billion|cash|currency|money|note|pounds
+💸	Geldschein mit Flügeln	money with wings	bank|euro|geld|knete|moneten|banknote|bill|billion|cash|dollar|fly|million|note|pay
+💳	Kreditkarte	credit card	bankkarte|ec-karte|geldkarte|guthaben|karte|bank|cash|charge|money|pay
+🧾	Beleg	receipt	abrechnung|aufstellung|blatt|buchhalter|buchhaltung|quittung|rechnung|rechnungswesen|schriftstück|accounting|bookkeeping|evidence|invoice|proof
+💹	steigende Kurve mit Yen-Zeichen	chart increasing with yen	diagramm|markt|steigender trend mit yen-zeichen|bank|currency|graph|growth|market|money|rise|trend|upward
+✉️	Briefumschlag	envelope	brief|e-mail|email|letter
+📧	E-Mail	e-mail	brief|e-mail-symbol|post|email|letter|mail
+📨	eingehender Briefumschlag	incoming envelope	e-mail|empfangen|umschlag|delivering|email|letter|mail|receive|sent
+📩	Umschlag mit Pfeil	envelope with arrow	e-mail|gesendet|communication|down|email|letter|mail|outgoing|send|sent
+📤	Postausgang	outbox tray	ablage|e-mail|box|email|letter|mail|sent
+📥	Posteingang	inbox tray	ablage|e-mail|box|email|letter|mail|receive|zero
+📦	Paket	package	päckchen|box|communication|delivery|parcel|shipping
+📫	geschlossener Briefkasten mit Post	closed mailbox with raised flag	e-mail|geschlossen|communication|mail|postbox
+📪	geschlossener Briefkasten ohne Post	closed mailbox with lowered flag	geschlossen|keine e-mail|keine post|mail|postbox
+📬	offener Briefkasten mit Post	open mailbox with raised flag	e-mail|offen|mail|postbox
+📭	offener Briefkasten ohne Post	open mailbox with lowered flag	keine e-mail|keine post|offen|mail|postbox
+📮	Briefkasten	postbox	brief|post|mail|mailbox
+🗳️	Urne mit Wahlzettel	ballot box with ballot	wahlen
+✏️	Bleistift	pencil	stift
+✒️	schwarzer Federhalter	black nib	füller|schwarz|stift|pen
+🖋️	Füllhalter	fountain pen	füller|füllfedehalter|füllfederhalter|schreiben|stift
+🖊️	Kugelschreiber	pen	stift|ballpoint
+🖌️	Pinsel	paintbrush	kunst|malen|painting
+🖍️	Wachsmalstift	crayon	buntstift|filzstift
+📝	Papier und Bleistift	memo	kurzmitteilung|nachricht|notiz|schreibblock|schreiben|communication|media|notes|pencil
+🪌	Radiergummi	eraser	ausradieren|bleistift|fehler|radieren|radierer|ratzefummel|wegradieren|correction|delete|drawing|erase|error|mistake|remove|rub|undo|writing
+💼	Aktentasche	briefcase	tasche|office
+📁	Ordner	file folder	akten|büro|dokument|geschlossen
+📂	geöffneter Ordner	open file folder	dokument|offen
+🗂️	Karteireiter	card index dividers	akten|büro|büroausstattung|büromaterial|karteibahnen|karteikarten
+📅	Kalender	calendar	datum|kalenderblatt|date
+📆	Abreißkalender	tear-off calendar	datum|kalender|termin
+🗒️	Notizblock	spiral notepad	block|notiz|papier|note|pad
+🗓️	Spiralkalender	spiral calendar	kalender|pad
+📇	Rotationskartei	card index	visitenkarten|old|rolodex|school
+📈	Aufwärtstrend	chart increasing	diagramm|kurve|steigend|data|graph|growth|right|trend|up|upward
+📉	Abwärtstrend	chart decreasing	diagramm|fallend|kurve|data|down|downward|graph|negative|trend
+📊	Balkendiagramm	bar chart	balken|diagramm|data|graph
+📋	Klemmbrett	clipboard	clpboard|zwischenablage|do|list|notes
+📌	Reißzwecke	pushpin	anpinnen|collage|pin
+📍	Stecknadel	round pushpin	anpinnen|reißzwecke|rund|runde reißzwecke|location|map|pin
+📎	Büroklammer	paperclip	
+🖇️	verhakte Büroklammern	linked paperclips	büroklammer|verhakt|link|paperclip
+📏	Lineal	straight ruler	angle|edge|math|straightedge
+📐	dreieckiges Lineal	triangular ruler	geodreieck|angle|math|rule|set|slide|triangle
+✂️	Schere	scissors	schneiden|schnipp|cut|cutting|paper|tool
+🗃️	Karteikasten	card file box	büroausstattung|büromaterial
+🗄️	Aktenschrank	file cabinet	ablage|archiv|schublade|filing|paper
+🗑️	Papierkorb	wastebasket	abfalleimer|can|garbage|trash|waste
+🔒	geschlossenes Schloss	locked	datenschutz|geschlossen|sicherheit|closed|lock|private
+🔓	offenes Schloss	unlocked	nicht gesichert|offen|cracked|lock|open|unlock
+🔏	Schloss mit Füller	locked with pen	datenschutz|privat|sicherheit|ink|lock|nib|privacy
+🔐	Schloss mit Schlüssel	locked with key	datenschutz|privat|sicherheit|bike|closed|lock|secure
+🔑	Schlüssel	key	passwort|schließen|keys|lock|major|password|unlock
+🗝️	alter Schlüssel	old key	alt|schloss|clue|lock
+🪍	Kescher	net with handle	einsammeln|fangen|herausholen|keschern|catch|collect|mesh|trap
+🔨	Hammer	hammer	werkzeug|home|improvement|repairs|tool
+🪓	Axt	axe	beil|hacken|holz|spalten|werkzeug|ax|chop|hatchet|split|wood
+⛏️	Pickel	pick	werkzeug|hammer|mining|tool
+⚒️	Hammer und Pickel	hammer and pick	arbeiter|werkzeug|tool
+🛠️	Hammer und Schraubenschlüssel	hammer and wrench	werkzeug|spanner|tool
+🗡️	Dolch	dagger	schwert|waffe|knife|weapon
+⚔️	gekreuzte Schwerter	crossed swords	gekreuzt|waffe|weapon
+💣	Bombe	bomb	comic|dynamit|explodieren|boom|dangerous|explosion|hot
+🪃	Bumerang	boomerang	aborigines|australien|schleuder|waffe|werfen|rebound|repercussion|weapon
+🏹	Pfeil und Bogen	bow and arrow	archer|archery|sagittarius|tool|weapon|zodiac
+🛡️	Schutzschild	shield	schild|weapon
+🪚	Handsäge	carpentry saw	holz|säge|sägen|tischler|trimmen|werkzeug|carpenter|cut|lumber|tool|trim
+🔧	Schraubenschlüssel	wrench	werkzeug|home|improvement|spanner|tool
+🪛	Schraubenzieher	screwdriver	schraube|schrauben|schraubendreher|werkzeug|flathead|handy|screw|tool
+🔩	Mutter und Schraube	nut and bolt	home|improvement|tool
+⚙️	Zahnrad	gear	werkzeug|cog|cogwheel|tool
+🗜️	Schraubzwinge	clamp	werkzeug|compress|tool|vice
+⚖️	Waage	balance scale	gerechtigkeit|gewicht|werkzeug|wiegen|justice|libra|scales|tool|weight|zodiac
+🦯	Blindenstock	white cane	barrierefreiheit|behinderung|blind|gehstock|accessibility|probing
+🔗	Linksymbol	link	kettenglieder|verknüpfen|verknüpfung|verknüpfungssymbol|zwei ringe|links
+⛓️‍💥	gebrochene Kette	broken chain	brechen|freiheit|gebrochen|handschellen|zerbrechen|break|breaking|cuffs|freedom
+⛓️	Ketten	chains	eisen|kette|chain
+🪝	Haken	hook	angelhaken|aufhaken|aufhängen|einhaken|hängen|metallhaken|catch|crook|curve|ensnare|point|selling
+🧰	Werkzeugkasten	toolbox	box|handkasten|kasten|kiste|mechaniker|rote kiste|werkzeug|werkzeugkiste|werkzeugkoffer|chest|mechanic|red|tool
+🧲	Magnet	magnet	anziehung|anziehungskraft|hufeisen|magnetisch|pole|positiv negativ|u-form|attraction|horseshoe|magnetic|negative|positive|shape|u
+🪜	Leiter	ladder	hochsteigen|holzleiter|klettern|sprosse|stufe|climb|rung|step
+🪏	Schaufel	shovel	graben|loch|schippe|spaten|bury|dig|garden|hole|plant|scoop|snow|spade
+⚗️	Destillierapparat	alembic	werkzeug|chemistry|tool
+🧪	Reagenzglas	test tube	chemie|chemikalie|chemiker|experiment|labor|substanz|versuche|wissenschaft|chemist|chemistry|lab|science
+🧫	Petrischale	petri dish	bakterien|bakterienkultur|biologe|biologie|biologin|kultur|labor|pipette|probe|bacteria|biologist|biology|culture|lab
+🧬	DNA	dna	biologe|biologie|biologin|dns|evolution|gen|genetik|genmanipulation|leben|biologist|gene|genetics|life
+🔬	Mikroskop	microscope	labor|untersuchen|wissenschaft|experiment|lab|science|tool
+🔭	Teleskop	telescope	himmel|contact|extraterrestrial|science|tool
+📡	Satellitenschüssel	satellite antenna	antenne|sat-schüssel|satschüssel|schüssel|aliens|contact|dish|science
+💉	Spritze	syringe	arzt|impfen|impfung|injektion|kanüle|nadel|doctor|flu|medicine|needle|shot|sick|tool|vaccination
+🩸	Blutstropfen	drop of blood	blutspende|flüssigkeit|medizin|menstruation|bleed|donation|injury|medicine
+💊	Kapsel	pill	arznei|arzt|medizin|pille|tabletten|doctor|drugs|medicated|medicine|pills|sick|vitamin
+🩹	Heftpflaster	adhesive bandage	pflaster|verletzt|wunde
+🩼	Krücke	crutch	behinderung|beinverletzung|fußverletzung|gehhilfe|gehstütze|hilfe|schmerzen|stock|verletzt|verletzung|aid|cane|disability|help|hurt|injured|mobility|stick
+🩺	Stethoskop	stethoscope	abhören|arzt|doktor|herz|herzschlag|medizin|untersuchung|doctor|heart|medicine
+🩻	Röntgenbild	x-ray	durchleuchten|knochen|medizin|radiologie|rippen|röntgen|röntgenstrahlen|skelett|bones|doctor|medical|skeleton|skull|xray
+🚪	Tür	door	eingang|geschlossen|back|closet|front
+🛗	Fahrstuhl	elevator	aufzug|haus|lift|symbol|transport|accessibility|hoist
+🪞	Spiegel	mirror	holzspiegel|reflexion|spiegelbild|wandspiegel|makeup|reflection|reflector|speculum
+🪟	Fenster	window	aussicht|durchsichtig|fensterrahmen|frische luft|glas|haus|lüften|öffnung|rahmen|air|frame|fresh|opening|transparent|view
+🛏️	Bett	bed	hotel|schlafen|übernachtung|sleep
+🛋️	Sofa und Lampe	couch and lamp	hotel
+🪑	Stuhl	chair	holzstuhl|möbel|sitzen|seat|sit
+🚽	Toilette	toilet	klo|wc|bathroom
+🪠	Saugglocke	plunger	abfluss|gummiglocke|klempner|klo|pömpel|pümpel|sanitär|saugglocken|toilette|verstopft|wc|werkzeug|cup|force|plumber|poop|suction|toilet
+🚿	Dusche	shower	duschkopf|water
+🛁	Badewanne	bathtub	bad|badezimmer|dusche|bath
+🪤	Mausefalle	mouse trap	anlocken|falle|käse|maus|mäusefalle|bait|cheese|lure|mousetrap|snare
+🪒	Rasierer	razor	klinge|rasieren|rasiermesser|scharf|sharp|shave
+🧴	Creme	lotion bottle	feuchtigkeitscreme|feuchtigkeitsmilch|haarwaschmittel|körpercreme|nachtcreme|shampoo|sonnencreme|moisturizer|sunscreen
+🧷	Sicherheitsnadel	safety pin	punk|windel|diaper|rock
+🧹	Besen	broom	fegen|hexe|hexenbesen|kehren|reinigen|sauber machen|säubern|cleaning|sweeping|witch
+🧺	Korb	basket	bauernhof|landwirtschaft|picknick|tragekorb|wäsche|wäschekorb|farming|laundry|picnic
+🧻	Küchenrolle	roll of paper	hygiene|klopapier|papierrolle|papiertücher|toilette|toilettenpapier|wc|wc-papier|toilet|towels
+🪣	Eimer	bucket	behälter|bottich|kübel|wassereimer|cask|pail|vat
+🧼	Seife	soap	baden|putzen|reinigen|riegel|sauber|sauber machen|säubern|schaum|schäumen|seifenschale|seifenstück|bar|bathing|clean|cleaning|lather|soapdish
+🫧	Blasen	bubbles	perlen|reinigen|schaum|schweben|seife|seifenblasen|unter wasser|wasserblasen|bubble|burp|clean|floating|pearl|soap|underwater
+🪥	Zahnbürste	toothbrush	badezimmer|bürste|körperpflege|mundhygiene|putzen|sauber|zähne|zahnhygiene|bathroom|brush|clean|dental|hygiene|teeth|toiletry
+🧽	Schwamm	sponge	absorbieren|aufsaugen|löchrig|porös|putzen|putzmittel|reinigen|sauber machen|schaum|schäumen|absorbing|cleaning|porous|soak
+🧯	Feuerlöscher	fire extinguisher	feuer|löschen|extinguish|quench
+🛒	Einkaufswagen	shopping cart	einkaufen|trolley
+🚬	Zigarette	cigarette	kippe|rauchen|rauchersymbol|smoking
+⚰️	Sarg	coffin	beerdigung|tod|tot|vampir|dead|death|vampire
+🪦	Grabstein	headstone	friedhof|grab|rip|tot|cemetery|dead|grave|graveyard|memorial|tomb|tombstone
+⚱️	Urne	funeral urn	beerdigung|tod|tot|ashes|death
+🧿	Nazar-Amulett	nazar amulet	amulett|blau|böser blick|glasperle|glücksbringer|kügelchen|perle|talisman|bead|blue|charm|evil-eye
+🪬	Hamsa	hamsa	amulett|auge in offener hand|fatima|glückssymbol|hand|jüdisch|maria|muslimisch|schutz|amulet|fortune|guide|mary|miriam|palm|protect|protection
+🗿	Statue	moai	gesicht|maske|osterinsel|face|moyai|stoneface|travel
+🪧	Protestschild	placard	ankündigung|bekanntmachung|demonstration|hinweis|mahnwache|plakat|protest|schild|card|notice|picket|plaque|sign
+🪪	Ausweis	identification card	dokument|führerschein|karte|pass|personalausweis|plakette|reisepass|credentials|document|id|license|security
+# Symbole	Symbols			
+🏧	Symbol „Geldautomat“	ATM sign	geldautomat|automated|bank|cash|money|teller
+🚮	Symbol „Papierkorb“	litter in bin sign	abfall|müll|mülleimer|sauberkeit|wegschmeißen|wegwerfen|litterbin
+🚰	Trinkwasser	potable water	wasser|wasserhahn|drinking
+♿	Symbol „Rollstuhl“	wheelchair symbol	barrierefrei|behindertengerecht|rollstuhl|access|handicap
+🚹	Herren	men’s room	herrentoilette|wc|bathroom|lavatory|man|restroom|toilet
+🚺	Damen	women’s room	damentoilette|wc|bathroom|lavatory|restroom|toilet|woman
+🚻	Toiletten	restroom	toilette|wc|bathroom|lavatory|toilet
+🚼	Symbol „Baby“	baby symbol	wickelraum|changing
+🚾	WC	water closet	toilette|bathroom|lavatory|restroom|toilet
+🛂	Passkontrolle	passport control	pass
+🛃	Zollkontrolle	customs	zoll|packing
+🛄	Gepäckausgabe	baggage claim	gepäck|arrived|bags|case|checked|journey|packing|plane|ready|travel|trip
+🛅	Gepäckaufbewahrung	left luggage	gepäck|schließfach|baggage|case|locker
+⚠️	Warnung	warning	achtung|dreieck|vorsicht|warnschild|caution
+🚸	Kinder überqueren die Straße	children crossing	kinder-queren-die-straße-schild|straßenschild|vorsicht|child|pedestrian|traffic
+⛔	Zutritt verboten	no entry	einbahnstrasse|kein zutritt|keine durchfahrt|zutritt-verboten-schild|do|fail|forbidden|not|pass|prohibited|traffic
+🚫	Verboten	prohibited	kein zutritt|kein-zutritt-zeichen|verbotszeichen|entry|forbidden|no|not|smoke
+🚳	Fahrräder verboten	no bicycles	fahhrad|fahrrad-verboten-schild|radfahren verboten|bicycle|bike|forbidden|not|prohibited
+🚭	Rauchverbot	no smoking	rauchen verboten|zigarette|forbidden|not|prohibited|smoke
+🚯	Abfall verboten	no littering	müll|müll-verboten-zeichen|forbidden|litter|not|prohibited
+🚱	Kein Trinkwasser	non-potable water	verboten|verschmutzt|wasser|dry|non-drinking|prohibited
+🚷	Fußgänger verboten	no pedestrians	fußgänger-verboten-schild|forbidden|not|pedestrian|prohibited
+📵	Mobiltelefone verboten	no mobile phones	handy|mobiltelefon|verbot|cell|forbidden|not|phone|prohibited|telephone
+🔞	Minderjährige verboten	no one under eighteen	erwachsene|mindestalter|nicht jugendfrei|zeichen mit durchgestrichener 18|18|age|forbidden|not|prohibited|restriction|underage
+☢️	Radioaktiv	radioactive	sign
+☣️	Biogefährdung	biohazard	zeichen|sign
+⬆️	Pfeil nach oben	up arrow	aufwärts|aufwärtspfeil|norden|cardinal|direction|north
+↗️	Pfeil nach rechts oben	up-right arrow	nordosten|direction|intercardinal|northeast
+➡️	Pfeil nach rechts	right arrow	osten|rechtspfeil|cardinal|direction|east
+↘️	Pfeil nach rechts unten	down-right arrow	südosten|direction|intercardinal|southeast
+⬇️	Pfeil nach unten	down arrow	abwärts|abwärtspfeil|süden|cardinal|direction|south
+↙️	Pfeil nach links unten	down-left arrow	direction|intercardinal|southwest
+⬅️	Pfeil nach links	left arrow	linkspfeil|westen|cardinal|direction|west
+↖️	Pfeil nach links oben	up-left arrow	nordwesten|direction|intercardinal|northwest
+↕️	Pfeil nach oben und unten	up-down arrow	entgegengesetzt
+↔️	Pfeil nach links und rechts	left-right arrow	entgegengesetzt
+↩️	geschwungener Pfeil nach links	right arrow curving left	geschwungen
+↪️	geschwungener Pfeil nach rechts	left arrow curving right	geschwungen|umdrehen
+⤴️	geschwungener Pfeil nach oben	right arrow curving up	geschwungen
+⤵️	geschwungener Pfeil nach unten	right arrow curving down	geschwungen
+🔃	kreisförmige Pfeile im Uhrzeigersinn	clockwise vertical arrows	arrow|refresh|reload
+🔄	Pfeile gegen den Uhrzeigersinn	counterclockwise arrows button	kreisförmige pfeile gegen den uhrzeigersinn|again|anticlockwise|arrow|deja|refresh|rewindershins|vu
+🔙	BACK-Pfeil	BACK arrow	links|pfeil|zurück
+🔚	END-Pfeil	END arrow	ende-zeichen|links|pfeil
+🔛	ON!-Pfeil	ON! arrow	anschalten|ein-zeichen|einschaltem|pfeil|rechts und links|mark
+🔜	SOON-Pfeil	SOON arrow	bald-zeichen|pfeil|rechts|brb|omw
+🔝	TOP-Pfeil	TOP arrow	pfeil nach oben|top-zeichen|homie|up
+🛐	religiöse Stätte	place of worship	kultstätte|religion|pray
+⚛️	Atomzeichen	atom symbol	atheist
+🕉️	om	om	hinduismus|religion|hindu
+✡️	Davidstern	star of David	jüdisch|religion|jew|jewish|judaism
+☸️	Dharma-Rad	wheel of dharma	buddhismus|buddhist|religion
+☯️	Yin und Yang	yin yang	daoismus|religion|difficult|lives|tao|taoist|total|yinyang
+✝️	lateinisches Kreuz	latin cross	christentum|lateinisch|religion|römisch|christ|christian
+☦️	orthodoxes Kreuz	orthodox cross	christentum|religion|christian
+☪️	Hilal und Stern	star and crescent	islam|muslim|religion|ramadan
+☮️	Friedenszeichen	peace symbol	friedensbewegung|friedenssymbol|healing|peaceful
+🕎	Menora	menorah	leuchter|religion|candelabrum|candlestick|hanukkah|jewish|judaism
+🔯	Hexagramm mit Punkt	dotted six-pointed star	wahrsager|fortune|jewish|judaism
+🪯	Khanda	khanda	deg tegh fateh|glaube|khalsa|khanda-emblem|religion|schwert|sikh|sikhismus|deg|fateh|sikhism|tegh
+♈	Widder (Sternzeichen)	Aries	sternzeichen|horoscope|ram|zodiac
+♉	Stier (Sternzeichen)	Taurus	horoskop|sternzeichen|bull|horoscope|ox|zodiac
+♊	Zwillinge (Sternzeichen)	Gemini	horoskop|sternzeichen|zwilling|horoscope|twins|zodiac
+♋	Krebs (Sternzeichen)	Cancer	sternzeichen|crab|horoscope|zodiac
+♌	Löwe (Sternzeichen)	Leo	horoskop|sternzeichen|horoscope|lion|zodiac
+♍	Jungfrau (Sternzeichen)	Virgo	horoskop|sternzeichen|horoscope|zodiac
+♎	Waage (Sternzeichen)	Libra	horoskop|sternzeichen|balance|horoscope|justice|scales|zodiac
+♏	Skorpion (Sternzeichen)	Scorpio	horoskop|sternzeichen|horoscope|scorpion|scorpius|zodiac
+♐	Schütze (Sternzeichen)	Sagittarius	sternzeichen|archer|horoscope|zodiac
+♑	Steinbock (Sternzeichen)	Capricorn	sternzeichen|goat|horoscope|zodiac
+♒	Wassermann (Sternzeichen)	Aquarius	sternzeichen|bearer|horoscope|water|zodiac
+♓	Fische (Sternzeichen)	Pisces	horoskop|sternzeichen|fish|horoscope|zodiac
+⛎	Schlangenträger	Ophiuchus	schlagenträger|sternbild|bearer|serpent|snake|zodiac
+🔀	Zufallsmodus	shuffle tracks button	gekreuzt|pfeile|richtung|verschlungene pfeile nach rechts|arrow|crossed
+🔁	Wiederholen	repeat button	im uhrzeigersinn|keycap|pfeile|tastenkappe|arrow|clockwise
+🔂	Titel wiederholen	repeat single button	dasselbe wiederholen|einmal|im uhrzeigersinn|noch einmal|pfeile|arrow|clockwise|once
+▶️	Wiedergabe	play button	abspielen|dreieck|pfeil|rechts|arrow|right|triangle
+⏩	Doppelpfeile nach rechts	fast-forward button	doppelpfeil|überspringen|vorwärts|weiter|arrow|double|fast|forward
+⏭️	Nächster Titel	next track button	doppelpfeil|dreieck|vorwärts|weiter|arrow|scene|triangle
+⏯️	Wiedergabe oder Pause	play or pause button	dreieck|pfeil|rechts|arrow|right|triangle
+◀️	Pfeil zurück	reverse button	dreieck|links|arrow|left|triangle
+⏪	Zurückspulen	fast reverse button	doppelpfeil|doppelpfeile nach links|dreieck|pfeil|vorheriger titel|zurück|arrow|double|rewind
+⏮️	Vorheriger Titel	last track button	doppelpfeil|dreieck|pfeil|zurück|arrow|previous|scene|triangle
+🔼	Aufwärts-Schaltfläche	upwards button	aufwärts|nach oben|pfeil|schaltfläche|arrow|red|up
+⏫	Doppelpfeile nach oben	fast up button	aufwärts|doppelpfeil|doppelt|pfeil|arrow|double
+🔽	Abwärts-Schaltfläche	downwards button	abwärts|nach unten|pfeil|schaltfläche|arrow|down|red
+⏬	Doppelpfeile nach unten	fast down button	doppelpfeil|doppelt abwärts|pfeil|arrow|double
+⏸️	Pause	pause button	keycap|streifen|tastenkappe|vertikal|bar|double|vertical
+⏹️	Stopp	stop button	aufnahme stoppen|keycap|quadrat|tastenkappe|square
+⏺️	Aufnehmen	record button	aufnahme|keycap|kreis|tastenkappe|circle
+⏏️	Auswerfen	eject button	auswurf|auswurftaste|medien
+🎦	Kinosymbol	cinema	film|filmkamera|filmkamera in blauem quadrat|kino|unterhaltung|camera|movie
+🔅	Taste Dimmen	dim button	gedimmt|helligkeit|schwache helligkeit|brightness|low
+🔆	Heller-Taste	bright button	heller|helligkeit|starke helligkeit|brightness|light
+📶	balkenförmige Signalstärkenanzeige	antenna bars	empfang|mobilfunksignal|mobiltelefon|signalstärke|bar|cell|communication|mobile|phone|signal|telephone
+🛜	WLAN	wireless	computer|drahtlos|hotspot|internet|kabellos|netzwerk|router|verbindung|wi-fi|broadband|connectivity|network|smartphone|wifi
+📳	Vibrationsmodus	vibration mode	handy|kommunikation|mobiltelefon|symbol für vibrationsalarm|vibrieren|cell|communication|mobile|phone|telephone
+📴	Mobiltelefon aus	mobile phone off	ausschalten|handy aus|cell|telephone
+♀️	Frauensymbol	female sign	frau|weiblich|zeichen|woman
+♂️	Männersymbol	male sign	mann|symbol|zeichen|man
+⚧️	Transgender-Symbol	transgender symbol	symbol für transgender
+✖️	mal	multiply	×|abbrechen|multiplikation|multiplikationszeichen|multiplizieren|x|cancel|multiplication|sign
+➕	plus	plus	+|addieren|mathe|pluszeichen
+➖	minus	minus	-|−|mathe|minuszeichen|heavy|math|sign
+➗	geteilt durch	divide	÷|division|divisionszeichen|geteiltzeichen|mathe|heavy|math|sign
+🟰	Gleichheitszeichen extrafett	heavy equals sign	gleich|gleichheit|ist gleich|mathematik|vergleichszeichen|answer|equal|equality|math
+♾️	Unendlichkeit	infinity	ewig|grenzenlos|unendlich|forever|unbounded|universal
+‼️	doppeltes Ausrufezeichen	double exclamation mark	doppelt|muss|rot|satzzeichen|!|!!|bangbang|punctuation
+⁉️	Ausrufe- und Fragezeichen	exclamation question mark	ausrufezeichen|rot|satzzeichen|!|!?|?|interrobang|punctuation
+❓	rotes Fragezeichen	red question mark	frage|rot|satzzeichen|warum|wieso|?|punctuation
+❔	weißes Fragezeichen	white question mark	frage|satzzeichen|warum|weiß|?|outlined|punctuation
+❕	weißes Ausrufezeichen	white exclamation mark	muss|satzzeichen|weiß|!|bang|outlined|punctuation
+❗	rotes Ausrufezeichen	red exclamation mark	!|rot|satzzeichen|bang|punctuation
+〰️	Wellenlinie	wavy dash	gewellt|linie|punctuation
+💱	Geldwechsel	currency exchange	geld|währung|wechsel|bank|money
+💲	Dollarzeichen extrafett	heavy dollar sign	bezahlen|dollar-zeichen|geld|knete|moneten|teuer|usd|währung|billion|cash|charge|currency|million|money|pay
+⚕️	Äskulapstab	medical symbol	apotheke|arznei|asklepiosstab|medizin|aesculapius|medicine|staff
+♻️	Recycling-Symbol	recycling symbol	grüne punkt|grüner punkt|recycle
+⚜️	Lilie	fleur-de-lis	knights
+🔱	Dreizack	trident emblem	anker|poseidon|triton|anchor|ship|tool
+📛	Namensschild	name badge	schild
+🔰	japanisches Anfänger-Zeichen	Japanese symbol for beginner	anfänger|chevron|green|leaf|tool|yellow
+⭕	hohler roter Kreis	hollow red circle	großer kreis|o|rot|heavy|large
+✅	weißes Häkchen	check mark button	abgehakt|erledigt|✓|checked|checkmark|complete|completed|done|fixed|tick
+☑️	abgehaktes Kästchen	check box with check	✓|abstimmungsfeld|abstimmungsfeld mit häkchen|ankreuz|feld|häkchen|kästchen mit häkchen|wahlurne|ballot|checked|done|off|tick
+✔️	kräftiges Häkchen	check mark	abhaken|erledigt|fertig|haken|✓|checked|checkmark|done|heavy|tick
+❌	Kreuzzeichen	cross mark	abbrechen|durchgestrichen|mal|multiplikation|multiplizieren|rotes kreuz|x|×|cancel|multiplication|multiply
+❎	angekreuztes Kästchen	cross mark button	angekreuztes feld|feld|kreuz|kreuzsymbol im quadrat|quadrat|x|×|multiplication|multiply|square
+➰	Schleife	curly loop	curl
+➿	Doppelschleife	double curly loop	blau|rechteck|schleife|curl
+〽️	Teilalternationszeichen	part alternation mark	japanisch|zeichensetzung
+✳️	achtzackiger Stern	eight-spoked asterisk	*|achtzackig|grün|quadrat
+✴️	achtstrahliger Stern	eight-pointed star	*
+❇️	Funkeln	sparkle	*|grün|quadrat
+©️	Copyright	copyright	c
+®️	Registered-Trademark	registered	markenzeichen|r
+™️	Markenzeichen	trade mark	tm|trademark
+🫟	Spritzer	splatter	farbe|fleck|holi|klecks|tinte|drip|ink|liquid|mess|paint|spill|stain
+#️⃣	Taste: #	keycap: #	
+*️⃣	Taste: *	keycap: *	
+0️⃣	Taste: 0	keycap: 0	null|zero
+1️⃣	Taste: 1	keycap: 1	eins|one
+2️⃣	Taste: 2	keycap: 2	zwei|two
+3️⃣	Taste: 3	keycap: 3	drei|three
+4️⃣	Taste: 4	keycap: 4	vier|four
+5️⃣	Taste: 5	keycap: 5	fünf|five
+6️⃣	Taste: 6	keycap: 6	sechs|six
+7️⃣	Taste: 7	keycap: 7	sieben|seven
+8️⃣	Taste: 8	keycap: 8	acht|eight
+9️⃣	Taste: 9	keycap: 9	neun|nine
+🔟	Taste: 10	keycap: 10	
+🔠	Eingabesymbol lateinische Großbuchstaben	input latin uppercase	abcd|buchstaben|eingabe|großschreiben|lateinisch|letters
+🔡	Eingabesymbol lateinische Kleinbuchstaben	input latin lowercase	abcd|letters
+🔢	Eingabesymbol Zahlen	input numbers	1234|eingabe|symbol|ziffern
+🔣	Eingabesymbol Sonderzeichen	input symbols	&|%|♪|〒|eingabe|keycap|symbol|tastenkappe
+🔤	Eingabesymbol lateinische Buchstaben	input latin letters	abc|alphabet|eingabe|lateinisch|symbol
+🅰️	Großbuchstabe A in rotem Quadrat	A button (blood type)	blut|blutgruppe|negativ|positiv|blood|type
+🆎	Großbuchstaben AB in rotem Quadrat	AB button (blood type)	blut|blutgruppe|negativ|positiv|blood|type
+🅱️	Großbuchstabe B in rotem Quadrat	B button (blood type)	blut|blutgruppe|negativ|positiv|blood|type
+🆑	Großbuchstaben CL in rotem Quadrat	CL button	
+🆒	Wort „Cool“ in blauem Quadrat	COOL button	
+🆓	Wort „Free“ in blauem Quadrat	FREE button	
+ℹ️	Buchstabe „i“ in blauem Quadrat	information	i
+🆔	Großbuchstaben ID in lila Quadrat	ID button	identity
+Ⓜ️	Buchstabe „M“ in Kreis	circled M	eingekreist|großbuchstabe|circle
+🆕	Wort „New“ in blauem Quadrat	NEW button	neu
+🆖	Großbuchstaben NG in blauem Quadrat	NG button	
+🅾️	Großbuchstabe O in rotem Quadrat	O button (blood type)	0|blut|blutgruppe|negativ|positiv|blood|type
+🆗	Großbuchstaben OK in blauem Quadrat	OK button	keycap|okay|taste|tastenkappe
+🅿️	Großbuchstabe P in blauem Quadrat	P button	parken|parkplatz|taste|parking
+🆘	SOS-Zeichen	SOS button	hilfe|help
+🆙	Schriftzug „UP!“ im blauen Quadrat	UP! button	keycap|taste|tastenkappe|up|mark
+🆚	Schriftzug VS in orangem Quadrat	VS button	gegen|taste|versus
+🈁	Schriftzeichen „koko“	Japanese “here” button	japanisches schriftzeichen|here|katakana
+🈂️	Schriftzeichen „sa“	Japanese “service charge” button	japanisches schriftzeichen|charge|katakana|service
+🈷️	Schriftzeichen für „Monatsbetrag“	Japanese “monthly amount” button	japanisch|monatlich|monatsbetrag|mond|taste|amount|ideograph|monthly
+🈶	Schriftzeichen für „nicht gratis“	Japanese “not free of charge” button	berechnen|existieren|japanisch|nicht gratis|taste|charge|ideograph|not
+🈯	Schriftzeichen für „reserviert“	Japanese “reserved” button	finger|japanisches schriftzeichen|reserviert|schriftzeichen für „finger“|ideograph|reserved
+🉐	Schriftzeichen für „Schnäppchen“	Japanese “bargain” button	japanisches schriftzeichen|schnäppchen|schriftzeichen für „vorteil“|vorteil|bargain|ideograph
+🈹	Schriftzeichen für „Rabatt“	Japanese “discount” button	japanisches schriftzeichen|rabatt|schriftzeichen für „teilen“|teilen|discount|ideograph
+🈚	Schriftzeichen für „gratis“	Japanese “free of charge” button	gratis|japanisches schriftzeichen|schriftzeichen für „verhandlung“|verhandlung|charge|free|ideograph
+🈲	Schriftzeichen für „verbieten“	Japanese “prohibited” button	japanisches schriftzeichen|kanji|verbieten|ideograph|prohibited
+🉑	Schriftzeichen für „akzeptieren“	Japanese “acceptable” button	akzeptieren|japanisch|acceptable|ideograph
+🈸	Schriftzeichen für „anwenden“	Japanese “application” button	anwenden|chinesisches schriftzeichen|japanisches schriftzeichen|application|ideograph
+🈴	Schriftzeichen für „Note zum Bestehen“	Japanese “passing grade” button	bestanden|bestehen|chinesisches schriftzeichen|japanisches schriftzeichen|schriftzeichen für „zusammen“|zusammen|grade|ideograph|passing
+🈳	Schriftzeichen für „Zimmer frei“	Japanese “vacancy” button	chinesisches schriftzeichen|japanisches schriftzeichen|leer|schriftzeichen für „leer“|zimmer frei|ideograph|vacancy
+㊗️	Schriftzeichen für „Gratulation“	Japanese “congratulations” button	chinesisches schriftzeichen|gratulation|japanisches schriftzeichen|congratulations|ideograph
+㊙️	Schriftzeichen für „Geheimnis“	Japanese “secret” button	chinesisches schriftzeichen|geheimnis|japanisches schriftzeichen|ideograph|secret
+🈺	Schriftzeichen für „Geöffnet“	Japanese “open for business” button	betrieb|chinesisches schriftzeichen|geöffnet|japanisches schriftzeichen|schriftzeichen für „betrieb“|business|ideograph|open
+🈵	Schriftzeichen für „Kein Zimmer frei“	Japanese “no vacancy” button	belegt|besetzt|chinesisches schriftzeichen|fülle|japanisches schriftzeichen|kanji|kein zimmer frei|schriftzeichen für „fülle“|ideograph|no|vacancy
+🔴	roter Punkt	red circle	ball|rot|geometric
+🟠	oranger Punkt	orange circle	form|kreis|orange scheibe|oranger kreis
+🟡	gelber Punkt	yellow circle	form|gelb|gelbe scheibe|gelber kreis|kreis|scheibe
+🟢	grüner Punkt	green circle	form|grün|grüne scheibe|grüner kreis|kreis
+🔵	blauer Punkt	blue circle	ball|blau|großer blauer kreis|kreis|geometric
+🟣	lila Punkt	purple circle	form|kreis|scheibe|violett
+🟤	brauner Punkt	brown circle	braun|braune scheibe|brauner kreis|form|kreis
+⚫	schwarzer Punkt	black circle	ball|großer schwarzer kreis|kreis|rund|schwarz|geometric
+⚪	weißer Punkt	white circle	ball|großer weißer kreis|kreis|weiß|geometric
+🟥	rotes Quadrat	red square	form|rot|rotes viereck|viereck|card|penalty
+🟧	oranges Quadrat	orange square	form|oranges viereck|viereck
+🟨	gelbes Quadrat	yellow square	form|gelb|gelbes viereck|viereck|card|penalty
+🟩	grünes Quadrat	green square	form|grün|grünes viereck|viereck
+🟦	blaues Quadrat	blue square	blau|blaues viereck|form|viereck
+🟪	lila Quadrat	purple square	form|viereck|violett
+🟫	braunes Quadrat	brown square	braun|braunes viereck|form|viereck
+⬛	großes schwarzes Quadrat	black large square	schwarz|geometric
+⬜	großes weißes Quadrat	white large square	weiß|geometric
+◼️	mittelgroßes schwarzes Quadrat	black medium square	schwarz|geometric
+◻️	mittelgroßes weißes Quadrat	white medium square	weiß|geometric
+◾	mittelkleines schwarzes Quadrat	black medium-small square	schwarz|geometric
+◽	mittelkleines weißes Quadrat	white medium-small square	geometrisch|weiß|geometric
+▪️	kleines schwarzes Quadrat	black small square	punkt|schwarz|geometric
+▫️	kleines weißes Quadrat	white small square	weiß|geometric
+🔶	große orangefarbene Raute	large orange diamond	orangefarben|geometric
+🔷	große blaue Raute	large blue diamond	blau|geometric
+🔸	kleine orangefarbene Raute	small orange diamond	orangefarben|geometric
+🔹	kleine blaue Raute	small blue diamond	blau|geometric
+🔺	rotes Dreieck mit der Spitze nach oben	red triangle pointed up	aufwärts|rot|geometric
+🔻	rotes Dreieck mit der Spitze nach unten	red triangle pointed down	abwärts|rot|geometric
+💠	Rautenform mit Punkt	diamond with a dot	diamant|comic|geometric
+🔘	Optionsfeld	radio button	schaltfläche|geometric
+🔳	weiße quadratische Schaltfläche	white square button	quadrat|quadratisch|weiß|geometric|outlined
+🔲	schwarze quadratische Schaltfläche	black square button	quadratisch|schwarz|geometric
+🏁	Zielflagge	chequered flag	flagge|formel 1|karierte flagge|nascar|rennen|sport|checkered|finish|flags|game|race|racing|win
+🚩	Wimpel	triangular flag	dreiecksflagge|flagge|rot|standortflagge|construction|golf|post
+🎌	überkreuzte Flaggen	crossed flags	japan|japanische flaggen|celebration|cross|japanese
+🏴	schwarze Flagge	black flag	fahne|schwarze fahne|wehen|wehende schwarze fahne|waving
+🏳️	weiße Flagge	white flag	fahne|wehen|wehende weiße fahne|weiße fahne|waving
+🏳️‍🌈	Regenbogenflagge	rainbow flag	bisexuell|bunt|fahne|flagge|lesbisch|lgbt|lgbtq|pride|queer|regenbogen|schwul|trans|bisexual|gay|genderqueer|glbt|glbtq|lesbian|lgbtqia|transgender
+🏳️‍⚧️	Transgender-Flagge	transgender flag	flagge|blue|light|pink|white
+🏴‍☠️	Piratenflagge	pirate flag	jolly roger|pirat|piratenfahne|schatz|jolly|plunder|roger|treasure

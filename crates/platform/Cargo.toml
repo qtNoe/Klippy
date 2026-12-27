@@ -1,0 +1,20 @@
+[package]
+name = "klippy-platform"
+description = "Keyboard hook, clipboard, pasting, tray and theme"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[dependencies]
+klippy-core.workspace = true
+windows = { workspace = true, features = ["Win32_System_Power", "Win32_System_RemoteDesktop", "Win32_System_WindowsProgramming"] }
+windows-core.workspace = true
+
+[dev-dependencies]
+windows = { workspace = true, features = ["Win32_System_Environment"] }
+
+# Has its own `main`: it must be away from the user's clipboard before anything else happens.
+[[test]]
+name = "isolated"
+harness = false

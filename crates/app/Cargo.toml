@@ -1,0 +1,18 @@
+[package]
+name = "klippy"
+description = "A fast, good-looking clipboard history for Windows"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[dependencies]
+klippy-core.workspace = true
+klippy-platform.workspace = true
+smooth-motion.workspace = true
+smooth-shapes.workspace = true
+smooth-compose.workspace = true
+windows = { workspace = true, features = ["Win32_System_WindowsProgramming"] }
+windows-core.workspace = true
+windows-numerics.workspace = true
+windows-collections.workspace = true

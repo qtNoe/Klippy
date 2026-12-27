@@ -1,0 +1,498 @@
+% Symbols by group. One per line: the symbol, its German name, its English name, more words to find it by, and
+% what to show for it if it cannot be seen. A heading: German, English, the same for the tab, words for all below it.
+# Satzzeichen	Punctuation	„“	„“	zeichen|typografie|typography
+–	Halbgeviertstrich	En dash	gedankenstrich|bis|bindestrich|strich|minus|dash|hyphen
+—	Geviertstrich	Em dash	gedankenstrich|langer strich|strich|dash|long dash
+„	Anführungszeichen unten	Low double quote	gänsefüßchen|deutsch|german|quotation mark
+“	Anführungszeichen oben	Left double quote	gänsefüßchen|deutsch|german|quotation mark
+”	Anführungszeichen rechts	Right double quote	gänsefüßchen|englisch|english|quotation mark
+‚	Einfaches Anführungszeichen unten	Low single quote	deutsch|german|quotation mark
+‘	Einfaches Anführungszeichen oben	Left single quote	deutsch|german|quotation mark
+’	Apostroph	Apostrophe	auslassungszeichen|right single quote|quotation mark
+»	Guillemet nach rechts	Right guillemet	anführungszeichen|chevron|französisch|french|quotation mark
+«	Guillemet nach links	Left guillemet	anführungszeichen|chevron|französisch|french|quotation mark
+›	Einfaches Guillemet nach rechts	Right single guillemet	anführungszeichen|brotkrumen|breadcrumb|quotation mark
+‹	Einfaches Guillemet nach links	Left single guillemet	anführungszeichen|quotation mark
+…	Auslassungspunkte	Ellipsis	drei punkte|dots|three dots
+•	Aufzählungspunkt	Bullet	punkt|liste|list|dot
+·	Mittelpunkt	Middle dot	punkt|mal|dot|interpunct
+‣	Dreieckiger Aufzählungspunkt	Triangular bullet	liste|list
+§	Paragraf	Section sign	paragraph|gesetz|law
+¶	Absatzzeichen	Pilcrow	paragraph|absatz
+†	Kreuz	Dagger	gestorben|fußnote|footnote|died
+‡	Doppelkreuz	Double dagger	fußnote|footnote
+※	Referenzzeichen	Reference mark	hinweis|achtung|note
+⁂	Asterismus	Asterism	sterne|stars
+¿	Umgekehrtes Fragezeichen	Inverted question mark	spanisch|spanish
+¡	Umgekehrtes Ausrufezeichen	Inverted exclamation mark	spanisch|spanish
+‽	Interrobang	Interrobang	fragezeichen|ausrufezeichen|question|exclamation
+⁇	Zwei Fragezeichen	Double question mark	
+⁉	Ausrufe- und Fragezeichen	Exclamation question mark	
+¦	Unterbrochener Strich	Broken bar	senkrecht|vertical
+‖	Doppelter senkrechter Strich	Double vertical line	parallel|norm
+′	Minutenzeichen	Prime	fuß|minute|strich|feet
+″	Sekundenzeichen	Double prime	zoll|sekunde|inch|second
+©	Copyright	Copyright	urheberrecht|rechte
+®	Eingetragene Marke	Registered trademark	warenzeichen
+™	Unregistrierte Marke	Trademark	warenzeichen|tm
+℠	Dienstleistungsmarke	Service mark	sm
+℗	Tonträgerrecht	Sound recording copyright	phonogramm|musik|music
+№	Nummernzeichen	Numero sign	nummer|number|nr|no
+ª	Weibliche Ordnungszahl	Feminine ordinal	hochgestellt|spanisch|spanish|superscript
+º	Männliche Ordnungszahl	Masculine ordinal	hochgestellt|spanisch|spanish|superscript
+⁊	Tironisches Et	Tironian et	und|and
+⸺	Doppelter Geviertstrich	Two-em dash	strich|dash
+〈	Spitze Klammer links	Left angle bracket	klammer|bracket
+〉	Spitze Klammer rechts	Right angle bracket	klammer|bracket
+ 	Geschütztes Leerzeichen	Non-breaking space	leerzeichen|umbruch|blank|nbsp	NBSP
+ 	Schmales geschütztes Leerzeichen	Narrow non-breaking space	leerzeichen|umbruch|blank|z. b.	NNBSP
+ 	Geviert	Em space	leerzeichen|breit|wide|blank	EM
+ 	Halbgeviert	En space	leerzeichen|blank	EN
+ 	Schmales Leerzeichen	Thin space	leerzeichen|blank	THIN
+­	Bedingter Trennstrich	Soft hyphen	silbentrennung|trennen|umbruch|hyphenation|shy	SHY
+‑	Geschützter Bindestrich	Non-breaking hyphen	umbruch|strich|dash	NB-
+​	Leerzeichen ohne Breite	Zero width space	unsichtbar|umbruch|invisible|zwsp	ZWSP
+⁠	Wortverbinder	Word joiner	unsichtbar|umbruch|invisible	WJ
+# Währungen	Currencies	€	€	währung|geld|currency|money
+€	Euro	Euro	eur
+$	Dollar	Dollar	usd|peso
+£	Pfund	Pound	gbp|sterling|england
+¥	Yen	Yen	jpy|cny|yuan|japan|china
+¢	Cent	Cent	
+₿	Bitcoin	Bitcoin	btc|krypto|crypto
+₹	Indische Rupie	Indian rupee	inr|indien|india
+₽	Rubel	Ruble	rub|russland|russia
+₩	Won	Won	krw|korea
+₺	Türkische Lira	Turkish lira	try|türkei|turkey
+₴	Hrywnja	Hryvnia	uah|ukraine
+₪	Schekel	Shekel	ils|israel
+₫	Dong	Dong	vnd|vietnam
+₱	Philippinischer Peso	Philippine peso	php|philippinen
+฿	Baht	Baht	thb|thailand
+₦	Naira	Naira	ngn|nigeria
+₡	Colón	Colon	crc|costa rica
+₲	Guaraní	Guarani	pyg|paraguay
+₵	Cedi	Cedi	ghs|ghana
+₸	Tenge	Tenge	kzt|kasachstan|kazakhstan
+₮	Tugrik	Tugrik	mnt|mongolei|mongolia
+₭	Kip	Kip	lak|laos
+₼	Manat	Manat	azn|aserbaidschan|azerbaijan
+₾	Lari	Lari	gel|georgien|georgia
+ƒ	Gulden	Florin	niederlande|funktion|netherlands|function
+₤	Lira	Lira	italien|italy
+₣	Französischer Franc	French franc	frankreich|france
+₧	Peseta	Peseta	spanien|spain
+₰	Pfennig	Pfennig	deutschland|germany
+¤	Währungszeichen	Currency sign	
+# Mathematik	Maths	±	±	mathe|rechnen|math
+×	Mal	Multiplication sign	multiplizieren|kreuz|times|multiply
+÷	Geteilt durch	Division sign	teilen|dividieren|divide
+±	Plus oder minus	Plus or minus	toleranz|tolerance
+∓	Minus oder plus	Minus or plus	
+−	Minus	Minus sign	abziehen|subtract
+⋅	Malpunkt	Dot operator	mal|times
+∕	Bruchstrich	Division slash	geteilt|divide
+=	Gleich	Equals	ist gleich
+≠	Ungleich	Not equal	nicht gleich
+≈	Ungefähr gleich	Almost equal	rund|circa|etwa|approximately
+≡	Identisch	Identical	kongruent|congruent
+≅	Kongruent	Congruent	
+∼	Ähnlich	Tilde operator	similar|proportional
+≤	Kleiner oder gleich	Less than or equal	höchstens|at most
+≥	Größer oder gleich	Greater than or equal	mindestens|at least
+≪	Viel kleiner	Much less than	
+≫	Viel größer	Much greater than	
+∞	Unendlich	Infinity	infinite
+√	Wurzel	Square root	quadratwurzel|root
+∛	Kubikwurzel	Cube root	dritte wurzel
+∑	Summe	Sum	sigma|addieren
+∏	Produkt	Product	pi
+∫	Integral	Integral	
+∬	Doppelintegral	Double integral	
+∮	Ringintegral	Contour integral	
+∂	Partielle Ableitung	Partial differential	ableitung|derivative
+∇	Nabla	Nabla	gradient|del
+∆	Differenz	Increment	delta|änderung|change
+∈	Element von	Element of	in|menge|set
+∉	Kein Element von	Not an element of	menge|set
+∋	Enthält	Contains	menge|set
+⊂	Teilmenge	Subset	menge|set
+⊃	Obermenge	Superset	menge|set
+⊆	Teilmenge oder gleich	Subset or equal	menge|set
+⊇	Obermenge oder gleich	Superset or equal	menge|set
+∪	Vereinigung	Union	menge|set
+∩	Schnittmenge	Intersection	menge|set
+∅	Leere Menge	Empty set	durchmesser|null|diameter
+∖	Mengendifferenz	Set minus	ohne|without
+∀	Für alle	For all	allquantor|logik|logic
+∃	Es existiert	There exists	existenzquantor|logik|logic
+∄	Es existiert nicht	There does not exist	logik|logic
+∧	Logisches Und	Logical and	logik|logic
+∨	Logisches Oder	Logical or	logik|logic
+¬	Logisches Nicht	Not sign	negation|logik|logic
+⊕	Plus im Kreis	Circled plus	xor|direkte summe
+⊗	Mal im Kreis	Circled times	tensor
+∴	Daraus folgt	Therefore	also|deshalb
+∵	Weil	Because	denn
+∝	Proportional zu	Proportional to	
+∥	Parallel zu	Parallel to	
+⊥	Senkrecht auf	Perpendicular to	rechter winkel|falsum|orthogonal
+∠	Winkel	Angle	
+∟	Rechter Winkel	Right angle	
+⌀	Durchmesser	Diameter	rund
+ℕ	Natürliche Zahlen	Natural numbers	menge|set
+ℤ	Ganze Zahlen	Integers	menge|set
+ℚ	Rationale Zahlen	Rational numbers	menge|set
+ℝ	Reelle Zahlen	Real numbers	menge|set
+ℂ	Komplexe Zahlen	Complex numbers	menge|set
+ℵ	Aleph	Alef	unendlich|infinity
+# Pfeile	Arrows	→	→	pfeil|richtung|arrow|direction
+←	Pfeil nach links	Left arrow	zurück|back
+→	Pfeil nach rechts	Right arrow	weiter|next
+↑	Pfeil nach oben	Up arrow	hoch
+↓	Pfeil nach unten	Down arrow	runter
+↔	Pfeil nach links und rechts	Left right arrow	beide|both
+↕	Pfeil nach oben und unten	Up down arrow	beide|both
+↖	Pfeil nach links oben	Up left arrow	schräg|diagonal
+↗	Pfeil nach rechts oben	Up right arrow	schräg|extern|diagonal|external
+↘	Pfeil nach rechts unten	Down right arrow	schräg|diagonal
+↙	Pfeil nach links unten	Down left arrow	schräg|diagonal
+⇐	Doppelpfeil nach links	Left double arrow	folgt aus|implied by
+⇒	Doppelpfeil nach rechts	Right double arrow	daraus folgt|implies
+⇑	Doppelpfeil nach oben	Up double arrow	
+⇓	Doppelpfeil nach unten	Down double arrow	
+⇔	Doppelpfeil in beide Richtungen	Left right double arrow	genau dann wenn|if and only if
+⟵	Langer Pfeil nach links	Long left arrow	
+⟶	Langer Pfeil nach rechts	Long right arrow	
+⟷	Langer Pfeil in beide Richtungen	Long left right arrow	
+↦	Wird abgebildet auf	Maps to	funktion|function
+↵	Zeilenumbruch	Return	enter|eingabe|neue zeile|new line
+↩	Zurück mit Haken	Left arrow with hook	antworten|rückgängig|reply|undo
+↪	Weiter mit Haken	Right arrow with hook	weiterleiten|forward
+↰	Nach oben, dann links	Up, then left	
+↱	Nach oben, dann rechts	Up, then right	
+↲	Nach unten, dann links	Down, then left	
+↳	Nach unten, dann rechts	Down, then right	unterpunkt|sub item
+↺	Gegen den Uhrzeigersinn	Anticlockwise	drehen|rückgängig|rotate|undo|counterclockwise
+↻	Im Uhrzeigersinn	Clockwise	drehen|neu laden|rotate|reload|refresh
+⇄	Pfeile rechts und links	Right and left arrows	tauschen|swap
+⇅	Pfeile hoch und runter	Up and down arrows	sortieren|sort
+⇆	Pfeile links und rechts	Left and right arrows	tauschen|swap
+⇧	Umschalttaste	Shift	taste|key
+⇪	Feststelltaste	Caps lock	taste|key
+⇥	Tabulator	Tab	taste|key
+⇤	Tabulator zurück	Back tab	taste|key
+➔	Kräftiger Pfeil	Heavy arrow	weiter|next
+➜	Runder Pfeil	Round-tipped arrow	weiter|next
+➤	Pfeilspitze	Arrowhead	weiter|next
+⌫	Rücktaste	Backspace	löschen|taste|delete|key
+⏎	Eingabetaste	Return key	enter|taste
+# Griechisch	Greek	Ω	Ω	griechischer buchstabe|greek letter
+α	Alpha	Alpha	klein|small
+β	Beta	Beta	klein|small
+γ	Gamma	Gamma	klein|small
+δ	Delta	Delta	klein|small
+ε	Epsilon	Epsilon	klein|small
+ζ	Zeta	Zeta	klein|small
+η	Eta	Eta	klein|small
+θ	Theta	Theta	klein|small
+ι	Iota	Iota	klein|small
+κ	Kappa	Kappa	klein|small
+λ	Lambda	Lambda	klein|small|wellenlänge|wavelength
+μ	My	Mu	klein|small|mikro|micro|mu
+ν	Ny	Nu	klein|small
+ξ	Xi	Xi	klein|small
+ο	Omikron	Omicron	klein|small
+π	Pi	Pi	klein|small|kreiszahl
+ρ	Rho	Rho	klein|small
+σ	Sigma	Sigma	klein|small
+ς	Schluss-Sigma	Final sigma	klein|small
+τ	Tau	Tau	klein|small
+υ	Ypsilon	Upsilon	klein|small
+φ	Phi	Phi	klein|small
+χ	Chi	Chi	klein|small
+ψ	Psi	Psi	klein|small
+ω	Omega	Omega	klein|small
+Γ	Großes Gamma	Capital gamma	
+Δ	Großes Delta	Capital delta	änderung|change
+Θ	Großes Theta	Capital theta	
+Λ	Großes Lambda	Capital lambda	
+Ξ	Großes Xi	Capital xi	
+Π	Großes Pi	Capital pi	
+Σ	Großes Sigma	Capital sigma	summe|sum
+Φ	Großes Phi	Capital phi	
+Ψ	Großes Psi	Capital psi	
+Ω	Großes Omega	Capital omega	ohm
+ϑ	Theta, andere Form	Theta variant	winkel|angle
+ϕ	Phi, andere Form	Phi variant	
+ϵ	Epsilon, andere Form	Epsilon variant	
+# Buchstaben mit Zeichen	Accented letters	É	É	buchstabe|akzent|letter|accent|diacritic
+ä	ä (Umlaut)	a with diaeresis	trema|punkte|dots|umlaut|ae
+ö	ö (Umlaut)	o with diaeresis	trema|punkte|dots|umlaut|oe
+ü	ü (Umlaut)	u with diaeresis	trema|punkte|dots|umlaut|ue
+ß	Eszett	Sharp s	scharfes s|ss
+Ä	Ä (Umlaut)	A with diaeresis	trema|punkte|dots|umlaut|ae
+Ö	Ö (Umlaut)	O with diaeresis	trema|punkte|dots|umlaut|oe
+Ü	Ü (Umlaut)	U with diaeresis	trema|punkte|dots|umlaut|ue
+ẞ	Großes Eszett	Capital sharp s	scharfes s|ss
+á	a mit Akut	a with acute	aigu
+à	a mit Gravis	a with grave	
+â	a mit Zirkumflex	a with circumflex	dach|hat
+ã	a mit Tilde	a with tilde	
+å	a mit Ring	a with ring	kreis
+ā	a mit Makron	a with macron	strich
+ă	a mit Breve	a with breve	
+ą	a mit Ogonek	a with ogonek	haken
+Á	A mit Akut	A with acute	aigu
+À	A mit Gravis	A with grave	
+Â	A mit Zirkumflex	A with circumflex	dach|hat
+Ã	A mit Tilde	A with tilde	
+Å	A mit Ring	A with ring	kreis|ångström|länge|angstrom|length
+æ	ae als Ligatur	ae ligature	dänisch|danish
+Æ	AE als Ligatur	AE ligature	dänisch|danish
+ç	c mit Cedille	c with cedilla	
+ć	c mit Akut	c with acute	aigu
+č	c mit Hatschek	c with caron	haken|hacek
+Ç	C mit Cedille	C with cedilla	
+Ć	C mit Akut	C with acute	aigu
+Č	C mit Hatschek	C with caron	haken|hacek
+ď	d mit Hatschek	d with caron	haken|hacek
+đ	d mit Querstrich	d with stroke	kroatisch|vietnamesisch|croatian|vietnamese
+ð	Eth	Eth	isländisch|icelandic
+é	e mit Akut	e with acute	aigu
+è	e mit Gravis	e with grave	
+ê	e mit Zirkumflex	e with circumflex	dach|hat
+ë	e mit Trema	e with diaeresis	umlaut|punkte|dots
+ē	e mit Makron	e with macron	strich
+ė	e mit Punkt oben	e with dot above	
+ę	e mit Ogonek	e with ogonek	haken
+ě	e mit Hatschek	e with caron	haken|hacek
+É	E mit Akut	E with acute	aigu
+È	E mit Gravis	E with grave	
+Ê	E mit Zirkumflex	E with circumflex	dach|hat
+Ë	E mit Trema	E with diaeresis	umlaut|punkte|dots
+ğ	g mit Breve	g with breve	
+Ğ	G mit Breve	G with breve	
+í	i mit Akut	i with acute	aigu
+ì	i mit Gravis	i with grave	
+î	i mit Zirkumflex	i with circumflex	dach|hat
+ï	i mit Trema	i with diaeresis	umlaut|punkte|dots
+ī	i mit Makron	i with macron	strich
+ı	i ohne Punkt	Dotless i	türkisch|turkish
+İ	I mit Punkt oben	I with dot above	
+Í	I mit Akut	I with acute	aigu
+Ì	I mit Gravis	I with grave	
+Î	I mit Zirkumflex	I with circumflex	dach|hat
+Ï	I mit Trema	I with diaeresis	umlaut|punkte|dots
+ł	l mit Schrägstrich	l with stroke	durchgestrichen
+Ł	L mit Schrägstrich	L with stroke	durchgestrichen
+ñ	n mit Tilde	n with tilde	
+ń	n mit Akut	n with acute	aigu
+ň	n mit Hatschek	n with caron	haken|hacek
+Ñ	N mit Tilde	N with tilde	
+Ń	N mit Akut	N with acute	aigu
+ó	o mit Akut	o with acute	aigu
+ò	o mit Gravis	o with grave	
+ô	o mit Zirkumflex	o with circumflex	dach|hat
+õ	o mit Tilde	o with tilde	
+ø	o mit Schrägstrich	o with stroke	durchgestrichen
+ő	o mit Doppelakut	o with double acute	ungarisch|hungarian
+ō	o mit Makron	o with macron	strich
+Ó	O mit Akut	O with acute	aigu
+Ò	O mit Gravis	O with grave	
+Ô	O mit Zirkumflex	O with circumflex	dach|hat
+Õ	O mit Tilde	O with tilde	
+Ø	O mit Schrägstrich	O with stroke	durchgestrichen
+œ	oe als Ligatur	oe ligature	französisch|french
+Œ	OE als Ligatur	OE ligature	französisch|french
+ŕ	r mit Akut	r with acute	aigu
+ř	r mit Hatschek	r with caron	haken|hacek
+ś	s mit Akut	s with acute	aigu
+š	s mit Hatschek	s with caron	haken|hacek
+ş	s mit Cedille	s with cedilla	
+ș	s mit Komma unten	s with comma below	rumänisch|romanian
+Ś	S mit Akut	S with acute	aigu
+Š	S mit Hatschek	S with caron	haken|hacek
+Ş	S mit Cedille	S with cedilla	
+ť	t mit Hatschek	t with caron	haken|hacek
+ț	t mit Komma unten	t with comma below	rumänisch|romanian
+þ	Thorn	Thorn	isländisch|icelandic
+Þ	Großes Thorn	Capital thorn	isländisch|icelandic
+ú	u mit Akut	u with acute	aigu
+ù	u mit Gravis	u with grave	
+û	u mit Zirkumflex	u with circumflex	dach|hat
+ű	u mit Doppelakut	u with double acute	ungarisch|hungarian
+ů	u mit Ring	u with ring	kreis
+ū	u mit Makron	u with macron	strich
+ų	u mit Ogonek	u with ogonek	haken
+Ú	U mit Akut	U with acute	aigu
+Ù	U mit Gravis	U with grave	
+Û	U mit Zirkumflex	U with circumflex	dach|hat
+Ů	U mit Ring	U with ring	kreis
+ý	y mit Akut	y with acute	aigu
+ÿ	y mit Trema	y with diaeresis	umlaut|punkte|dots
+Ý	Y mit Akut	Y with acute	aigu
+ź	z mit Akut	z with acute	aigu
+ż	z mit Punkt oben	z with dot above	
+ž	z mit Hatschek	z with caron	haken|hacek
+Ź	Z mit Akut	Z with acute	aigu
+Ż	Z mit Punkt oben	Z with dot above	
+Ž	Z mit Hatschek	Z with caron	haken|hacek
+ə	Schwa	Schwa	lautschrift|phonetic
+ŋ	Eng	Eng	lautschrift|phonetic
+# Einheiten und Zahlen	Units and numbers	½	½	einheit|zahl|unit|number
+°	Grad	Degree	temperatur|winkel|temperature|angle
+℃	Grad Celsius	Degree Celsius	temperatur|temperature
+℉	Grad Fahrenheit	Degree Fahrenheit	temperatur|temperature
+µ	Mikro	Micro	my|mu
+‰	Promille	Per mille	tausendstel|thousand
+‱	Zehntausendstel	Per ten thousand	basispunkt|basis point
+㎡	Quadratmeter	Square metre	fläche|area|m2
+㎥	Kubikmeter	Cubic metre	volumen|volume|m3
+㎏	Kilogramm	Kilogram	gewicht|weight|kg
+㎜	Millimeter	Millimetre	länge|length|mm
+㎝	Zentimeter	Centimetre	länge|length|cm
+㎞	Kilometer	Kilometre	länge|length|km
+ℓ	Liter	Litre	volumen|volume
+½	Ein halb	One half	bruch|hälfte|fraction
+⅓	Ein Drittel	One third	bruch|fraction
+⅔	Zwei Drittel	Two thirds	bruch|fraction
+¼	Ein Viertel	One quarter	bruch|fraction
+¾	Drei Viertel	Three quarters	bruch|fraction
+⅕	Ein Fünftel	One fifth	bruch|fraction
+⅖	Zwei Fünftel	Two fifths	bruch|fraction
+⅗	Drei Fünftel	Three fifths	bruch|fraction
+⅘	Vier Fünftel	Four fifths	bruch|fraction
+⅙	Ein Sechstel	One sixth	bruch|fraction
+⅚	Fünf Sechstel	Five sixths	bruch|fraction
+⅛	Ein Achtel	One eighth	bruch|fraction
+⅜	Drei Achtel	Three eighths	bruch|fraction
+⅝	Fünf Achtel	Five eighths	bruch|fraction
+⅞	Sieben Achtel	Seven eighths	bruch|fraction
+⁰	Hoch 0	Superscript 0	hochgestellt|exponent
+¹	Hoch 1	Superscript 1	hochgestellt|exponent
+²	Hoch 2	Superscript 2	hochgestellt|exponent|quadrat|squared
+³	Hoch 3	Superscript 3	hochgestellt|exponent|kubik|cubed
+⁴	Hoch 4	Superscript 4	hochgestellt|exponent
+⁵	Hoch 5	Superscript 5	hochgestellt|exponent
+⁶	Hoch 6	Superscript 6	hochgestellt|exponent
+⁷	Hoch 7	Superscript 7	hochgestellt|exponent
+⁸	Hoch 8	Superscript 8	hochgestellt|exponent
+⁹	Hoch 9	Superscript 9	hochgestellt|exponent
+⁺	Hoch plus	Superscript plus	hochgestellt|ion
+⁻	Hoch minus	Superscript minus	hochgestellt|ion
+ⁿ	Hoch n	Superscript n	hochgestellt|exponent
+₀	Tiefgestellte 0	Subscript 0	index|chemie|chemistry
+₁	Tiefgestellte 1	Subscript 1	index|chemie|chemistry
+₂	Tiefgestellte 2	Subscript 2	index|chemie|chemistry
+₃	Tiefgestellte 3	Subscript 3	index|chemie|chemistry
+₄	Tiefgestellte 4	Subscript 4	index|chemie|chemistry
+₅	Tiefgestellte 5	Subscript 5	index|chemie|chemistry
+₆	Tiefgestellte 6	Subscript 6	index|chemie|chemistry
+₇	Tiefgestellte 7	Subscript 7	index|chemie|chemistry
+₈	Tiefgestellte 8	Subscript 8	index|chemie|chemistry
+₉	Tiefgestellte 9	Subscript 9	index|chemie|chemistry
+①	Kreis mit 1	Circled 1	nummer|liste|list
+②	Kreis mit 2	Circled 2	nummer|liste|list
+③	Kreis mit 3	Circled 3	nummer|liste|list
+④	Kreis mit 4	Circled 4	nummer|liste|list
+⑤	Kreis mit 5	Circled 5	nummer|liste|list
+⑥	Kreis mit 6	Circled 6	nummer|liste|list
+⑦	Kreis mit 7	Circled 7	nummer|liste|list
+⑧	Kreis mit 8	Circled 8	nummer|liste|list
+⑨	Kreis mit 9	Circled 9	nummer|liste|list
+⑩	Kreis mit 10	Circled 10	nummer|liste|list
+Ⅰ	Römische 1	Roman numeral 1	römische zahl
+Ⅱ	Römische 2	Roman numeral 2	römische zahl
+Ⅲ	Römische 3	Roman numeral 3	römische zahl
+Ⅳ	Römische 4	Roman numeral 4	römische zahl
+Ⅴ	Römische 5	Roman numeral 5	römische zahl
+Ⅵ	Römische 6	Roman numeral 6	römische zahl
+Ⅶ	Römische 7	Roman numeral 7	römische zahl
+Ⅷ	Römische 8	Roman numeral 8	römische zahl
+Ⅸ	Römische 9	Roman numeral 9	römische zahl
+Ⅹ	Römische 10	Roman numeral 10	römische zahl
+# Formen und Zeichen	Shapes and signs	◆	◆	form|zeichen|shape|sign
+✓	Haken	Check mark	ja|richtig|erledigt|häkchen|yes|done|tick
+✔	Kräftiger Haken	Heavy check mark	ja|richtig|erledigt|häkchen|yes|done|tick
+✗	Kreuz	Cross mark	nein|falsch|x|no|wrong
+✘	Kräftiges Kreuz	Heavy cross mark	nein|falsch|x|no|wrong
+☐	Leeres Kästchen	Empty checkbox	aufgabe|kasten|todo|box
+☑	Kästchen mit Haken	Checked checkbox	aufgabe|erledigt|kasten|todo|done|box
+☒	Kästchen mit Kreuz	Crossed checkbox	aufgabe|kasten|todo|box
+★	Stern	Star	favorit|bewertung|favourite|rating
+☆	Leerer Stern	Empty star	favorit|bewertung|favourite|rating
+✦	Vierzackiger Stern	Four-pointed star	funkeln|sparkle
+✧	Leerer vierzackiger Stern	Empty four-pointed star	funkeln|sparkle
+✶	Sechszackiger Stern	Six-pointed star	
+✱	Kräftiges Sternchen	Heavy asterisk	stern
+❄	Schneeflocke	Snowflake	winter|kalt|cold
+♥	Herz	Heart	liebe|karten|love|cards
+♡	Leeres Herz	Empty heart	liebe|love
+♦	Karo	Diamond	karten|raute|cards
+♣	Kreuz im Kartenspiel	Club	karten|klee|cards
+♠	Pik	Spade	karten|cards
+♪	Achtelnote	Eighth note	musik|note|music
+♫	Zwei Achtelnoten	Beamed eighth notes	musik|note|music
+♭	B	Flat	musik|vorzeichen|music
+♯	Kreuz als Vorzeichen	Sharp	musik|vorzeichen|music
+☎	Telefon	Telephone	anruf|kontakt|phone|call|contact
+✉	Briefumschlag	Envelope	mail|e-mail|brief|post|letter
+✎	Bleistift	Pencil	schreiben|bearbeiten|write|edit
+✂	Schere	Scissors	schneiden|cut
+⚠	Warnung	Warning	achtung|vorsicht|caution
+⚡	Blitz	Lightning	strom|schnell|energie|fast|power|energy
+☀	Sonne	Sun	wetter|weather
+☁	Wolke	Cloud	wetter|weather
+☂	Regenschirm	Umbrella	wetter|regen|weather|rain
+☺	Lächelndes Gesicht	Smiling face	smiley
+☹	Trauriges Gesicht	Frowning face	smiley|sad
+♀	Weiblich	Female	frau|venus|woman
+♂	Männlich	Male	mann|mars|man
+⚙	Zahnrad	Gear	einstellungen|settings
+⌘	Befehlstaste	Command	mac|taste|key
+⌥	Wahltaste	Option	mac|alt|taste|key
+⌃	Steuerungstaste	Control	mac|strg|taste|key
+■	Quadrat	Square	viereck|kasten|box
+□	Leeres Quadrat	Empty square	viereck|kasten|box
+▪	Kleines Quadrat	Small square	aufzählung|bullet
+▫	Kleines leeres Quadrat	Small empty square	aufzählung|bullet
+●	Kreis	Circle	punkt|dot
+○	Leerer Kreis	Empty circle	ring
+◉	Kreis mit Punkt	Fisheye	auswahl|radio button
+◐	Halber Kreis	Half circle	mond|kontrast|moon|contrast
+◆	Raute	Diamond shape	karo
+◇	Leere Raute	Empty diamond shape	karo
+▲	Dreieck nach oben	Up triangle	hoch
+▼	Dreieck nach unten	Down triangle	runter
+◀	Dreieck nach links	Left triangle	zurück|back
+▶	Dreieck nach rechts	Right triangle	abspielen|start|play
+△	Leeres Dreieck nach oben	Empty up triangle	
+▽	Leeres Dreieck nach unten	Empty down triangle	
+█	Voller Block	Full block	balken|bar
+▓	Dunkle Schraffur	Dark shade	balken|bar
+▒	Mittlere Schraffur	Medium shade	balken|bar
+░	Helle Schraffur	Light shade	balken|bar
+▄	Untere Hälfte	Lower half block	balken|bar
+▌	Linke Hälfte	Left half block	balken|bar
+─	Waagerechte Linie	Horizontal line	rahmen|tabelle|box|table
+│	Senkrechte Linie	Vertical line	rahmen|tabelle|box|table
+┌	Ecke oben links	Top left corner	rahmen|tabelle|box|table
+┐	Ecke oben rechts	Top right corner	rahmen|tabelle|box|table
+└	Ecke unten links	Bottom left corner	rahmen|tabelle|baum|box|table|tree
+┘	Ecke unten rechts	Bottom right corner	rahmen|tabelle|box|table
+├	Abzweig nach rechts	Branch right	rahmen|tabelle|baum|box|table|tree
+┤	Abzweig nach links	Branch left	rahmen|tabelle|box|table
+┬	Abzweig nach unten	Branch down	rahmen|tabelle|box|table
+┴	Abzweig nach oben	Branch up	rahmen|tabelle|box|table
+┼	Kreuzung	Crossing	rahmen|tabelle|box|table
+═	Doppelte waagerechte Linie	Double horizontal line	rahmen|tabelle|box|table
+║	Doppelte senkrechte Linie	Double vertical line shape	rahmen|tabelle|box|table
+╔	Doppelte Ecke oben links	Double top left corner	rahmen|tabelle|box|table
+╗	Doppelte Ecke oben rechts	Double top right corner	rahmen|tabelle|box|table
+╚	Doppelte Ecke unten links	Double bottom left corner	rahmen|tabelle|box|table
+╝	Doppelte Ecke unten rechts	Double bottom right corner	rahmen|tabelle|box|table
+╭	Runde Ecke oben links	Round top left corner	rahmen|box
+╮	Runde Ecke oben rechts	Round top right corner	rahmen|box
+╰	Runde Ecke unten links	Round bottom left corner	rahmen|box
+╯	Runde Ecke unten rechts	Round bottom right corner	rahmen|box
